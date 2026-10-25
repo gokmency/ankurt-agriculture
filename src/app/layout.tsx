@@ -5,6 +5,7 @@ import './globals.css';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { StickyMobileBar } from '@/components/layout/StickyMobileBar';
+import { PromoPopup } from '@/components/layout/PromoPopup';
 import { company } from '@/data/company';
 
 const manrope = Manrope({
@@ -82,6 +83,7 @@ export default function RootLayout({
         <Footer />
         <StickyMobileBar />
         <ConsentAnalytics />
+        <PromoPopup />
       </body>
     </html>
   );
