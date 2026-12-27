@@ -42,3 +42,4 @@ next-env.d.ts
 
 # local design source archive
 /design-archive/
+/.cache/

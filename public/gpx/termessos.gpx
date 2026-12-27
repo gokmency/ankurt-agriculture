@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ankurt.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Otopark - Tiyatro - Nekropol - Otopark</name><desc>Haritadan derlendi; arazide dogrulanmadi. Harita verisi (c) OpenStreetMap katkicilari, ODbL.</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="36.98806" lon="30.46696"><name>Termessos - Artemis Temple</name></wpt>
+<wpt lat="36.98567" lon="30.46641"><name>Termessos - Lower City Wall</name></wpt>
+<wpt lat="36.98613" lon="30.46376"><name>Termessos - Rock Tombs</name></wpt>
+<wpt lat="36.9851" lon="30.46059"><name>Termessos - Tomb Of Alcetas</name></wpt>
+<wpt lat="36.98389" lon="30.46463"><name>Termessos - Gymnasium</name></wpt>
+<wpt lat="36.98348" lon="30.46335"><name>Kaynak</name></wpt>
+<wpt lat="36.98207" lon="30.464"><name>Termessos - Odeum</name></wpt>
+<wpt lat="36.98271" lon="30.46493"><name>Manzara</name></wpt>
+<wpt lat="36.98226" lon="30.46669"><name>Manzara</name></wpt>
+<wpt lat="36.98237" lon="30.46337"><name>Termessos - Hereon</name></wpt>
+<wpt lat="36.98269" lon="30.46344"><name>Termessos - Cisterns</name></wpt>
+<wpt lat="36.9835" lon="30.46146"><name>Ruins (fountain?)</name></wpt>
+<wpt lat="36.9826" lon="30.46203"><name>Remnants of houses</name></wpt>
+<wpt lat="36.98009" lon="30.46082"><name>Termessos - Nekropolis</name></wpt>
+<wpt lat="36.97863" lon="30.45886"><name>Manzara</name></wpt>
+<wpt lat="36.98283" lon="30.46275"><name>Termessos - Corinth Temple</name></wpt>
+<wpt lat="36.98368" lon="30.46315"><name>Termessos</name></wpt>
+<wpt lat="36.98453" lon="30.46323"><name>Termessos - Upper City Wall</name></wpt>
+<wpt lat="36.98569" lon="30.46568"><name>Termessos - City Gate</name></wpt>
+<trk><name>Otopark - Tiyatro - Nekropol - Otopark</name><trkseg>
+<trkpt lat="36.987894" lon="30.466750"><ele>907</ele></trkpt>
+<trkpt lat="36.988019" lon="30.466227"><ele>913</ele></trkpt>
+<trkpt lat="36.987876" lon="30.465838"><ele>917</ele></trkpt>
+<trkpt lat="36.987504" lon="30.465553"><ele>928</ele></trkpt>
+<trkpt lat="36.987213" lon="30.465484"><ele>939</ele></trkpt>
+<trkpt lat="36.986993" lon="30.465070"><ele>951</ele></trkpt>
+<trkpt lat="36.986841" lon="30.464580"><ele>963</ele></trkpt>
+<trkpt lat="36.986484" lon="30.464273"><ele>974</ele></trkpt>
+<trkpt lat="36.986237" lon="30.463926"><ele>986</ele></trkpt>
+<trkpt lat="36.985838" lon="30.463874"><ele>995</ele></trkpt>
+<trkpt lat="36.985564" lon="30.463483"><ele>1000</ele></trkpt>
+<trkpt lat="36.985238" lon="30.463115"><ele>1001</ele></trkpt>
+<trkpt lat="36.984810" lon="30.463007"><ele>1002</ele></trkpt>
+<trkpt lat="36.984392" lon="30.463167"><ele>1003</ele></trkpt>
+<trkpt lat="36.983967" lon="30.463133"><ele>1001</ele></trkpt>
+<trkpt lat="36.983594" lon="30.463073"><ele>1002</ele></trkpt>
+<trkpt lat="36.983500" lon="30.463461"><ele>1007</ele></trkpt>
+<trkpt lat="36.983133" lon="30.463776"><ele>1010</ele></trkpt>
+<trkpt lat="36.982735" lon="30.463862"><ele>1012</ele></trkpt>
+<trkpt lat="36.982469" lon="30.464315"><ele>1014</ele></trkpt>
+<trkpt lat="36.982273" lon="30.464716"><ele>1015</ele></trkpt>
+<trkpt lat="36.982224" lon="30.464781"><ele>1015</ele></trkpt>
+<trkpt lat="36.982447" lon="30.464399"><ele>1016</ele></trkpt>
+<trkpt lat="36.982692" lon="30.463933"><ele>1019</ele></trkpt>
+<trkpt lat="36.982805" lon="30.463402"><ele>1024</ele></trkpt>
+<trkpt lat="36.982935" lon="30.462869"><ele>1030</ele></trkpt>
+<trkpt lat="36.982806" lon="30.462392"><ele>1036</ele></trkpt>
+<trkpt lat="36.982500" lon="30.461983"><ele>1040</ele></trkpt>
+<trkpt lat="36.982125" lon="30.461796"><ele>1042</ele></trkpt>
+<trkpt lat="36.981690" lon="30.461742"><ele>1043</ele></trkpt>
+<trkpt lat="36.981268" lon="30.461564"><ele>1044</ele></trkpt>
+<trkpt lat="36.980893" lon="30.461258"><ele>1045</ele></trkpt>
+<trkpt lat="36.980512" lon="30.460962"><ele>1046</ele></trkpt>
+<trkpt lat="36.980380" lon="30.460868"><ele>1046</ele></trkpt>
+<trkpt lat="36.980771" lon="30.461147"><ele>1045</ele></trkpt>
+<trkpt lat="36.981135" lon="30.461477"><ele>1044</ele></trkpt>
+<trkpt lat="36.981546" lon="30.461701"><ele>1043</ele></trkpt>
+<trkpt lat="36.981988" lon="30.461720"><ele>1043</ele></trkpt>
+<trkpt lat="36.982407" lon="30.461835"><ele>1041</ele></trkpt>
+<trkpt lat="36.982691" lon="30.462269"><ele>1037</ele></trkpt>
+<trkpt lat="36.982906" lon="30.462710"><ele>1028</ele></trkpt>
+<trkpt lat="36.983322" lon="30.462873"><ele>1018</ele></trkpt>
+<trkpt lat="36.983717" lon="30.463136"><ele>1009</ele></trkpt>
+<trkpt lat="36.984085" lon="30.463206"><ele>1004</ele></trkpt>
+<trkpt lat="36.984513" lon="30.463101"><ele>1002</ele></trkpt>
+<trkpt lat="36.984939" lon="30.463042"><ele>1002</ele></trkpt>
+<trkpt lat="36.985329" lon="30.463219"><ele>1000</ele></trkpt>
+<trkpt lat="36.985654" lon="30.463599"><ele>999</ele></trkpt>
+<trkpt lat="36.985961" lon="30.463935"><ele>993</ele></trkpt>
+<trkpt lat="36.986366" lon="30.463957"><ele>983</ele></trkpt>
+<trkpt lat="36.986576" lon="30.464386"><ele>972</ele></trkpt>
+<trkpt lat="36.986911" lon="30.464686"><ele>961</ele></trkpt>
+<trkpt lat="36.987091" lon="30.465137"><ele>948</ele></trkpt>
+<trkpt lat="36.987292" lon="30.465472"><ele>937</ele></trkpt>
+<trkpt lat="36.987622" lon="30.465621"><ele>925</ele></trkpt>
+<trkpt lat="36.987964" lon="30.465962"><ele>915</ele></trkpt>
+<trkpt lat="36.988030" lon="30.466391"><ele>910</ele></trkpt>
+<trkpt lat="36.987894" lon="30.466750"><ele>904</ele></trkpt>
+</trkseg></trk>
+</gpx>

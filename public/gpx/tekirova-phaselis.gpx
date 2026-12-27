@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ankurt.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Tekirova - Phaselis</name><desc>Haritadan derlendi; arazide dogrulanmadi. Harita verisi (c) OpenStreetMap katkicilari, ODbL.</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="36.52377" lon="30.54487"><name>Manzara</name></wpt>
+<wpt lat="36.52508" lon="30.54848"><name>Su</name></wpt>
+<wpt lat="36.52211" lon="30.55108"><name>Manzara</name></wpt>
+<wpt lat="36.52192" lon="30.55111"><name>Ancient house</name></wpt>
+<wpt lat="36.52308" lon="30.55126"><name>Hadrianus Kapısı</name></wpt>
+<wpt lat="36.52536" lon="30.5519"><name>Aquaduct</name></wpt>
+<wpt lat="36.52447" lon="30.55205"><name>Roma hamamı</name></wpt>
+<wpt lat="36.5239" lon="30.55232"><name>Küçük Hamam</name></wpt>
+<wpt lat="36.52365" lon="30.5517"><name>Domitianus Agorası</name></wpt>
+<wpt lat="36.5239" lon="30.5519"><name>Pazar yeri</name></wpt>
+<wpt lat="36.52399" lon="30.55229"><name>Latrine</name></wpt>
+<trk><name>Tekirova - Phaselis</name><trkseg>
+<trkpt lat="36.503579" lon="30.530644"><ele>17</ele></trkpt>
+<trkpt lat="36.503725" lon="30.531173"><ele>17</ele></trkpt>
+<trkpt lat="36.503858" lon="30.531686"><ele>16</ele></trkpt>
+<trkpt lat="36.504305" lon="30.531631"><ele>15</ele></trkpt>
+<trkpt lat="36.504753" lon="30.531577"><ele>13</ele></trkpt>
+<trkpt lat="36.505201" lon="30.531554"><ele>12</ele></trkpt>
+<trkpt lat="36.505648" lon="30.531528"><ele>10</ele></trkpt>
+<trkpt lat="36.505954" lon="30.531145"><ele>10</ele></trkpt>
+<trkpt lat="36.506264" lon="30.530740"><ele>10</ele></trkpt>
+<trkpt lat="36.506575" lon="30.530336"><ele>10</ele></trkpt>
+<trkpt lat="36.506866" lon="30.529912"><ele>11</ele></trkpt>
+<trkpt lat="36.507120" lon="30.529450"><ele>11</ele></trkpt>
+<trkpt lat="36.507393" lon="30.529007"><ele>12</ele></trkpt>
+<trkpt lat="36.507690" lon="30.528587"><ele>13</ele></trkpt>
+<trkpt lat="36.507927" lon="30.528116"><ele>14</ele></trkpt>
+<trkpt lat="36.508140" lon="30.527811"><ele>14</ele></trkpt>
+<trkpt lat="36.508546" lon="30.528051"><ele>14</ele></trkpt>
+<trkpt lat="36.508977" lon="30.528204"><ele>13</ele></trkpt>
+<trkpt lat="36.509414" lon="30.528330"><ele>12</ele></trkpt>
+<trkpt lat="36.509834" lon="30.528529"><ele>11</ele></trkpt>
+<trkpt lat="36.510206" lon="30.528834"><ele>11</ele></trkpt>
+<trkpt lat="36.510415" lon="30.529320"><ele>12</ele></trkpt>
+<trkpt lat="36.510530" lon="30.529858"><ele>13</ele></trkpt>
+<trkpt lat="36.510613" lon="30.530408"><ele>14</ele></trkpt>
+<trkpt lat="36.510682" lon="30.530961"><ele>15</ele></trkpt>
+<trkpt lat="36.510739" lon="30.531515"><ele>15</ele></trkpt>
+<trkpt lat="36.510809" lon="30.532066"><ele>15</ele></trkpt>
+<trkpt lat="36.510887" lon="30.532616"><ele>14</ele></trkpt>
+<trkpt lat="36.510928" lon="30.533173"><ele>14</ele></trkpt>
+<trkpt lat="36.511263" lon="30.533501"><ele>14</ele></trkpt>
+<trkpt lat="36.511663" lon="30.533755"><ele>14</ele></trkpt>
+<trkpt lat="36.512065" lon="30.534005"><ele>15</ele></trkpt>
+<trkpt lat="36.512503" lon="30.534047"><ele>15</ele></trkpt>
+<trkpt lat="36.512812" lon="30.534357"><ele>15</ele></trkpt>
+<trkpt lat="36.513163" lon="30.534698"><ele>15</ele></trkpt>
+<trkpt lat="36.513529" lon="30.534924"><ele>15</ele></trkpt>
+<trkpt lat="36.513830" lon="30.535339"><ele>15</ele></trkpt>
+<trkpt lat="36.514132" lon="30.535754"><ele>15</ele></trkpt>
+<trkpt lat="36.514441" lon="30.536159"><ele>14</ele></trkpt>
+<trkpt lat="36.514758" lon="30.536556"><ele>15</ele></trkpt>
+<trkpt lat="36.515053" lon="30.536975"><ele>15</ele></trkpt>
+<trkpt lat="36.515464" lon="30.537129"><ele>15</ele></trkpt>
+<trkpt lat="36.515824" lon="30.537338"><ele>16</ele></trkpt>
+<trkpt lat="36.516162" lon="30.537678"><ele>16</ele></trkpt>
+<trkpt lat="36.516417" lon="30.538137"><ele>14</ele></trkpt>
+<trkpt lat="36.516786" lon="30.538332"><ele>13</ele></trkpt>
+<trkpt lat="36.517217" lon="30.538293"><ele>12</ele></trkpt>
+<trkpt lat="36.517571" lon="30.538517"><ele>10</ele></trkpt>
+<trkpt lat="36.517978" lon="30.538562"><ele>8</ele></trkpt>
+<trkpt lat="36.518371" lon="30.538651"><ele>6</ele></trkpt>
+<trkpt lat="36.518811" lon="30.538706"><ele>5</ele></trkpt>
+<trkpt lat="36.519183" lon="30.538895"><ele>4</ele></trkpt>
+<trkpt lat="36.519408" lon="30.538797"><ele>4</ele></trkpt>
+<trkpt lat="36.519534" lon="30.539333"><ele>3</ele></trkpt>
+<trkpt lat="36.519639" lon="30.539865"><ele>3</ele></trkpt>
+<trkpt lat="36.519672" lon="30.540412"><ele>3</ele></trkpt>
+<trkpt lat="36.519982" lon="30.540805"><ele>3</ele></trkpt>
+<trkpt lat="36.520425" lon="30.540813"><ele>3</ele></trkpt>
+<trkpt lat="36.520872" lon="30.540760"><ele>4</ele></trkpt>
+<trkpt lat="36.521304" lon="30.540865"><ele>3</ele></trkpt>
+<trkpt lat="36.521712" lon="30.541100"><ele>2</ele></trkpt>
+<trkpt lat="36.522097" lon="30.541382"><ele>2</ele></trkpt>
+<trkpt lat="36.522443" lon="30.541739"><ele>2</ele></trkpt>
+<trkpt lat="36.522781" lon="30.542104"><ele>1</ele></trkpt>
+<trkpt lat="36.523015" lon="30.542581"><ele>3</ele></trkpt>
+<trkpt lat="36.523198" lon="30.543092"><ele>4</ele></trkpt>
+<trkpt lat="36.523353" lon="30.543617"><ele>6</ele></trkpt>
+<trkpt lat="36.523579" lon="30.544071"><ele>8</ele></trkpt>
+<trkpt lat="36.523862" lon="30.544418"><ele>11</ele></trkpt>
+<trkpt lat="36.523842" lon="30.544931"><ele>13</ele></trkpt>
+<trkpt lat="36.524164" lon="30.545314"><ele>14</ele></trkpt>
+<trkpt lat="36.524332" lon="30.545764"><ele>13</ele></trkpt>
+<trkpt lat="36.524562" lon="30.546214"><ele>12</ele></trkpt>
+<trkpt lat="36.524613" lon="30.546760"><ele>10</ele></trkpt>
+<trkpt lat="36.524497" lon="30.547293"><ele>8</ele></trkpt>
+<trkpt lat="36.524308" lon="30.547794"><ele>7</ele></trkpt>
+<trkpt lat="36.524191" lon="30.548335"><ele>7</ele></trkpt>
+<trkpt lat="36.524042" lon="30.548826"><ele>7</ele></trkpt>
+<trkpt lat="36.524002" lon="30.549382"><ele>7</ele></trkpt>
+<trkpt lat="36.523908" lon="30.549920"><ele>7</ele></trkpt>
+<trkpt lat="36.523688" lon="30.550396"><ele>6</ele></trkpt>
+<trkpt lat="36.523324" lon="30.550711"><ele>7</ele></trkpt>
+<trkpt lat="36.522908" lon="30.550921"><ele>7</ele></trkpt>
+<trkpt lat="36.523064" lon="30.551245"><ele>9</ele></trkpt>
+<trkpt lat="36.523404" lon="30.551612"><ele>11</ele></trkpt>
+<trkpt lat="36.523743" lon="30.551979"><ele>13</ele></trkpt>
+<trkpt lat="36.523806" lon="30.552048"><ele>14</ele></trkpt>
+</trkseg></trk>
+</gpx>

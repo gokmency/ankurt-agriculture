@@ -1,43 +1,53 @@
-# ANKURT Tarım Makinaları
+# Ankurt
 
-Serik / Antalya merkezli ANKURT için Türkçe ürün kataloğu ve rehber sitesi. Next.js App Router, React, TypeScript ve Tailwind CSS kullanır. Üretim çıktısı statik `out/` klasörüdür; sunucu veya form API'si gerektirmez.
+Antalya çevresindeki yürüyüş rotalarının rehberi: 19 rota, 51 yazı, açık veri. Next.js ile statik üretilir (`out/`), Cloudflare Workers üzerinde yayınlanır.
 
-## Çalıştırma
+## Komutlar
 
-Node.js 22 ve npm kullanın.
+| Komut | Ne yapar |
+| --- | --- |
+| `npm run dev` | Yerelde çalıştırır |
+| `npm run build && npm run check:export` | Siteyi üretir; kırık bağlantı, başlık, canonical, JSON-LD ve site haritasını denetler |
+| `npm test` | Hesapları, verileri ve bütün yazıları denetler |
+| `npm run routes -- [rota]` | Rota ölçüsünü, haritasını ve GPX dosyasını OpenStreetMap’ten yeniden üretir |
+| `npm run og -- [rota]` | Paylaşım görsellerini üretir (Playwright ister) |
+| `npm run check:links` | Kaynak gösterilen dış bağlantıları dener |
+| `npm run indexnow` | Yayından sonra Bing’e adresleri bildirir |
 
-```sh
-npm ci
-npm run dev
-```
+## Nerede ne var
 
-Üretim doğrulaması ve yerel önizleme:
+- `src/data/routes.ts`: rotaların elle yazılan bilgisi (su, ulaşım, uyarı, kaynak)
+- `src/data/geo/`, `public/topo/`, `public/gpx/`: `npm run routes` çıktısı, elle değiştirmeyin
+- `content/rehber/*.md`: yazılar. `{{km:rota}}`, `{{sure:rota}}`, `{{rotalar:a,b}}` gibi kısa kodlar sayıları veriden alır
+- `src/data/site.ts`: iletişim bilgileri ve deney anahtarları
+- `src/data/photos.ts`: fotoğraflar, sahipleri, lisansları
 
-```sh
-npm run lint -- --max-warnings=0
-npm run typecheck
-npm test
-npm run build
-npm run check:export
-npm start
-```
+## Sık işler
 
-Önizleme `http://localhost:3333` adresindedir; `PORT` ile değiştirilebilir. `next start`, statik export için kullanılmaz. GitHub Actions aynı kontrolleri çalıştırır ve `out/` dosyalarını artifact olarak saklar.
+**Bir rotayı yürüdünüz.** `src/data/routes.ts` içinde rotaya `verified: { date: '2027-03-14', by: 'Ad Soyad' }` ekleyin. Sayfada “haritadan ölçüldü” ibaresi doğrulama tarihine döner. Yürünmemiş rotaya eklemeyin.
 
-## İçerik ve veri
+**Fotoğraf kaldırma isteği geldi.** `src/data/photos.ts` içinden satırı ve eşleşmesini, `public/foto/` içinden iki dosyayı silin.
 
-- `src/data/company.ts`: firma kimliği, telefon, adres, sosyal bağlantılar ve analiz kimliği.
-- `src/data/products.ts`: 20 ürün. Model özellikleri satış öncesi teyit edilir; temsili fotoğraflar etiketlenir ve Product şemasına eklenmez.
-- `src/data/guidesData.json`: 30 rehber; gerçek düzenleme tarihi `updatedDate`, kaynaklar `sources` alanında tutulur.
-- `DESIGN.md`: mevcut ANKURT tasarımının kuralları.
-- `docs/CONTENT-VERIFICATION.md`: işletme tarafından teyit edilecek bilgiler.
-- `docs/DEPLOYMENT.md`: Cloudflare yayını, alan adı ve geri alma.
-- `docs/QA.md`: doğrulama kapsamı ve bilinen sınırlar.
+**Orman yasağı kararı değişti.** `src/lib/walk.ts` içindeki `forestBan` ve `content/rehber/orman-giris-yasagi-antalya.md`.
 
-Ürün şemasına fiyat, stok, yorum veya teslim/iade koşulları yalnızca doğrulanıp sayfada görünür biçimde yayımlandığında eklenmelidir. Eksik bilgi yerine veri üretilmez. Temel Product kimliği tek başına Google ürün zengin sonucuna uygunluk sağlamayabilir.
+**Deneyi kapatmak.** `src/data/site.ts` içindeki `experiments` anahtarını `false` yapın. O kümenin sayfaları noindex olur ve `sitemap-deney.xml` dosyasından çıkar. Asıl sayfalar etkilenmez.
 
-## İletişim ve ölçüm
+## Deneyler
 
-Teklif formu WhatsApp'ta düzenlenebilir bir mesaj hazırlar; otomatik mesaj göndermez. `whatsapp_handoff` bir iletişim niyetidir, gönderilmiş talep veya satış değildir. Ad, telefon, konum ve serbest metin analiz olaylarına eklenmez.
+| Küme | Sayfa | Risk |
+| --- | --- | --- |
+| Rota ve ay (`/rotalar/x/ocak/`) | 228 | En riskli küme: Google bunu “ölçeklenmiş içerik” sayabilir |
+| Karşılaştırma (`/karsilastir/`) | çiftler | Orta |
+| İngilizce (`/en/`) | 20 | Düşük |
 
-Google Analytics izin verilene kadar yüklenmez. Harita kullanıcı tıklayınca yüklenir. Analiz tercihi sayfa altından değiştirilebilir.
+Search Console’da `sitemap-deney.xml` ayrı izlenir. 8-12 hafta sonra sayfaların çoğu “tarandı, dizine eklenmedi” durumundaysa rota-ay kümesini kapatın.
+
+## Yayına alma
+
+1. Cloudflare tarafındaki “Yayın geçici olarak durduruldu” 503 yanıtını kaldırın (depo dışında ayarlı).
+2. Cloudflare’de yapay zekâ botlarını engelleyen ayar açıksa kapatın; `robots.txt` onlara izin verir ama güvenlik duvarı önce çalışır.
+3. Yayın dalına birleştirin, `https://ankurt.com/rotalar/` ve `https://ankurt.com/sitemap.xml` adreslerini kontrol edin.
+4. Search Console ve Bing Webmaster Tools’a `sitemap.xml` gönderin.
+5. `npm run indexnow` çalıştırın.
+
+Harita verisi © OpenStreetMap katkıcıları, ODbL. Hava verisi NASA POWER.

@@ -18,6 +18,11 @@ const MIME_TYPES = {
   '.webp': 'image/webp',
   '.avif': 'image/avif',
   '.svg': 'image/svg+xml',
+  '.txt': 'text/plain; charset=utf-8',
+  '.md': 'text/markdown; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
+  '.csv': 'text/csv; charset=utf-8',
+  '.gpx': 'application/gpx+xml',
   '.woff2': 'font/woff2',
   '.ico': 'image/x-icon',
 };

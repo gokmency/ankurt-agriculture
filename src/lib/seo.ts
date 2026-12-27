@@ -1,79 +1,77 @@
 import type { Metadata } from 'next';
-import { company } from '@/data/company';
+import { site } from '@/data/site';
 
-type PageMetadataOptions = {
+export const abs = (path = '/') => new URL(path, `${site.url}/`).toString();
+
+type Options = {
   title: string;
   description: string;
   path: string;
-  type?: 'website' | 'article';
-  index?: boolean;
-  keywords?: string[];
   image?: string;
-  publishedTime?: string;
-  modifiedTime?: string;
+  index?: boolean;
+  article?: { published: string; updated: string };
+  /** Aynı içeriğin Markdown kopyası */
+  markdown?: string;
+  languages?: Record<string, string>;
+  locale?: string;
 };
 
-export function absoluteUrl(path = '/') {
-  return new URL(path, `${company.seo.siteUrl}/`).toString();
-}
-
-export function createPageMetadata({
-  title,
-  description,
-  path,
-  type = 'website',
-  index = true,
-  keywords,
-  image,
-  publishedTime,
-  modifiedTime,
-}: PageMetadataOptions): Metadata {
-  const canonical = absoluteUrl(path);
-  const socialImage = absoluteUrl(image || company.seo.ogImage);
-  const socialTitle = title.includes('ANKURT')
-    ? title
-    : `${title} | ANKURT Tarım Makinaları`;
-
+export function pageMeta({ title, description, path, image = '/og/ankurt.jpg', index = true, article, markdown, languages, locale = 'tr_TR' }: Options): Metadata {
+  const url = abs(path);
+  const full = title.includes(site.name) ? title : `${title} | ${site.name}`;
   return {
-    title: title.includes('ANKURT') ? { absolute: title } : title,
+    title: { absolute: full.length > 68 ? title : full },
     description,
-    keywords,
-    alternates: { canonical },
-    robots: {
-      index,
-      follow: true,
-      googleBot: {
-        index,
-        follow: true,
-        'max-image-preview': 'large',
-        'max-snippet': -1,
-        'max-video-preview': -1,
-      },
+    alternates: {
+      canonical: url,
+      languages: languages && Object.fromEntries(Object.entries(languages).map(([k, v]) => [k, abs(v)])),
+      types: { 'application/rss+xml': abs('/feed.xml'), ...(markdown ? { 'text/markdown': abs(markdown) } : {}) },
     },
+    robots: { index, follow: true, googleBot: { index, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
     openGraph: {
-      title: socialTitle,
+      title,
       description,
-      url: canonical,
-      siteName: company.nameFull,
-      locale: 'tr_TR',
-      type,
-      images: [
-        {
-          url: socialImage,
-          width: 1200,
-          height: 630,
-          alt: `${company.nameFull} — ${company.tagline}`,
-        },
-      ],
-      ...(type === 'article'
-        ? { publishedTime, modifiedTime, authors: [company.nameFull] }
-        : {}),
+      url,
+      siteName: site.name,
+      locale,
+      images: [{ url: abs(image), width: 1200, height: 630, alt: title }],
+      ...(article ? { type: 'article', publishedTime: article.published, modifiedTime: article.updated } : { type: 'website' }),
     },
-    twitter: {
-      card: 'summary_large_image',
-      title: socialTitle,
-      description,
-      images: [socialImage],
-    },
+    twitter: { card: 'summary_large_image', title, description, images: [abs(image)] },
   };
 }
+
+const orgId = `${site.url}/#kurum`;
+
+export const orgLd = {
+  '@type': 'Organization',
+  '@id': orgId,
+  name: site.name,
+  url: site.url,
+  logo: abs('/icon-512.png'),
+  description: site.description,
+  parentOrganization: { '@type': 'Organization', name: site.owner.name, url: site.owner.url },
+  publishingPrinciples: abs('/yontem/'),
+  contactPoint: { '@type': 'ContactPoint', email: site.email, contactType: 'editorial' },
+};
+
+export const websiteLd = {
+  '@type': 'WebSite',
+  '@id': `${site.url}/#site`,
+  url: site.url,
+  name: site.name,
+  alternateName: site.tagline,
+  inLanguage: 'tr',
+  publisher: { '@id': orgId },
+};
+
+export const publisher = { '@id': orgId };
+
+export function crumbsLd(items: { name: string; path: string }[]) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.path) })),
+  };
+}
+
+export const graph = (...nodes: object[]) => ({ '@context': 'https://schema.org', '@graph': nodes });

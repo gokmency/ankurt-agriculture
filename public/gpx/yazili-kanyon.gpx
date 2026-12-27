@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ankurt.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Giriş - Yazılı Kanyon</name><desc>Haritadan derlendi; arazide dogrulanmadi. Harita verisi (c) OpenStreetMap katkicilari, ODbL.</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="37.46254" lon="30.90998"><name>Su</name></wpt>
+<trk><name>Giriş - Yazılı Kanyon</name><trkseg>
+<trkpt lat="37.457709" lon="30.908392"><ele>324</ele></trkpt>
+<trkpt lat="37.458157" lon="30.908426"><ele>326</ele></trkpt>
+<trkpt lat="37.458605" lon="30.908395"><ele>327</ele></trkpt>
+<trkpt lat="37.459026" lon="30.908205"><ele>327</ele></trkpt>
+<trkpt lat="37.459412" lon="30.907916"><ele>326</ele></trkpt>
+<trkpt lat="37.459751" lon="30.907547"><ele>322</ele></trkpt>
+<trkpt lat="37.460007" lon="30.907087"><ele>318</ele></trkpt>
+<trkpt lat="37.460183" lon="30.906568"><ele>313</ele></trkpt>
+<trkpt lat="37.460267" lon="30.906012"><ele>310</ele></trkpt>
+<trkpt lat="37.460440" lon="30.905504"><ele>310</ele></trkpt>
+<trkpt lat="37.460806" lon="30.905188"><ele>311</ele></trkpt>
+<trkpt lat="37.461219" lon="30.904964"><ele>314</ele></trkpt>
+<trkpt lat="37.461662" lon="30.904941"><ele>317</ele></trkpt>
+<trkpt lat="37.462087" lon="30.905096"><ele>320</ele></trkpt>
+<trkpt lat="37.462496" lon="30.905307"><ele>322</ele></trkpt>
+<trkpt lat="37.462791" lon="30.905729"><ele>323</ele></trkpt>
+<trkpt lat="37.462963" lon="30.906250"><ele>323</ele></trkpt>
+<trkpt lat="37.463012" lon="30.906808"><ele>323</ele></trkpt>
+<trkpt lat="37.462876" lon="30.907340"><ele>323</ele></trkpt>
+<trkpt lat="37.462747" lon="30.907882"><ele>325</ele></trkpt>
+<trkpt lat="37.462605" lon="30.908419"><ele>327</ele></trkpt>
+<trkpt lat="37.462391" lon="30.908916"><ele>329</ele></trkpt>
+<trkpt lat="37.462110" lon="30.909356"><ele>331</ele></trkpt>
+<trkpt lat="37.462025" lon="30.909912"><ele>331</ele></trkpt>
+<trkpt lat="37.462013" lon="30.910477"><ele>331</ele></trkpt>
+<trkpt lat="37.462294" lon="30.910610"><ele>330</ele></trkpt>
+<trkpt lat="37.462613" lon="30.910719"><ele>329</ele></trkpt>
+</trkseg></trk>
+</gpx>

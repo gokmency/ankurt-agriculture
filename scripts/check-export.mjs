@@ -1,28 +1,60 @@
+// Derlenen siteyi (out/) denetler: kırık iç bağlantı, eksik ya da tekrarlı başlık, canonical, JSON-LD, site haritası.
 import fs from 'node:fs';
 import path from 'node:path';
-import assert from 'node:assert/strict';
-const out = path.resolve('out');
-const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
-const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => new URL(match[1]));
-assert.equal(urls.length, 60, 'Public sitemap route count changed: review intentionally');
-for (const url of urls) {
-  const file = path.join(out, url.pathname, 'index.html');
-  assert.ok(fs.existsSync(file), `Missing sitemap page ${url.pathname}`);
-  const html = fs.readFileSync(file, 'utf8');
-  assert.ok(html.includes(`rel="canonical" href="${url.href}"`), `Wrong canonical ${url.pathname}`);
-  assert.equal([...html.matchAll(/<h1[\s>]/g)].length, 1, `Expected one H1: ${url.pathname}`);
-  for (const match of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) JSON.parse(match[1]);
-  for (const match of html.matchAll(/href="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {
-    const target = decodeURIComponent(match[1]);
-    if (target.startsWith('//')) continue;
-    const local = path.join(out, target);
-    assert.ok(fs.existsSync(local) || fs.existsSync(path.join(local, 'index.html')), `Broken internal URL ${target} on ${url.pathname}`);
+
+const OUT = 'out';
+const SITE = 'https://ankurt.com';
+const errors = [];
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
+const files = new Set(walk(OUT).map((f) => `/${path.relative(OUT, f)}`));
+const exists = (p) => files.has(p) || files.has(`${p.replace(/\/?$/, '/')}index.html`) || p === '/';
+const attr = (h, re) => h.match(re)?.[1];
+const old = /0242 ?729|0532 ?171|G-EGSH9FKMWM|tarım makin|sahibinden/i;
+
+const pages = [...files].filter((f) => f.endsWith('/index.html'));
+const titles = new Map();
+const canon = new Map();
+const noindex = new Set();
+const linked = new Set(['/']);
+for (const f of pages) {
+  const html = fs.readFileSync(OUT + f, 'utf8');
+  const url = f.replace(/index\.html$/, '');
+  if (url === '/404/' || url === '/_not-found/') continue;
+  const fail = (m) => errors.push(`${url}: ${m}`);
+  const isEmbed = url.startsWith('/embed/');
+  const title = attr(html, /<title>([^<]*)<\/title>/);
+  const desc = attr(html, /<meta name="description" content="([^"]*)"/);
+  const c = attr(html, /<link rel="canonical" href="([^"]*)"/);
+  if (/<meta name="robots" content="[^"]*noindex/.test(html)) noindex.add(url);
+  if (!title) fail('başlık yok');
+  if ((html.match(/<h1[ >]/g) ?? []).length !== 1) fail('tek h1 olmalı');
+  if (old.test(html)) fail('eski müşteriden iz');
+  if (!isEmbed) {
+    if (!desc || desc.length < 50 || desc.length > 200) fail(`açıklama uzunluğu ${desc?.length}`);
+    if (c !== SITE + url) fail(`canonical ${c}`);
+    if (titles.has(title)) fail(`başlık tekrarı: ${titles.get(title)}`);
+    titles.set(title, url);
+  }
+  canon.set(url, c);
+  for (const [, raw] of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
+    try { if (!JSON.parse(raw)['@graph']?.length) fail('boş JSON-LD'); } catch { fail('bozuk JSON-LD'); }
+  }
+  const ids = new Set([...html.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]));
+  for (const [, tag, u] of html.matchAll(/<(a|img|link|script)[^>]*?(?:href|src)="([^"]+)"/g)) {
+    if (u.startsWith('#')) { if (!ids.has(decodeURIComponent(u.slice(1)))) fail(`çapa yok ${u}`); continue; }
+    const local = u.startsWith(SITE) ? u.slice(SITE.length) || '/' : u;
+    if (!local.startsWith('/') || local.startsWith('//')) continue;
+    const p = decodeURIComponent(local.split(/[?#]/)[0]);
+    if (!exists(p)) fail(`kırık bağlantı ${u}`);
+    if (tag === 'a') linked.add(p);
   }
 }
-const catalog = fs.readFileSync(path.join(out,'urunler/index.html'),'utf8');
-const productLinks = new Set([...catalog.matchAll(/href="\/urunler\/([^/]+)\/"/g)].map(m => m[1]).filter(slug=>slug!=='kategori'));
-assert.equal(productLinks.size,20,'Catalog must contain all product links without JavaScript');
-assert.ok(fs.existsSync(path.join(out, '404.html')));
-const pto = fs.readFileSync(path.join(out,'rehber/kuyruk-mili-pto-nedir-guvenli-kullanim/index.html'),'utf8');
-assert.match(pto, /https:\/\/www.hse.gov.uk\/agriculture\/topics\/machinery\/safe-use-3.htm/);
-console.log(`Export verified: ${urls.length} canonical pages, 20 prerendered product links, JSON-LD and internal URLs.`);
+const locs = ['rotalar', 'rehber', 'deney'].filter((n) => files.has(`/sitemap-${n}.xml`)).flatMap((n) => [...fs.readFileSync(`${OUT}/sitemap-${n}.xml`, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].slice(SITE.length)));
+for (const u of locs) {
+  if (!canon.has(u)) errors.push(`site haritasında olmayan sayfa ${u}`);
+  if (noindex.has(u)) errors.push(`site haritasında noindex sayfa ${u}`);
+  if (!linked.has(u)) errors.push(`hiçbir sayfadan bağlantı almıyor ${u}`);
+}
+for (const u of canon.keys()) if (!u.startsWith('/embed/') && !noindex.has(u) && !locs.includes(u)) errors.push(`site haritasında yok ${u}`);
+if (errors.length) { console.error([...new Set(errors)].slice(0, 60).join('\n')); console.error(`${errors.length} sorun`); process.exit(1); }
+console.log(`${pages.length} sayfa, ${locs.length} site haritası adresi temiz.`);
