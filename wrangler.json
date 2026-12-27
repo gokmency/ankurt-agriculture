@@ -5,5 +5,12 @@
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
-  }
+  },
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "ankurt.com",
+      "custom_domain": true
+    }
+  ]
 }

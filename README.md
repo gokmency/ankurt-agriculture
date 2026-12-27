@@ -42,12 +42,12 @@ Antalya çevresindeki yürüyüş rotalarının rehberi: 19 rota, 51 yazı, aç�
 
 Search Console’da `sitemap-deney.xml` ayrı izlenir. 8-12 hafta sonra sayfaların çoğu “tarandı, dizine eklenmedi” durumundaysa rota-ay kümesini kapatın.
 
-## Yayına alma
+## Yayın
 
-1. Cloudflare tarafındaki “Yayın geçici olarak durduruldu” 503 yanıtını kaldırın (depo dışında ayarlı).
-2. Cloudflare’de yapay zekâ botlarını engelleyen ayar açıksa kapatın; `robots.txt` onlara izin verir ama güvenlik duvarı önce çalışır.
-3. Yayın dalına birleştirin, `https://ankurt.com/rotalar/` ve `https://ankurt.com/sitemap.xml` adreslerini kontrol edin.
-4. Search Console ve Bing Webmaster Tools’a `sitemap.xml` gönderin.
-5. `npm run indexnow` çalıştırın.
+`main` dalına gelen her değişiklik Cloudflare Workers Builds ile yayına çıkar. `ankurt.com` alan adı `wrangler.json` içinden `ankurt-agriculture` Worker’ına bağlıdır.
+
+- **Siteyi geçici kapatmak:** önce `wrangler.json` içindeki `routes` satırını kaldırıp yayınlayın, sonra Cloudflare panelinden `ankurt.com` alan adını `ankurt-bakim` Worker’ına bağlayın. Satır durursa bir sonraki yayın siteyi yeniden açar.
+- **Yazı ekledikten sonra:** `npm run indexnow` Bing ve diğer IndexNow motorlarına haber verir. Google için Search Console kullanılır.
+- **Yapay zekâ botları:** `robots.txt` izin verir, ama Cloudflare’deki bot engeli önce çalışır; panelde kapalı olmalıdır.
 
 Harita verisi © OpenStreetMap katkıcıları, ODbL. Hava verisi NASA POWER.
