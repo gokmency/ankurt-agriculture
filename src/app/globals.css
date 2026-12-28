@@ -18,7 +18,7 @@ b, strong { font-weight: 550; }
 .top.over { position: absolute; inset: 0 0 auto; background: none; color: #fff; }
 .brand { text-decoration: none; }
 .wordmark { display: inline-flex; align-items: center; font-weight: 600; font-size: 1.6rem; letter-spacing: -0.045em; line-height: 1; white-space: pre; }
-.wordmark svg { width: 0.86em; height: 0.75em; margin-inline: 0.06em 0.02em; }
+.wordmark svg { width: 0.86em; height: 0.75em; margin-inline: 0.04em 0.3em; }
 .nav { display: flex; gap: 0.35rem; margin-left: auto; }
 .nav a { text-decoration: none; padding: 0.6rem 0.85rem; border-radius: 3rem; } .nav a:hover { background: color-mix(in srgb, currentColor 12%, transparent); } .nav a[aria-current] { box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 35%, transparent); }
 .nav-toggle { display: none; }
@@ -37,7 +37,7 @@ b, strong { font-weight: 550; }
 .isik-gorsel::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, #13202f8c, #13202f2e 38%, transparent 55%), linear-gradient(0deg, #0b1c28a6, transparent 22%); }
 .isik-rotalar { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; } .isik-rotalar.m { display: none; }
 .i-line { fill: none; stroke: #fff; stroke-linejoin: round; stroke-linecap: round; opacity: 0.92; } .i-gap { fill: none; stroke: #fff; stroke-dasharray: 1 7; stroke-linecap: round; opacity: 0.6; } .i-hit { fill: none; stroke: transparent; stroke-width: 36; } .i-bag { stroke: #ffffffb3; }
-.isik-rotalar text { fill: #fff; font-weight: 450; letter-spacing: -0.01em; } .isik-rotalar a:hover .i-line, .isik-rotalar a:focus-visible .i-line { stroke: #ff3b45; opacity: 1; } .isik-rotalar a:hover text { text-decoration: underline; } .isik-rotalar a { outline: none; }
+.isik-rotalar text { paint-order: stroke; stroke: #16242e59; stroke-width: 5px; stroke-linejoin: round; fill: #fff; font-weight: 450; letter-spacing: -0.01em; } .isik-rotalar a:hover .i-line, .isik-rotalar a:focus-visible .i-line { stroke: #ff3b45; opacity: 1; } .isik-rotalar a:hover text { text-decoration: underline; } .isik-rotalar a { outline: none; }
 .isik-metin { position: relative; z-index: 2; padding-top: clamp(6.5rem, 15svh, 10rem); max-width: none; pointer-events: none; } .isik-metin > * { pointer-events: auto; }
 .isik-metin h1 { font-size: clamp(2.9rem, 6.6vw, 6.4rem); letter-spacing: -0.05em; font-weight: 450; line-height: 0.98; max-width: 9.5em; }
 .isik-metin p { margin-block: 1.1rem 1.6rem; font-size: clamp(1.1rem, 1.5vw, 1.35rem); line-height: 1.42; max-width: 27em; font-weight: 400; }

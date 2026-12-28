@@ -77,7 +77,7 @@ export function Isik({ sahne, etiket, children }: { sahne: { d: Sahne; m: Sahne 
             {sahne[k].routes.map((r, n) => {
               const e = etiket[r.slug];
               const s = k === 'd' ? 1 : 2.5;
-              const top = r.at[1] - (k === 'd' ? [92, 150, 118, 64][n % 4] : [230, 400, 300, 180][n % 4]);
+              const top = r.at[1] - (k === 'd' ? [92, 150, 118, 64][n % 4] : [230, 150, 300, 180][n % 4]);
               return (
                 <Link key={r.slug} href={`/rotalar/${r.slug}/`} aria-label={`${e.name}, ${e.meta}`} tabIndex={k === 'm' ? -1 : undefined}>
                   <path className="i-hit" d={r.d} />
