@@ -86,3 +86,6 @@
 .foot h2 { font-size: 1rem; color: #f4c698; letter-spacing: 0; margin-bottom: 0.6rem; } .foot ul { list-style: none; padding: 0; } .foot li a { display: inline-block; padding: 0.3rem 0; text-decoration: none; } .foot li a:hover { text-decoration: underline; }
 .foot-note { margin-top: 3rem; font-size: 0.9rem; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; }
 @media (max-width: 52rem) { .foot-grid { grid-template-columns: 1fr 1fr; } .foot-grid > :first-child { grid-column: 1 / -1; } }
+
+/* Bu yazı tipinde eşit genişlikli rakamlar harfleri de daktiloya çeviriyor */
+* { font-variant-numeric: normal !important; }

@@ -1,4 +1,3 @@
- 
 /* Afişler: her bölgenin kendi mürekkepleri var. node mk-posters.mjs k n */
 import fs from 'node:fs';import{poster}from'./poster.mjs';import{sharp}from'./lib.mjs';
 export const pal={
@@ -10,7 +9,7 @@ export const pal={
 export const bolge=Object.fromEntries([...fs.readFileSync('/home/claude/ankurt-agriculture/src/data/routes.ts','utf8').matchAll(/slug: '([^']+)'(?:(?!slug: ')[\s\S])*?region: '([^']+)'/g)].map(m=>[m[1],m[2]]));
 const O='/home/claude/w/shared/public/afis';fs.mkdirSync(O,{recursive:true});fs.mkdirSync('out/afis',{recursive:true});
 const S=Object.keys(bolge).filter(s=>pal[bolge[s]]);const [k,n]=process.argv.slice(2).map(Number);
-if(process.argv[1].endsWith("mk-posters.mjs"))for(const s of S.filter((_,i)=>i%n===k)){const f=`out/afis/${s}.png`;if(fs.existsSync(f))continue;await poster(s,{W:1080,H:1440,pal:pal[bolge[s]],out:f});
+if(process.argv[1].endsWith("mk-posters.mjs"))for(const s of S.filter((_,i)=>i%n===k)){const f=`out/afis/${s}.png`;if(fs.existsSync(f))continue;const es=S.filter(x=>bolge[x]===bolge[s]),n=es.length,i=es.indexOf(s);const sy=(n===3?[.27,.14,.23]:[.3,.17,.13,.24])[i],sx=(n===3?[.3,.5,.68]:[.28,.42,.56,.7])[i];/* güneş şerit boyunca doğup alçalır */await poster(s,{W:1080,H:1440,pal:{...pal[bolge[s]],sx,sy},out:f});
  for(const w of [1080,540]){await sharp(f).resize(w).avif({quality:60,effort:4}).toFile(`${O}/${s}-${w}.avif`);if(w===540)await sharp(f).resize(w).webp({quality:78}).toFile(`${O}/${s}-${w}.webp`);}console.log(s);}
 if(k===0&&process.argv[1].endsWith("mk-posters.mjs")){const p=pal['kemer-tahtali'];
  const d='out/afis/on-d.png',m='out/afis/on-m.png';
