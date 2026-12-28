@@ -13,14 +13,9 @@ const tr = [
 ] as const;
 const en = [['/en/', 'Routes'], ['/', 'Türkçe']] as const;
 
-/** Kırmızı beyaz yol işareti: üstünde iki kulak gibi iki sivri uç */
-export function Mark() {
-  return (
-    <svg viewBox="0 0 34 40" aria-hidden="true">
-      <path d="M2 21V2l8 6h14l8-6v19z" fill="#fff" />
-      <path d="M2 21h30v17H2z" fill="#d5202e" />
-    </svg>
-  );
+/** İki kelimenin arasında, patikadaki kırmızı beyaz boya işareti durur. */
+export function Brand() {
+  return <span className="wordmark">Ankurt <svg viewBox="0 0 30 26" aria-hidden="true"><path d="M2.5 3.6 28 1l-1 8.6L1.6 11.8Z" fill="currentColor" /><path d="M3 15.8 28.4 13.4l-1.3 8.400L1.9 24.6Z" fill="var(--accent)" /></svg> Rota</span>;
 }
 
 export function Header({ lang = 'tr' }: { lang?: 'tr' | 'en' }) {
@@ -28,10 +23,12 @@ export function Header({ lang = 'tr' }: { lang?: 'tr' | 'en' }) {
   const [openAt, setOpenAt] = useState<string | null>(null);
   const open = openAt === path;
   const items = lang === 'tr' ? tr : en;
+  // Büyük görselle açılan sayfalarda menü görselin üstüne biner.
+  const over = path === '/' || /^\/rotalar\/[^/]+\/$/.test(path);
   return (
-    <header className="top">
+    <header className={`top${over ? ' over' : ''}${open ? ' opened' : ''}`}>
       <div className="wrap">
-        <Link href={lang === 'tr' ? '/' : '/en/'} className="brand"><Mark />ankurt</Link>
+        <Link href={lang === 'tr' ? '/' : '/en/'} className="brand"><Brand /></Link>
         <button type="button" className="nav-toggle" aria-expanded={open} aria-controls="menu" onClick={() => setOpenAt(open ? null : path)}>
           {open ? (lang === 'tr' ? 'Kapat' : 'Close') : lang === 'tr' ? 'Menü' : 'Menu'}
         </button>

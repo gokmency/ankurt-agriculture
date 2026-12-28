@@ -1,9 +1,11 @@
 import Link from 'next/link';
+import { Arazi } from '@/components/Arazi';
 import { RouteMap } from '@/components/RouteMap';
 import { DepartTool } from '@/components/Tools';
 import { AskLinks, Crumbs, JsonLd, LevelMark, PhotoFigure, RouteRow, toRow } from '@/components/ui';
 import { photoFor } from '@/data/photos';
 import { experiments, site } from '@/data/site';
+import { cizgiler } from '@/lib/arazi';
 import { articlesFor } from '@/lib/articles';
 import { updatedOf } from '@/lib/dates';
 import { roundTrip, verdictClass } from '@/lib/months';
@@ -43,10 +45,15 @@ export default async function Page({ params }: Props) {
         { '@type': 'WebPage', '@id': url, url, name: walkTitle(r.name), dateModified: updatedOf(`/rotalar/${r.slug}/`), publisher, mainEntity: { '@id': `${url}#rota` } },
         { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       )} />
+      <section className="rota-kapak">
+        <Arazi slug={r.slug} name={r.name} line={cizgiler[r.slug]} sizes="100vw" priority ust animate />
+        <div className="wrap">
+          <Crumbs items={crumbs} />
+          <h1>{walkTitle(r.name)}</h1>
+        </div>
+      </section>
       <div className="wrap head">
-        <Crumbs items={crumbs} />
-        <h1>{walkTitle(r.name)}</h1>
-        <p className="lead" style={{ marginTop: '1rem' }}>{routeAnswer(r)}</p>
+        <p className="lead">{routeAnswer(r)}</p>
         <dl className="facts">
           <div><dt>Mesafe</dt><dd>{num(r.km)} km</dd></div>
           <div><dt>Süre, molasız</dt><dd>{duration(r.minutes)}</dd></div>
@@ -98,7 +105,7 @@ export default async function Page({ params }: Props) {
           </section>
           <section className="stack"><h2>En geç kaçta çıkmalısınız?</h2><DepartTool routes={[toolRoute(r)]} initial={r.slug} /></section>
           <section className="stack"><h2>Sık sorulan sorular</h2>{faq.map((f) => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}</section>
-          <section className="stack"><h2>Kaynaklar</h2><p>Mesafe, yükseklik ve su noktaları harita verisinden ölçüldü. {r.verified ? `${r.verified.by} rotayı ${dateTr(r.verified.date)} günü yürüyüp doğruladı.` : 'Rota henüz sahada yürünüp doğrulanmadı.'} Son güncelleme: {dateTr(updatedOf(`/rotalar/${r.slug}/`))}. <Link href="/yontem/">Nasıl ölçüyoruz</Link></p><ul>{r.sources.map(([l, u]) => <li key={u}><a href={u} rel="noopener">{l}</a></li>)}<li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a>, NASA POWER</li></ul></section>
+          <section className="stack"><h2>Kaynaklar</h2><p>Mesafe, yükseklik ve su noktaları harita verisinden ölçüldü. Üstteki görsel fotoğraf değil, yükseklik verisinden çizim; yükseklikler 1,35 kat abartılı. {r.verified ? `${r.verified.by} rotayı ${dateTr(r.verified.date)} günü yürüyüp doğruladı.` : 'Rota henüz sahada yürünüp doğrulanmadı.'} Son güncelleme: {dateTr(updatedOf(`/rotalar/${r.slug}/`))}. <Link href="/yontem/">Nasıl ölçüyoruz</Link></p><ul>{r.sources.map(([l, u]) => <li key={u}><a href={u} rel="noopener">{l}</a></li>)}<li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a>, NASA POWER</li></ul></section>
         </div>
         <aside className="side">
           {reads.length > 0 && <section><h2>Bu rotayla ilgili</h2><ul>{reads.map((a) => <li key={a.slug}><Link href={`/rehber/${a.slug}/`}>{a.title}</Link></li>)}</ul></section>}

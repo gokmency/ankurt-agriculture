@@ -6,7 +6,7 @@ import { Header } from '@/components/Header';
 import { site } from '@/data/site';
 
 export const metadata: Metadata = { metadataBase: new URL(site.url), title: { default: `${site.name}, ${site.tagline}`, template: `%s | ${site.name}` }, description: site.description, icons: { icon: [{ url: '/icon.svg', type: 'image/svg+xml' }, { url: '/icon-192.png', sizes: '192x192' }], apple: '/apple-icon.png' } };
-export const viewport: Viewport = { themeColor: '#17382f' };
+export const viewport: Viewport = { themeColor: '#0f2f3d' };
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (

@@ -12,7 +12,7 @@ export function RegionMap({ w, h, routes, places, active, label, seaLabel = 'Ant
   return (
     <>
       <svg className={active ? 'region-map has-active' : 'region-map'} viewBox={`0 0 ${w} ${h}`} role="group" aria-label={label}>
-        <image href="/topo/bolge.svg" width={w} height={h} />
+        <image href="/arazi/bolge-1600.avif" width={w} height={h} />
         <text className="sea" x="1235" y="655">{seaLabel}</text>
         {routes.map((r) => (
           <Link key={r.slug} href={r.href} aria-label={`${r.name}, ${r.meta}`} className={active?.includes(r.slug) ? 'on' : undefined} onPointerEnter={() => setOver(r)} onPointerLeave={() => setOver(null)} onFocus={() => setOver(r)} onBlur={() => setOver(null)}>
@@ -23,7 +23,7 @@ export function RegionMap({ w, h, routes, places, active, label, seaLabel = 'Ant
         ))}
         {Object.entries(places).filter(([, [x]]) => x < w - 40).map(([name, [x, y]]) => (
           <g key={name}>
-            <circle cx={x} cy={y} r="6" fill="#17382f" stroke="#fff" strokeWidth="2.5" />
+            <circle cx={x} cy={y} r="6" fill="#fff" stroke="#0d2430" strokeWidth="2.5" />
             <text x={x - 12} y={y - 12} textAnchor="end">{name}</text>
           </g>
         ))}
