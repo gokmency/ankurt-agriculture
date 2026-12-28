@@ -32,7 +32,7 @@ const byRoute: Record<string, string> = {
   'beycik-tahtali': 'tahtali', 'beycik-ulupinar': 'ulupinar', termessos: 'termessos', 'koprulu-kanyon-selge': 'selge', 'lyrboton-duden': 'duden',
 };
 const byArticle: Record<string, string> = {
-  'likya-yolu-isaretleri': 'tabela', 'likya-yolu-rehberi': 'tabela', 'likya-yolu-nereden-baslanir': 'ovacik', 'likya-yolu-su-rehberi': 'sarnic', 'yanartas-nerede-nasil-gidilir': 'yanartas',
+  'likya-yolu-isaretleri': 'tabela', 'likya-yolu-rehberi': 'tabela', 'likya-yolu-nereden-baslanir': 'ovacik', 'likya-yolu-su-rehberi': 'sarnic', 'yanartas-nerede-nasil-gidilir': 'yanartas', 'ulupinar-rehberi': 'ulupinar', 'faralya-rehberi': 'ovacik',
 };
 
 export const photoFor = (route: string): Photo | undefined => photos[byRoute[route]];

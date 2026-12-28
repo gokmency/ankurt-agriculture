@@ -5,7 +5,7 @@ question: Olympos mu Çıralı mı, hangisinde kalmalı?
 answer: Denize yakın, sakin ve çocuklu bir tatil için Çıralı, antik kente yakın kalmak ve sosyal bir ortam için Olympos daha uygundur. İkisi aynı kumsalın iki ucundadır ve sahilden yürüyerek birbirine bağlanır. Otobüs ikisinin de içine girmez, ana yoldaki ayrı kavşaklardan 15-20 dakikalık dolmuşla inilir. Yanartaş Çıralı tarafındadır.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: adrasan-olympos, cirali-yanartas-ulupinar, cirali-tekirova-sahil
 related: yanartas-nerede-nasil-gidilir, antalya-antik-kent-yuruyusleri, likya-yolu-3-gunluk-plan, antalya-deniz-kenari-yuruyus
 sources:
@@ -65,7 +65,7 @@ Bakanlığın sayfasında kış saatleri 1 Kasım-30 Nisan için 08.00-17.00, gi
 
 Çıralı’dan en kolay seçenek alevlere çıkmaktır. Bilet, saat ve fener notları [Yanartaş rehberinde](/rehber/yanartas-nerede-nasil-gidilir/). Biraz daha yürümek isteyen [Ulupınar’a](/rotalar/cirali-yanartas-ulupinar/) devam eder. Tekirova’ya giden [kıyı yolu](/rotalar/cirali-tekirova-sahil/) ise {{km:cirali-tekirova-sahil}} uzunluğunda ve arada yerleşim yok, deneyimsiz bir grup için uygun değil.
 
-Olympos tarafında ana rota [Adrasan’dan Musa Dağı’nı aşan yol](/rotalar/adrasan-olympos/). {{cikis:adrasan-olympos}} çıkıştan sonra doğrudan antik kentin içine iner. Kültür Rotaları Derneği’nin verisini kullanan Sessiz Notalar, bu etabın Adrasan çıkışında kazı çalışmasının yolu bozduğunu Aralık 2026’da not düşmüş. Yola çıkmadan güncel durumu sorun. Bu mesafelerin tümü haritadan ölçüldü, sahada tek tek doğrulanmadı; hesabın nasıl yapıldığını [yöntem](/yontem/) sayfasında anlattık.
+Olympos tarafında ana rota [Adrasan’dan Musa Dağı’nı aşan yol](/rotalar/adrasan-olympos/). {{cikis:adrasan-olympos}} çıkıştan sonra doğrudan antik kentin içine iner. Kültür Rotaları Derneği’nin verisini kullanan Sessiz Notalar, bu etabın Adrasan çıkışında kazı çalışmasının yolu bozduğunu Aralık 2026’da not düşmüş. Yola çıkmadan güncel durumu sorun, koyun kendisi için [Adrasan rehberine](/rehber/adrasan-yuruyus-rehberi/) bakın. Bu mesafelerin tümü haritadan ölçüldü, sahada tek tek doğrulanmadı; hesabın nasıl yapıldığını [yöntem](/yontem/) sayfasında anlattık.
 
 İkisini birleştirmek de mümkün. Adrasan’dan yürüyüp Olympos’a inmek, bir gece kalmak, ertesi gün kumsaldan Çıralı’ya geçip Yanartaş’a çıkmak dengeli bir iki gün eder. Bunu üçe çıkaran planı [üç günlük Likya Yolu](/rehber/likya-yolu-3-gunluk-plan/) yazısında bulursunuz.
 

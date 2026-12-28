@@ -5,10 +5,12 @@ question: Termessos nasıl gezilir, ne kadar sürer?
 answer: Termessos, Antalya’ya yaklaşık 35 km uzakta, Güllük Dağı’nda bir antik kenttir. Milli park kapısından otoparka 9 km dağ yolu çıkar, gerisi yürüyüştür. Otopark, tiyatro ve nekropolü bağlayan tur 2,8 km’dir ve molasız 1 saat 15 dakika sürer. Kalıntılara bakarak gezmek için 3 saat ayırın. İçeride su satılmaz.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: termessos, koprulu-kanyon-selge, lyrboton-duden
 related: antalya-antik-kent-yuruyusleri, antalya-yarim-gunluk-yuruyus, antalya-cocukla-doga-yuruyusu, lyrboton-kome-varsak-rehberi
 sources:
+  - TÜRSAB, 2027 müze ve ören yeri ücretleri | https://www.tursab.org.tr/duyurular/2027-yili-muze-ve-orenyeri-giris-ucretleri-hakkinda-duyuru
+  - Tarım ve Orman Bakanlığı DKMP, 2026 korunan alanlar ücret tarifesi | https://www.tarimorman.gov.tr/DKMP/Menu/39/Korunan-Alanlar-Ucret-Tarifesi
   - Kültür Portalı, Termessos | https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/termessos-
   - Türkiye Müzeleri, Antalya Termessos Örenyeri | https://turkishmuseums.com/museum/detail/1974-antalya-termessos-orenyeri/1974/1
   - Antalya İl Kültür ve Turizm Müdürlüğü, Termessos | https://antalya.ktb.gov.tr/TR-310935/termessos.html
@@ -31,9 +33,12 @@ Bakanlığın ören yeri sayfasında yazan bilgiler şöyle (Aralık 2026’da k
 | Kış, 1 Kasım-30 Nisan | 08.00-17.00, gişe 15.30’da kapanıyor |
 | Yaz dönemi | 08.00-19.00, gişe 17.00’de kapanıyor |
 | T.C. vatandaşı yetişkin | 200 TL |
+| Yabancı ziyaretçi | 3 €, 1 Nisan 2027’den itibaren 5 € |
 | 18 yaş altı ve 65 yaş üstü vatandaş | Ücretsiz |
 | Müzekart | Geçiyor |
 | Yiyecek ve su satışı | İçeride yok |
+
+Bir de milli park tarafı var. Güllük Dağı-Termessos, Tarım ve Orman Bakanlığı’nın 2026 tarifesinde kişi başı 95 TL, otomobil 285 TL ile yer alıyor. Bakanlıkların iki tarifesinin kapıda birlikte uygulanıp uygulanmadığını hiçbir resmî sayfada bulamadık, yanınızda ikisine yetecek para bulunsun.
 
 En çok kaçırılan ayrıntı gişe saati. Kışın saat dörtte kapıya gelen, resmî kapanışa bir saat olsa da içeri giremeyebilir. Öğleden önce orada olmayı hedefleyin.
 

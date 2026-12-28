@@ -5,10 +5,11 @@ question: Kaleköy’e (Simena) yürüyerek gidilir mi?
 answer: Evet, Kaleköy’e Üçağız’dan yürüyerek gidilir. Patika yaklaşık 2,4 km’dir, tek yön 45 dakika kadar sürer ve toplam çıkışı 70 metreyi geçmez. Köye araba yolu olmadığından diğer seçenek teknedir. Simena kalesi ücretlidir. Gidiş dönüş 5 km yürüyüş ve kale gezisi için yarım gün ayırın.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: ucagiz-andriake, aperlai-ucagiz
-related: limanagzi-yuruyus-mu-tekne-mi, antalya-antik-kent-yuruyusleri, likya-yolu-en-guzel-etaplar, likya-yolu-su-rehberi
+related: ucagiz-aperlai-rehberi, limanagzi-yuruyus-mu-tekne-mi, antalya-antik-kent-yuruyusleri, likya-yolu-en-guzel-etaplar, likya-yolu-su-rehberi
 sources:
+  - TÜRSAB, 2027 müze ve ören yeri ücretleri | https://www.tursab.org.tr/duyurular/2027-yili-muze-ve-orenyeri-giris-ucretleri-hakkinda-duyuru
   - Kültür Portalı, Simena | https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/simena
   - Türkiye Müzeleri, Antalya Simena Örenyeri | https://www.turkishmuseums.com/museum/detail/1972-antalya-simena-orenyeri/1972/1
   - Kültür Portalı, Theimussa Nekropolü | https://www.kulturportali.gov.tr/portal/theimussa-nekropolu
@@ -53,6 +54,7 @@ Kaleköy’e girmek için bilet gerekmez, kale için gerekir. Bakanlığın öre
 - Yaz, 1 Nisan-31 Ekim: 08.30-19.00, gişe 18.30’da kapanıyor
 - Kış, 1 Kasım-31 Mart: 08.30-17.30, gişe 17.00’de kapanıyor
 - T.C. vatandaşı yetişkin bileti 200 TL, 18 yaş altı ve 65 yaş üstü ücretsiz
+- Yabancı ziyaretçi 4 €, 1 Nisan 2027’den itibaren 5 €
 
 Kaleye köyün dar basamaklarından çıkılır. Bu basamaklar insanların evlerinin önünden geçiyor, avlulara girmeyin ve sesinizi kısık tutun. Köy birinci derece sit alanı, yeni yapı yok denecek kadar az.
 
@@ -66,7 +68,7 @@ Dönüşü tekneyle yapmak istiyorsanız fiyatı binmeden konuşun ve kişi baş
 
 ## Üçağız’a nasıl gidilir?
 
-Üçağız’a kara yoluyla Demre-Kaş hattından ayrılan yolla ulaşılır ve en rahatı özel araçtır. Köyün girişinde park yeri bulunur.
+Üçağız’a kara yoluyla Demre-Kaş hattından ayrılan yolla ulaşılır ve en rahatı özel araçtır. Köyün girişinde park yeri bulunur. Otobüs saatleri ve köyün öbür yönündeki Aperlai yolu [Üçağız ve Aperlai rehberinde](/rehber/ucagiz-aperlai-rehberi/).
 
 Toplu taşıma zayıf. Sessiz Notalar Üçağız, Demre, Antalya arasında günde bir otobüs olduğunu yazıyor. TrailSplits sezonda Kaş’tan minibüs ve tekne bulunduğunu, sezon dışında Demre’den taksi gerektiğini belirtiyor. Demre ile Kaş arasında minibüsler 30-60 dakikada bir. Arabasızsanız Kaş ya da Demre’de kalıp Üçağız’a bir tam gün ayırın.
 

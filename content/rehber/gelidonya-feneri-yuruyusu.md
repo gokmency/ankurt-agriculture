@@ -5,10 +5,11 @@ question: Gelidonya Feneri yürüyüşü kaç kilometre, nereden başlar?
 answer: Gelidonya Feneri yürüyüşü Kumluca’nın Karaöz köyünden başlar. Fener köyden 7,6 km uzaktadır, gidiş dönüş yaklaşık 15 km eder. Arabayla toprak yolda ilerleyip 4,7. kilometredeki park alanından başlayan, gidiş dönüş yaklaşık 6 km yürür. Fener deniz seviyesinden 220 metre kadar yukarıdadır, dik bölüm son 1,2 km’dir.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: karaoz-gelidonya-adrasan, adrasan-olympos
-related: likya-yolu-en-guzel-etaplar, likya-yolu-su-rehberi, likya-yolu-yalniz-yurumek, antalya-zor-yuruyus-rotalari
+related: adrasan-yuruyus-rehberi, likya-yolu-en-guzel-etaplar, likya-yolu-su-rehberi, likya-yolu-yalniz-yurumek, antalya-zor-yuruyus-rotalari
 sources:
+  - Kültür Rotaları Derneği, güzergâh değişiklikleri (5 Aralık 2026) | https://lycian-way.com/route-changes/
   - Kültür Portalı, Gelidonya Feneri | https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/gelidonya-feneri-
   - Sessiz Notalar, Likya Yolu rehberi | https://sessiznotalar.com/likya-yolu-rehberi
   - Trekopedia, Karaöz-Adrasan | https://trekopedia.com/karaoz-adrasan-47/
@@ -66,7 +67,7 @@ Devam etme kararını fenerde değil, sabah evde verin. Şu üç koşuldan biri 
 
 Sessiz Notalar fener ile Adrasan arasında telefonun çekmediğini belirtiyor. Bölge ıssızdır ve tek başına yürümek önerilmiyor. Tek yürümeyi düşünüyorsanız önce [Likya Yolu’nda yalnız yürümek](/rehber/likya-yolu-yalniz-yurumek/) yazısını okuyun.
 
-Adrasan’dan ertesi gün devam etmek isteyen [Musa Dağı üzerinden Olympos’a](/rotalar/adrasan-olympos/) yürüyebilir.
+Adrasan’dan ertesi gün devam etmek isteyen [Musa Dağı üzerinden Olympos’a](/rotalar/adrasan-olympos/) yürüyebilir. Dernek, bu etabın Adrasan çıkışındaki bir bölümünün Aralık 2026’da inşaat yüzünden bozulduğunu yazıyor; koyun ulaşımı ve konaklaması [Adrasan rehberinde](/rehber/adrasan-yuruyus-rehberi/).
 
 ## Su nerede var?
 

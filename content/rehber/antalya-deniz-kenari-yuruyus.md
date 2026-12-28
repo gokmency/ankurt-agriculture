@@ -5,7 +5,7 @@ question: Antalya’da deniz kenarında yürüyüş nerede yapılır?
 answer: Antalya’da denize en yakın kısa yürüyüş Tekirova-Phaselis yoludur; {{km:tekirova-phaselis}} boyunca en fazla {{tepe:tekirova-phaselis}} yüksekliğe çıkar ve üç koyda yüzülür. Kaş-Limanağzı {{sure:kas-limanagzi}} sürer ve yolu olmayan bir koyda biter. Tam gün için Üçağız-Andriake ({{km:ucagiz-andriake}}) ya da Çıralı-Tekirova ({{km:cirali-tekirova-sahil}}) seçilir.
 category: nerede-yurunur
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: kas-limanagzi, tekirova-phaselis, ucagiz-andriake, cirali-tekirova-sahil, aperlai-ucagiz, karaoz-gelidonya-adrasan, faralya-kabak, delikkemer-kalkan
 related: limanagzi-yuruyus-mu-tekne-mi, simena-kalekoy-yuruyusu, gelidonya-feneri-yuruyusu, kabak-koyu-yuruyusu
 sources:
@@ -26,7 +26,7 @@ Antalya kıyısında yürüyüşün sonunda rahatça denize girebileceğiniz rot
 
 {{ad:kas-limanagzi}} en özel duyguyu verendir, çünkü vardığınız koya araba gelmez. Kaş’ın içinden çıkar, Büyük Çakıl Plajı’nı geçer, kaya mezarlarının önünden iplerin yardımıyla kısa bir bölümü aşarsınız. İşletmeler sezonda açıktır, dönüşte deniz taksisi çalışır. Sezon dışında yiyeceğinizi taşıyın ve yolu geri yürüyeceğinizi hesaplayın. Kaya geçişi gözünüzü korkutuyorsa [tekne seçeneğine](/rehber/limanagzi-yuruyus-mu-tekne-mi/) bakın.
 
-{{ad:tekirova-phaselis}} yüzmeyi en çok hak eden değil, en kolay bulduran rota. Kültür Portalı kentin üç limanını yarımadanın kuzeyinde, kuzeydoğusunda ve güneybatısında sayıyor. Rüzgâr hangi taraftan esiyorsa öbür koya geçersiniz. Ören yerine giriş ücretlidir, Müzekart geçer.
+{{ad:tekirova-phaselis}} yüzmeyi en çok hak eden değil, en kolay bulduran rota. Kültür Portalı kentin üç limanını yarımadanın kuzeyinde, kuzeydoğusunda ve güneybatısında sayıyor. Rüzgâr hangi taraftan esiyorsa öbür koya geçersiniz. Ören yerine giriş ücretlidir, Müzekart geçer; plajlar ve saatler [Phaselis rehberinde](/rehber/phaselis-gezi-rehberi/).
 
 {{ad:faralya-kabak}} kumsala emekle varılan rotadır. Önce {{cikis:faralya-kabak}} tırmanıp {{tepe:faralya-kabak}} yükseklikteki sırtı aşar, sonra {{inis:faralya-kabak}} iner. Yürüyerek dönmek 600 metreden fazla çıkış demektir, dolmuş saatini önceden öğrenin. [Kabak yazısında](/rehber/kabak-koyu-yuruyusu/) iki yönün farkı var.
 

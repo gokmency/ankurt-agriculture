@@ -5,10 +5,11 @@ question: Yanartaş nerede ve nasıl gidilir?
 answer: Yanartaş, Antalya’nın Kemer ilçesinde, Çıralı kumsalının arkasındaki yamaçtadır. Antalya’dan Kumluca yönüne giden otobüsle Çıralı kavşağında inilir, oradan dolmuş ya da taksiyle sahile geçilir. Giriş kapısından alevlere yaklaşık 1 km taş basamaklı yol vardır ve çıkış 20-40 dakika sürer. 2026’da yetişkin bileti 95 TL idi, Müzekart geçmiyordu.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: cirali-yanartas-ulupinar, cirali-tekirova-sahil, adrasan-olympos
-related: olympos-mu-cirali-mi, antalya-arabasiz-doga-yuruyusu, likya-yolu-gunubirlik-rotalar, tahtali-dagi-yuruyerek-cikilir-mi
+related: ulupinar-rehberi, olympos-mu-cirali-mi, antalya-arabasiz-doga-yuruyusu, likya-yolu-gunubirlik-rotalar, tahtali-dagi-yuruyerek-cikilir-mi
 sources:
+  - Tarım ve Orman Bakanlığı DKMP, 2026 korunan alanlar ücret tarifesi | https://www.tarimorman.gov.tr/DKMP/Menu/39/Korunan-Alanlar-Ucret-Tarifesi
   - Kültür Portalı, Yanartaş | https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/yanartas
   - Seyahat Dergisi, Yanartaş 2026 ücret ve saatleri | https://seyahatdergisi.com/mekan/yanartas
   - Kemer Belediyesi, Çıralı Yanartaş | https://www.kemer.bel.tr/tr/tarihi-yerler/cirali-yanartas.html
@@ -33,7 +34,7 @@ Akşam gidip alevleri karanlıkta görmek istiyorsanız en rahat çözüm Çıra
 
 ## Giriş ücreti, saatler ve yanınıza alacaklarınız
 
-Aşağıdaki bilgiler 2026 yılına ait. Tarife her yıl değiştiği için gitmeden bir kez daha kontrol edin.
+Aşağıdaki bilgiler 2026 yılına ait. Yetişkin ücreti Tarım ve Orman Bakanlığı’nın tarifesinden, saatler Seyahat Dergisi’nin 26 Ekim 2026 kontrolünden. Tarife her yıl değiştiği için gitmeden bir kez daha bakın.
 
 | Konu | 2026’daki durum |
 | --- | --- |
@@ -62,7 +63,7 @@ Eski anlatılar alevlerin bir zamanlar çok daha gür olduğunu söylüyor. Şim
 
 İki seçenek var. İlki, otoparka arabayla gelip alevlere çıkmak ve aynı yoldan inmek. Bunun için mola dahil bir buçuk iki saat ayırmanız yeter. Çıralı merkezinden yürüyerek başlarsanız alevlere mesafe 3,4 km olur.
 
-İkincisi, alevleri geçip Likya Yolu üzerinden Ulupınar’a devam etmek. [Çıralı, Yanartaş, Ulupınar rotası](/rotalar/cirali-yanartas-ulupinar/) toplam {{km:cirali-yanartas-ulupinar}} ve molasız {{sure:cirali-yanartas-ulupinar}} sürüyor. Yanartaş’tan sonraki 5,3 km orman içinde, yaklaşık 345 metre daha çıkış var. En yüksek nokta {{tepe:cirali-yanartas-ulupinar}}. Sonunda dere kenarındaki lokantalara iniyorsunuz ve ana yola yakın olduğunuz için arabasız dönüş de kolaylaşıyor.
+İkincisi, alevleri geçip Likya Yolu üzerinden Ulupınar’a devam etmek. [Çıralı, Yanartaş, Ulupınar rotası](/rotalar/cirali-yanartas-ulupinar/) toplam {{km:cirali-yanartas-ulupinar}} ve molasız {{sure:cirali-yanartas-ulupinar}} sürüyor. Yanartaş’tan sonraki 5,3 km orman içinde, yaklaşık 345 metre daha çıkış var. En yüksek nokta {{tepe:cirali-yanartas-ulupinar}}. Sonunda dere kenarındaki lokantalara iniyorsunuz ve ana yola yakın olduğunuz için arabasız dönüş de kolaylaşıyor. Lokantalar ve durak için [Ulupınar rehberine](/rehber/ulupinar-rehberi/) bakın.
 
 {{rotalar: cirali-yanartas-ulupinar, cirali-tekirova-sahil, adrasan-olympos}}
 

@@ -5,13 +5,13 @@ question: Antalya’da doğa yürüyüşü için en iyi rotalar hangileri?
 answer: İlk yürüyüş için Tekirova-Phaselis ({{km:tekirova-phaselis}}, neredeyse düz), tarih için Termessos ({{sure:termessos}}), yarım gün için Çıralı-Yanartaş-Ulupınar ({{km:cirali-yanartas-ulupinar}}), tam gün için Adrasan-Olympos ({{cikis:adrasan-olympos}} çıkış) iyi seçimdir. Dağ isteyen Beycik’ten Tahtalı’ya çıkar. Kıyı rotaları için en rahat aylar şubat, mart, nisan ve kasımdır.
 category: nerede-yurunur
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: tekirova-phaselis, termessos, cirali-yanartas-ulupinar, adrasan-olympos, beycik-tahtali, aperlai-ucagiz, koprulu-kanyon-selge, lyrboton-duden
 related: ilk-kez-doga-yuruyusu, antalya-kolay-yuruyus-rotalari, antalya-zor-yuruyus-rotalari, orman-giris-yasagi-antalya
 sources:
   - Kültür Rotaları Derneği, yürüyüşçüler için sık sorulanlar | https://cultureroutesinturkey.com/independent-trekkers/
   - Antalya Valiliği, 2026/3 sayılı orman yangınlarını önleme genelgesi | https://www.antalya.gov.tr/il-yazi-isleri-mudurlugu---20263-sayili-antalya-ili-orman-yanginlarini-onleme-genelgesi
-  - Kültür Portalı, Köprülü Kanyon Milli Parkı | https://kulturportali.gov.tr/turkiye/antalya/gezilecekyer/koprulu-kanyon-milli-parki
+  - Tarım ve Orman Bakanlığı DKMP, 2026 korunan alanlar ücret tarifesi | https://www.tarimorman.gov.tr/DKMP/Menu/39/Korunan-Alanlar-Ucret-Tarifesi
   - Kültür ve Turizm Bakanlığı, Likya Yolu Pafta 23: Musadağı-Olympos | https://likyayolu.ktb.gov.tr/tr
 ---
 Antalya’da yürüyecek yer bulmak kolay, doğru olanı seçmek zor. Aynı listede yarım saatlik kanyon gezintisi de var, on saatlik dağ geçişi de. Üstelik kilometre tek başına yanıltır: Beycik’ten Tahtalı’ya giden yol {{km:beycik-tahtali}}, Üçağız’dan Andriake’ye giden yol {{km:ucagiz-andriake}}. Kısa olan ilki {{sure:beycik-tahtali}} sürer, uzun olan ikincisi {{sure:ucagiz-andriake}}.
@@ -52,7 +52,7 @@ Tabloyu okurken önce çıkış sütununa bakın. Yüz metre tırmanış, bacağ
 
 **Fethiye ve Ölüdeniz** Muğla sınırındadır, listeye Likya Yolu burada başladığı için girdi. {{ad:ovacik-faralya}} rotası {{sure:ovacik-faralya}} sürer ve ilk gün için ağırdır. {{ad:faralya-kabak}} yarım gün ister, {{ad:kayakoy-oludeniz}} ise {{sure:kayakoy-oludeniz}} ile bölgenin en kısasıdır.
 
-**Antalya merkez ve kuzeyi** denizsizdir. Termessos, Köprülü Kanyon, Isparta’daki Yazılı Kanyon ve şehir kenarındaki Lyrboton Kome buradadır. Köprülü Kanyon Milli Parkı’na giriş Kültür Portalı’na göre ücretsizdir. Selge’ye tırmanan [Aziz Paul Yolu etabı](/rotalar/koprulu-kanyon-selge/) ise bölgenin en dik işidir.
+**Antalya merkez ve kuzeyi** denizsizdir. Termessos, Köprülü Kanyon, Isparta’daki Yazılı Kanyon ve şehir kenarındaki Lyrboton Kome buradadır. Köprülü Kanyon Milli Parkı’nın 2026 giriş tarifesi kişi başı 95 TL’ydi, Yazılı Kanyon’unki 55 TL. İkisini ayrı yazdık: [Köprülü Kanyon ve Selge](/rehber/koprulu-kanyon-selge-rehberi/), [Yazılı Kanyon](/rehber/yazili-kanyon-rehberi/). Selge’ye tırmanan [Aziz Paul Yolu etabı](/rotalar/koprulu-kanyon-selge/) ise bölgenin en dik işidir.
 
 ## Antalya’da doğa yürüyüşü ne zaman yapılır?
 

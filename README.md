@@ -1,6 +1,6 @@
 # Ankurt
 
-Antalya çevresindeki yürüyüş rotalarının rehberi: 19 rota, 51 yazı, açık veri. Next.js ile statik üretilir (`out/`), Cloudflare Workers üzerinde yayınlanır.
+Antalya çevresindeki yürüyüş rotalarının rehberi: 19 rota, 59 yazı, açık veri. Next.js ile statik üretilir (`out/`), Cloudflare Workers üzerinde yayınlanır.
 
 ## Komutlar
 

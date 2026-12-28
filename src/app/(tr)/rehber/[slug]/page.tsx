@@ -1,10 +1,12 @@
 import Link from 'next/link';
+import { RegionMap } from '@/components/RegionMap';
 import { AskLinks, Crumbs, JsonLd, PhotoFigure, RouteRow, toRow } from '@/components/ui';
 import { photoForArticle } from '@/data/photos';
 import { site } from '@/data/site';
 import { articles, categories, getArticle } from '@/lib/articles';
-import { getRoute } from '@/lib/routes';
+import { getRoute, overview } from '@/lib/routes';
 import { abs, graph, pageMeta, publisher } from '@/lib/seo';
+import { mapRoutes } from '@/lib/tables';
 import { dateTr } from '@/lib/text';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -39,6 +41,7 @@ export default async function Page({ params }: Props) {
         <article style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: '2rem' }}>
           <section className="answer" id="kisa-cevap"><h2>{a.question}</h2><p>{a.answer}</p></section>
           {photo && <PhotoFigure photo={photo} priority />}
+          {a.map && <figure id="harita" style={{ position: 'relative', margin: 0 }}><RegionMap w={overview.w} h={overview.h} routes={mapRoutes(a.routes.map(getRoute))} places={overview.places} label={a.map} /><figcaption className="muted"><small>{a.map}</small></figcaption></figure>}
           <div className="prose" dangerouslySetInnerHTML={{ __html: a.html }} />
           <section className="prose stack"><h2 id="kaynaklar">Kaynaklar</h2><ol>{a.sources.map((s) => <li key={s.url}><a href={s.url} rel="noopener">{s.label}</a></li>)}<li><Link href="/veri/">Ankurt rota verisi</Link>, OpenStreetMap ve NASA POWER’dan hesaplandı</li></ol><p className="muted"><small>Yazı yukarıdaki kaynaklardan yapay zekâ yardımıyla derlendi. Hata görürseniz <a href={`mailto:${site.email}?subject=${encodeURIComponent(`Düzeltme: ${a.title}`)}`}>bildirin</a>. <a href={`/md/${a.slug}.md`}>Düz metin sürümü</a></small></p></section>
         </article>

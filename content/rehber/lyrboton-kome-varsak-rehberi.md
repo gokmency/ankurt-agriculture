@@ -5,9 +5,9 @@ question: Lyrboton Kome nerede ve nasıl gezilir?
 answer: Lyrboton Kome, Antalya’nın Kepez ilçesinde, Varsak’ın yaslandığı tepede bir antik köydür. Şehir merkezinden arabayla yaklaşık 35 dakika sürer, Varsak otobüsleriyle de yaklaşılır. Perge’ye bağlı köy zeytinyağı üretimiyle geçiniyordu. İşlikler, Arete’nin kulesi, sarnıçlar, mezarlar ve kiliseler bir iki saatte gezilir. İsterseniz 5,7 km yürüyüp Düden Şelalesi’ne inersiniz.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: lyrboton-duden, termessos
-related: antalya-antik-kent-yuruyusleri, antalya-arabasiz-doga-yuruyusu, termessos-gezi-rehberi, antalya-kolay-yuruyus-rotalari
+related: duden-selalesi-yuruyus, antalya-antik-kent-yuruyusleri, antalya-arabasiz-doga-yuruyusu, termessos-gezi-rehberi, antalya-kolay-yuruyus-rotalari
 sources:
   - Kültür Portalı, Lyrboton Kome | https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/lyrboton-kome
   - Kepez Belediyesi, Lyrboton Kome Antik Kenti | https://www.kepez-bld.gov.tr/building_57_lyrboton-kome-antik-kenti
@@ -98,7 +98,7 @@ Gün batımına yakın saat manzara için iyi, tepeden Antalya ovası ve deniz g
 ## Sık sorulan sorular
 
 ### Lyrboton Kome’ye giriş ücretli mi?
-Belediyenin sayfasında ücret bilgisi yer almıyor. Gitmeden Kepez Belediyesi’ne sorun. Düden Şelalesi parkı ise ücretlidir.
+Belediyenin sayfasında ücret bilgisi yer almıyor. Gitmeden Kepez Belediyesi’ne sorun. Düden Şelalesi parkı ise ücretlidir, ayrıntısı [Düden Şelalesi yazısında](/rehber/duden-selalesi-yuruyus/).
 
 ### Lyrboton Kome gezmek ne kadar sürer?
 Yapılara bakarak bir ila iki saat. Düden’e yürüyecekseniz iki saat daha ekleyin.

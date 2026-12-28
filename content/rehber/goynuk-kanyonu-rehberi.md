@@ -2,16 +2,18 @@
 title: Göynük Kanyonu rehberi: giriş, yürüyüş, ulaşım ve su
 description: Göynük Kanyonu Antalya’ya yaklaşık 36 km. Girişten doğal havuza yürüyüş, parkurlar, kışın dere riski, ulaşım ve Likya Yolu bağlantısı bu rehberde.
 question: Göynük Kanyonu’nda ne kadar yürünür, giriş ücretli mi?
-answer: Göynük Kanyonu’nda girişten doğal havuza yaklaşık 2 km dere ve orman yolu yürünür, gidiş dönüş ve mola için 2-3 saat yeter. Giriş ücretlidir; Aralık 2026’da güncellenen bir rehber 250 TL yazıyordu. Kanyon Antalya’dan yaklaşık 36 km, Kemer’den 13 km uzaktadır. Kışın su yükselince kapanabilir, gitmeden arayın.
+answer: Göynük Kanyonu’nda girişten doğal havuza yaklaşık 2 km dere ve orman yolu yürünür, gidiş dönüş ve mola için 2-3 saat yeter. Giriş ücretlidir, 2026 resmî tarifesi kişi başı 95 TL’ydi; bot ve zipline ayrı satılır. Kanyon Antalya’dan yaklaşık 36 km, Kemer’den 13 km uzaktadır. Kışın su yükselince kapanabilir, gitmeden arayın.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: gedelme-goynuk, tekirova-phaselis
 related: antalya-yazin-serin-yerler, antalya-arabasiz-doga-yuruyusu, antalya-zor-yuruyus-rotalari, orman-giris-yasagi-antalya
 sources:
   - Antalya.tc, Göynük Kanyonu | https://antalya.tc/kesfet/kanyonlar/goynuk-kanyonu
   - Küre Ansiklopedi, Göynük Kanyonu | https://kureansiklopedi.com/tr/detay/goynuk-kanyonu-09d00
-  - Göynük Kanyonu işletmesi | https://www.goynukcanyon.com/tr
+  - Tarım ve Orman Bakanlığı DKMP, 2026 korunan alanlar ücret tarifesi | https://www.tarimorman.gov.tr/DKMP/Menu/39/Korunan-Alanlar-Ucret-Tarifesi
+  - Göynük Kanyonu işletmesi, sık sorulanlar | https://goynukcanyon.com/tr/faq
+  - Allcantrip, Göynük kanyonu fiyatları (25 Aralık 2026) | https://allcantrip.com/en/goynuk-canyon-kemer
   - Sessiz Notalar, Likya Yolu rehberi | https://sessiznotalar.com/likya-yolu-rehberi
   - Kültür Rotaları Derneği, yürüyüş planlama | https://lycian-way.com/plan
   - TrailSplits, Lycian Way etapları ve ulaşım | https://trailsplits.com/trails/lycian-way
@@ -26,9 +28,15 @@ Arabayla girişteki otoparka kadar çıkılır. Toplu taşımada Antalya’nın 
 
 ## Giriş ücreti ve saatler
 
-Kanyonun girişini bir tesis işletiyor. Aralık 2026’da güncellenen Sessiz Notalar rehberi girişi 250 TL olarak veriyor, daha eski bir kaynakta 180 TL geçiyor. Yani fiyat hızlı değişiyor. Etkinlik biletlerinin girişi kapsadığı yazıyor.
+Göynük Kanyonu tur güzergâhı, Tarım ve Orman Bakanlığı’nın 2026 tarifesinde birinci kategoride: kişi başı 95 TL, otomobil 285 TL. Bu, işletmenin alabileceği en yüksek tutar ve araç ücreti içindekileri kapsıyor. İnternette 180 ya da 250 TL yazan sayfalar da var, resmî tarifeyle örtüşmüyorlar. 2027 tarifesi bu satırlar yazılırken yayımlanmamıştı.
 
-Saat konusunda da kaynaklar tutmuyor. Aynı sayfanın bir yerinde 08.00-19.00, başka yerinde 09.00-18.30 yazılı. Güvenli plan, sabah 09.00’dan sonra gelip öğleden sonra bitirmek. Kışın mutlaka önceden arayın, yağışlı dönemde kanyon içi kapatılabiliyor.
+| Ne için | 2026’da görülen tutar | Kaynak |
+| --- | --- | --- |
+| Yürüyüş girişi, kişi | 95 TL | Bakanlık tarifesi |
+| Otomobille giriş | 285 TL | Bakanlık tarifesi |
+| Bot, kanyon ya da zipline, tek etkinlik | 25-30 € | İşletmenin sayfası ve eylül yorumları |
+
+İşletme kendi sayfasında açılışı 08.30, kapanışı 18.00 olarak veriyor ve etkinlik için kapanıştan en az 90 dakika önce gelinmesini istiyor. Kış saatini ayrıca yazmıyor. Güvenli plan, sabah 09.00 dolayında gelip öğleden sonra bitirmek. Kışın mutlaka önceden arayın, yağışlı dönemde kanyon içi kapatılabiliyor.
 
 ## Göynük Kanyonu’nda ne kadar yürünür?
 

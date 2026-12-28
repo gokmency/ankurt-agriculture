@@ -5,10 +5,11 @@ question: Antalya’da hangi antik kentlere yürüyerek gidilir?
 answer: Antalya’da yürüyüşle gezilen başlıca antik kentler Termessos ({{km:termessos}} tur), Phaselis ({{km:tekirova-phaselis}}), Olympos ({{km:adrasan-olympos}}), Aperlai, Simena, Selge ve Lyrboton Kome’dir. Aperlai’ye araç yolu yoktur, yalnızca yürüyerek ya da tekneyle varılır. İlk kez gidecek biri için en doyurucu kısa seçenek Termessos, en rahat olanı Phaselis yürüyüşüdür.
 category: nerede-yurunur
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: termessos, adrasan-olympos, tekirova-phaselis, aperlai-ucagiz, ucagiz-andriake, koprulu-kanyon-selge, lyrboton-duden, delikkemer-kalkan, kas-limanagzi
 related: termessos-gezi-rehberi, lyrboton-kome-varsak-rehberi, simena-kalekoy-yuruyusu, aziz-paul-yolu-rehberi
 sources:
+  - Tarım ve Orman Bakanlığı DKMP, 2026 korunan alanlar ücret tarifesi | https://www.tarimorman.gov.tr/DKMP/Menu/39/Korunan-Alanlar-Ucret-Tarifesi
   - Kültür Portalı, Phaselis Antik Kenti | https://kulturportali.gov.tr/turkiye/antalya/gezilecekyer/phaselis
   - Kültür Portalı, Lyrboton Kome Antik Kenti | https://kulturportali.gov.tr/turkiye/antalya/gezilecekyer/lyrboton-kome
   - Kültür Portalı, Köprülü Kanyon Milli Parkı ve Selge | https://kulturportali.gov.tr/turkiye/antalya/gezilecekyer/koprulu-kanyon-milli-parki
@@ -34,11 +35,11 @@ Antalya’da Aperlai’ye araç yolu yoktur; kente Boğazcık’tan yürüyerek 
 
 {{rotalar: tekirova-phaselis, adrasan-olympos, koprulu-kanyon-selge}}
 
-**Phaselis: az emek, çok kalıntı.** Kültür Portalı kentin MÖ 7. yüzyılda Rodoslu kolonistlerce kurulduğunun söylendiğini, MÖ 333’te İskender’in altın taçla karşılandığını yazıyor. Kuzey ve güney limanlarını bağlayan ana caddede yürürken iki yanda agoralar ve hamamlar sıralanır. Girişteki tek kemerli tak, Hadrianus’un MS 129’daki ziyareti için dikilmiştir. En iri yapı su kemerleridir. {{ad:tekirova-phaselis}} yürüyüşünü sabah yapın, kentin içine de en az bir saat ayırın.
+**Phaselis: az emek, çok kalıntı.** Kültür Portalı kentin MÖ 7. yüzyılda Rodoslu kolonistlerce kurulduğunun söylendiğini, MÖ 333’te İskender’in altın taçla karşılandığını yazıyor. Kuzey ve güney limanlarını bağlayan ana caddede yürürken iki yanda agoralar ve hamamlar sıralanır. Girişteki tek kemerli tak, Hadrianus’un MS 129’daki ziyareti için dikilmiştir. En iri yapı su kemerleridir. {{ad:tekirova-phaselis}} yürüyüşünü sabah yapın, kentin içine de en az bir saat ayırın. Bilet, saat ve gezi sırası [Phaselis rehberinde](/rehber/phaselis-gezi-rehberi/).
 
 **Olympos: ormandan inen kapı.** {{ad:adrasan-olympos}} rotası {{cikis:adrasan-olympos}} tırmanış ve bütün bir gün ister. Bakanlığın verdiği bilgiye göre Olympos, Likya Birliği’nde üç oy hakkı olan altı kentten biriydi ve MÖ 80’de korsanların eline geçti. Limandaki mezarlardan birinde gemi kabartması ve Kaptan Eudemos’un yazıtı vardır, kumsala çıkmadan arayın. Rota ören yerinin içinden geçtiği için bilet gerekir.
 
-**Selge: köprüden tiyatroya.** {{ad:koprulu-kanyon-selge}} Roma köprüsünde başlar, Altınkaya köyünün içindeki tiyatroda biter. Arada Adam Kayalar vardır. Neredeyse hep çıkıştır, {{cikis:koprulu-kanyon-selge}}. Milli parka giriş Kültür Portalı’na göre ücretsiz. Dönüş için araç ayarlamadıysanız aynı yolu inersiniz. Bu hat [Aziz Paul Yolu’nun](/rehber/aziz-paul-yolu-rehberi/) parçasıdır.
+**Selge: köprüden tiyatroya.** {{ad:koprulu-kanyon-selge}} Roma köprüsünde başlar, Altınkaya köyünün içindeki tiyatroda biter. Arada Adam Kayalar vardır. Neredeyse hep çıkıştır, {{cikis:koprulu-kanyon-selge}}. Milli parkın 2026 resmî giriş tarifesi kişi başı 95 TL’ydi; ayrıntısı [Köprülü Kanyon ve Selge rehberinde](/rehber/koprulu-kanyon-selge-rehberi/). Dönüş için araç ayarlamadıysanız aynı yolu inersiniz. Bu hat [Aziz Paul Yolu’nun](/rehber/aziz-paul-yolu-rehberi/) parçasıdır.
 
 ## Kentin içinde yürünen yer: Termessos
 
@@ -61,7 +62,7 @@ Hangi yapının nerede olduğunu ve gezme sırasını [Termessos gezi rehberinde
 | Olympos | Ücretli, Müzekart geçer | Kavşaktan dolmuş | {{sure:adrasan-olympos}}, {{zorluk:adrasan-olympos}} |
 | Simena (Kaleköy) | Kale ücretli | Yürüyerek ya da tekneyle | Rotanın ilk bölümü |
 | Aperlai | Gişe yok | Yürüyerek ya da tekneyle | {{sure:aperlai-ucagiz}}, {{zorluk:aperlai-ucagiz}} |
-| Selge | Milli park ücretsiz | Özel araç ya da tur | {{sure:koprulu-kanyon-selge}}, {{zorluk:koprulu-kanyon-selge}} |
+| Selge | Milli park tarifesi, 2026’da 95 TL | Özel araç ya da tur | {{sure:koprulu-kanyon-selge}}, {{zorluk:koprulu-kanyon-selge}} |
 | Delikkemer | Ücretsiz yürüyüş | Kalkan’dan taksi | {{sure:delikkemer-kalkan}}, {{zorluk:delikkemer-kalkan}} |
 
 Süreler haritadan hesaplandı, sahada denenmedi ve kalıntı gezmeye ayıracağınız zamanı içermez; [yöntemi](/yontem/) açıkladık. Ören yeri saatleri yaz ve kış dönemine göre değişir. Phaselis kışın 17.00’de kapanır. Gitmeden muze.gov.tr üzerinden o haftanın saatine bakın.

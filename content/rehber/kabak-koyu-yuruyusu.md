@@ -5,10 +5,12 @@ question: Kabak Koyu’na yürüyerek nasıl inilir, kaç saat sürer?
 answer: Kabak Koyu’na Likya Yolu üzerinden Faralya köyünden yürünür. Yol 6,5 km’dir ve molasız 3 saat 15 dakika sürer. Önce 649 metredeki orman sırtına tırmanılır, ardından denize kadar 630 metre inilir. Kısa seçenek, Kabak köyünden koya inen yaklaşık 1,5 km’lik dik yoldur. Fethiye’den kalkan 3-42 numaralı minibüs iki köyden de geçer.
 category: yerler
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: faralya-kabak, ovacik-faralya, kayakoy-oludeniz
-related: likya-yolu-nereden-baslanir, likya-yolu-3-gunluk-plan, kayakoy-oludeniz-yuruyusu, yuruyus-batonu-kullanimi
+related: faralya-rehberi, likya-yolu-nereden-baslanir, likya-yolu-3-gunluk-plan, kayakoy-oludeniz-yuruyusu, yuruyus-batonu-kullanimi
 sources:
+  - MUTTAŞ, 3-42 Fethiye-Faralya-Kabak hattı | https://ulasim.muttas.com.tr/hat/3-42-fethiye-faralya-kabak-99
+  - Fethiye TV, Faralya’da uçurum kenarı uyarısı (14 Ekim 2026) | https://www.fethiyetv.com/guvenli-turizm-icin-cam-teras-isteniyor
   - Sessiz Notalar, Likya Yolu rehberi | https://sessiznotalar.com/likya-yolu-rehberi
   - TrailSplits, Lycian Way etapları ve ulaşım | https://trailsplits.com/trails/lycian-way
   - GoTürkiye Fethiye, Kelebekler Vadisi ve Kabak | https://fethiye.goturkiye.com/tr/kelebekler-vadisi
@@ -53,13 +55,13 @@ Kişi başı 2 litre suyla çıkın. Haritada iki köyün çeşmeleri ve arada b
 
 ## Kelebekler Vadisi’ne buradan inilir mi?
 
-Kelebekler Vadisi’ne Faralya’dan inen halatlı bir geçit vardır, ama o geçit bu yürüyüşün parçası değildir ve tehlikelidir. Vadiyi yukarıdan izleyin, aşağıya inmek isterseniz Ölüdeniz’den tekneyle gidin.
+Kelebekler Vadisi’ne Faralya’dan inen halatlı bir geçit vardır, ama o geçit bu yürüyüşün parçası değildir ve tehlikelidir. Ekim 2026’da jandarma uçurum kenarına yürüyüşe kapalı olduğunu yazan levhalar koydu. Vadiyi yukarıdan izleyin, aşağıya inmek isterseniz Ölüdeniz’den tekneyle gidin.
 
-GoTürkiye, vadinin birinci derece doğal sit olduğunu, yapılaşmaya kapalı tutulduğunu ve 80’den fazla kelebek türü barındırdığını yazıyor. Kabak vadisi de endemik bitkileriyle anılıyor. Patikadan çıkmamak ve çöpü geri taşımak burada kibarlıktan fazlası. Pratik kurallar [doğada iz bırakmama](/rehber/dogada-iz-birakmama/) yazısında.
+GoTürkiye, vadinin birinci derece doğal sit olduğunu, yapılaşmaya kapalı tutulduğunu ve 80’den fazla kelebek türü barındırdığını yazıyor. Kabak vadisi de endemik bitkileriyle anılıyor. Patikadan çıkmamak ve çöpü geri taşımak burada kibarlıktan fazlası. Köyün kendisi için [Faralya rehberine](/rehber/faralya-rehberi/), pratik kurallar için [doğada iz bırakmama](/rehber/dogada-iz-birakmama/) yazısına bakın.
 
 ## Fethiye’den gidiş ve dönüş
 
-TrailSplits’in listelediği 2026 tarifesine göre 3-42 numaralı minibüs Fethiye’den Faralya ve Kabak’a 07.00-18.00 arasında saat başı kalkıyor. Dönüş seferleri 08.30-19.30 arasında. Kışın sefer azalabilir, son dönüşü sabah şoföre sorun.
+Fethiye’den Faralya ve Kabak’a 3-42 numaralı araç gider ve sefer sayısı mevsime göre çok değişir. MUTTAŞ’ın Aralık 2026 tarifesinde Fethiye’den yalnızca üç kalkış vardı: 07.00, 11.00 ve 17.00. Aynı araçların Faralya’dan dönüşü 08.30, 12.30 ve 18.30’daydı. Ekim 2026’da ise gün boyu sekiz sefer yapılıyordu. Kışın bir seferi kaçırmak birkaç saat beklemek demek, bu yüzden dönüş saatini yola çıkmadan MUTTAŞ sayfasından kontrol edin.
 
 Minibüs iki köye de uğradığı için aynı yolu geri yürümeniz gerekmez. İşleyen bir gün şöyle kurulur:
 

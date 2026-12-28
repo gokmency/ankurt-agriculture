@@ -5,7 +5,7 @@ question: Likya Yolu’nda günübirlik hangi rotalar yürünür?
 answer: Likya Yolu’nda günübirlik yürünebilecek en kolay parçalar Tekirova-Phaselis ({{km:tekirova-phaselis}}) ve Delikkemer-Kalkan ({{km:delikkemer-kalkan}}) rotalarıdır. Orta düzey için Faralya-Kabak ({{sure:faralya-kabak}}) ve Çıralı-Yanartaş-Ulupınar ({{sure:cirali-yanartas-ulupinar}}), tam gün için Adrasan-Olympos ({{sure:adrasan-olympos}}) uygundur. Antalya’dan arabasız günübirlik için en pratik seçenek Tekirova-Phaselis’tir.
 category: likya-yolu
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: tekirova-phaselis, delikkemer-kalkan, kas-limanagzi, faralya-kabak, cirali-yanartas-ulupinar, beycik-ulupinar, aperlai-ucagiz, ucagiz-andriake, adrasan-olympos, cirali-tekirova-sahil
 related: likya-yolu-en-guzel-etaplar, likya-yolu-3-gunluk-plan, antalya-arabasiz-doga-yuruyusu, gunubirlik-yuruyus-cantasi
 sources:
@@ -27,7 +27,7 @@ Süreler molasız ve hafif çantalı yürüyüşe göre hesaplandı. Rakamlar ha
 
 ## Likya Yolu’nun en kolay günübirlik rotası hangisi?
 
-Likya Yolu’nun en kolay günübirlik rotası {{ad:tekirova-phaselis}} parkurudur: {{km:tekirova-phaselis}} boyunca toplam çıkış yalnızca {{cikis:tekirova-phaselis}}. Tekirova’nın otellerinin arkasından başlar, çamların altından geçer ve üç limanlı antik kentte biter. Phaselis girişi ücretlidir, Müzekart geçer. Yürüyerek dönecekseniz ören yerinin kapanış saatine bakın; kış döneminde 17.00’de kapanıyordu.
+Likya Yolu’nun en kolay günübirlik rotası {{ad:tekirova-phaselis}} parkurudur: {{km:tekirova-phaselis}} boyunca toplam çıkış yalnızca {{cikis:tekirova-phaselis}}. Tekirova’nın otellerinin arkasından başlar, çamların altından geçer ve üç limanlı antik kentte biter. [Phaselis](/rehber/phaselis-gezi-rehberi/) girişi ücretlidir, Müzekart geçer. Yürüyerek dönecekseniz ören yerinin kapanış saatine bakın; kış döneminde 17.00’de kapanıyordu.
 
 {{ad:delikkemer-kalkan}} da kolay sınıfında ve tarih seveni mutlu eder. Roma döneminde suyu vadinin karşısına basınçla geçiren taş boru hattından başlayıp Kalkan’da biter. Gölge neredeyse yok, zemin keskin kireçtaşı; ince tabanlı spor ayakkabıyla ayağınız yorulur.
 

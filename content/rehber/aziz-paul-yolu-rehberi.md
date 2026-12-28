@@ -5,9 +5,9 @@ question: Aziz Paul Yolu kaç kilometre ve nereden başlar?
 answer: Aziz Paul Yolu, Antalya yakınındaki Perge’den Isparta’nın Yalvaç ilçesine uzanan işaretli yürüyüş yoludur. Kültür Rotaları Derneği uzunluğunu 500 kilometre, süresini 27 gün olarak verir. Köprülü Kanyon’dan başlayan ikinci kol Adada antik kentinde ana hatla birleşir. Yol 2.200 metreye kadar çıkar; ilkbahar ve sonbaharda yürünür.
 category: likya-yolu
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: koprulu-kanyon-selge, yazili-kanyon
-related: likya-yolu-mu-aziz-paul-yolu-mu, likya-yolu-rehberi, gpx-nedir-nasil-kullanilir, antalya-antik-kent-yuruyusleri
+related: koprulu-kanyon-selge-rehberi, yazili-kanyon-rehberi, likya-yolu-mu-aziz-paul-yolu-mu, likya-yolu-rehberi, gpx-nedir-nasil-kullanilir, antalya-antik-kent-yuruyusleri
 sources:
   - Antalya Kent Haber, kamp ateşi ve ormanda geceleme kuralları | https://antalyakenthaber.com/antalyada-kamp-atesi-yakmak-hangi-tarihlerde-yasak-49056
   - Kültür Rotaları Derneği, Aziz Paul Yolu | https://cultureroutesinturkey.com/tr/aziz-paul-yolu
@@ -67,7 +67,7 @@ Kaynak Outest, Eylül 2026. En sert gün Çandır-Sütçüler, en uzunu Haskız�
 
 {{ad:koprulu-kanyon-selge}} doğu kolunun gerçek bir etabı. Hâlâ kullanılan Roma köprüsünden başlar, Adam Kayalar denen kum taşı kulelerin arasından Altınkaya köyündeki Selge tiyatrosuna çıkar. {{cikis:koprulu-kanyon-selge}} boyunca neredeyse hiç durmadan tırmanır. Haritadaki tek su noktası bitişe yakın, kişi başı 3 litreyi baştan alın. Düzenli toplu taşıma zayıf, özel araç gerekiyor. Dönüş aracı ayarlamadıysanız aynı yolu geri inersiniz.
 
-{{ad:yazili-kanyon}} bunun tersi: {{km:yazili-kanyon}}, neredeyse düz, gölgeli. Kayaya kazınmış antik "Hür İnsan" şiirini görür, isterseniz patikayı kanyonun içine doğru sürdürürsünüz. Ölçüm yalnız ilk bölümü kapsıyor. Tabiat parkı girişi ücretli. Rakamlar haritadan hesaplandı, sahada doğrulanmadı; ayrıntı [yöntem](/yontem/) sayfasında.
+{{ad:yazili-kanyon}} bunun tersi: {{km:yazili-kanyon}}, neredeyse düz, gölgeli. Kayaya kazınmış antik "Hür İnsan" şiirini görür, isterseniz patikayı kanyonun içine doğru sürdürürsünüz. Ölçüm yalnız ilk bölümü kapsıyor. Tabiat parkının 2026 giriş tarifesi kişi başı 55 TL’ydi; yol tarifi ve gün planı [Yazılı Kanyon rehberinde](/rehber/yazili-kanyon-rehberi/). Rakamlar haritadan hesaplandı, sahada doğrulanmadı; ayrıntı [yöntem](/yontem/) sayfasında.
 
 ## Yolu bulmak ne kadar zor?
 

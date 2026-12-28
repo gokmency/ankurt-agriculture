@@ -20,6 +20,8 @@ export type Article = {
   question: string;
   answer: string;
   category: Category;
+  /** Doluysa yazının başına, geçen rotaları gösteren harita ve bu alt yazı konur */
+  map?: string;
   routes: string[];
   related: string[];
   sources: { label: string; url: string }[];
@@ -180,6 +182,7 @@ function load(file: string): Article {
     question: str('question'),
     answer: plain(str('answer')),
     category,
+    map: typeof data.map === 'string' ? data.map : undefined,
     routes: arr('routes').map((s) => getRoute(s).slug),
     related: arr('related'),
     sources: arr('sources').map((s) => {

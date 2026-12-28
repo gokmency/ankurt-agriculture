@@ -4,15 +4,18 @@ description: Likya Yolu 445 mi, 710 mu, 760 km mi? Uzunluk farkının nedeni, ba
 question: Likya Yolu kaç kilometre ve kaç günde yürünür?
 answer: Likya Yolu, Fethiye yakınındaki Ovacık ile Antalya yakınındaki Aşağı Karaman arasında işaretli bir uzun mesafe yürüyüş yoludur. Ana hattın GPS ölçümü yaklaşık 445 kilometredir; seçenek kollarla kaynaklarda 760 kilometreye kadar çıkar. Tamamı için 30-40 gün ayrılır. En uygun dönemler şubat-mayıs ile eylül ortası-aralık ortasıdır, ancak 2026’da Antalya’da orman yasağı 31 Ekim’e kadar sürdü.
 category: likya-yolu
+map: Likya Yolu’nun Ankurt’ta ölçülen 13 parçasının haritası. Çizgiye dokununca rotanın sayfası açılır.
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: ovacik-faralya, faralya-kabak, delikkemer-kalkan, kas-limanagzi, aperlai-ucagiz, ucagiz-andriake, karaoz-gelidonya-adrasan, adrasan-olympos, cirali-yanartas-ulupinar, cirali-tekirova-sahil, tekirova-phaselis, gedelme-goynuk, beycik-ulupinar
-related: likya-yolu-nereden-baslanir, likya-yolu-ne-zaman-yurunur, likya-yolu-gunubirlik-rotalar, likya-yolu-3-gunluk-plan
+related: faralya-rehberi, phaselis-gezi-rehberi, likya-yolu-nereden-baslanir, likya-yolu-ne-zaman-yurunur, likya-yolu-gunubirlik-rotalar, likya-yolu-3-gunluk-plan
 sources:
   - Antalya Kent Haber, kamp ateşi ve ormanda geceleme kuralları | https://antalyakenthaber.com/antalyada-kamp-atesi-yakmak-hangi-tarihlerde-yasak-49056
   - Kültür Rotaları Derneği, Likya Yolu hakkında | https://lycian-way.com/tr/about
   - Kültür Rotaları Derneği, Likya Yolu | https://cultureroutesinturkey.com/tr/likya-yolu
   - Kültür Rotaları Derneği, Plan your trek | https://lycian-way.com/plan
+  - Kültür Rotaları Derneği, Etaplar (53 etabın mesafe ve süreleri) | https://lycian-way.com/tr/sections/
+  - Kültür Rotaları Derneği, güzergâh değişiklikleri (5 Aralık 2026) | https://lycian-way.com/route-changes/
   - Kültür Rotaları Derneği, Safety | https://lycian-way.com/safety/
   - Sessiz Notalar, Likya Yolu rehberi (Aralık 2026) | https://sessiznotalar.com/likya-yolu-rehberi
   - Antalya İl Kültür ve Turizm Müdürlüğü, Dağ ve doğa yürüyüşü | https://antalya.ktb.gov.tr/TR-68444/dag-ve-doga-yuruyusu.html
@@ -62,7 +65,65 @@ Dernek yolu 2’den 14’e numaralanan bölgelere ayırıyor. Tabelalardaki say�
 | 13 | Göynük, Çitdibi | 41 km | En uzun kesintisiz tırmanış |
 | 14 | Çitdibi, Aşağı Karaman | 35 km | Şehrin arkasındaki sakin son günler |
 
+Durulacak yerlerin ayrı yazıları da var: [Faralya](/rehber/faralya-rehberi/), [Kabak Koyu](/rehber/kabak-koyu-yuruyusu/), [Üçağız ve Aperlai](/rehber/ucagiz-aperlai-rehberi/), [Adrasan](/rehber/adrasan-yuruyus-rehberi/), [Ulupınar](/rehber/ulupinar-rehberi/), [Phaselis](/rehber/phaselis-gezi-rehberi/) ve [Göynük Kanyonu](/rehber/goynuk-kanyonu-rehberi/).
+
 Batısı daha çok kıyı ve köy, doğusu yüksek orman. Bu ayrım mevsim seçiminde işe yarar: dernek doğu kesimlerinin daha yüksek ve ağaçlı olduğu için sıcak havada daha rahat geçtiğini yazıyor.
+
+## Etap etap Likya Yolu: 37 etabın tablosu
+
+Likya Yolu’nun ana hattı 37 etaptan oluşur. Etapların mesafeleri toplandığında 444,5 km, çıkışları toplandığında yaklaşık 16.750 metre ediyor. Aşağıdaki sayılar Kültür Rotaları Derneği’nin [etap sayfasından](https://lycian-way.com/tr/sections/), Aralık 2026’da alındı. Süreler de derneğin verdiği sürelerdir, bizim molasız hesabımızdan uzundur.
+
+| Etap | Nereden nereye | Mesafe | Süre | Çıkış | İniş |
+| --- | --- | --- | --- | --- | --- |
+| 2.01 | Ovacık, Kozağaç, Faralya | 14 km | 7 sa 30 dk | 600 m | 560 m |
+| 2.02 | Faralya, Kabak kumsalı | 6 km | 4 sa | 340 m | 650 m |
+| 2.03 | Kabak kumsalı, Delikkaya, Alınca | 6 km | 5 sa | 810 m | 90 m |
+| 3.01 | Alınca, Tekebeleği | 4 km | 2 sa | 50 m | 360 m |
+| 3.02 | Tekebeleği, Yediburun, Bel | 10 km | 5 sa | 480 m | 260 m |
+| 3.03 | Bel, Belceğiz, Gavurağılı | 7,5 km | 4 sa | 120 m | 700 m |
+| 3.04 | Gavurağılı, Pydnai, Patara kumsalı | 5,3 km | 2 sa 45 dk | 190 m | 260 m |
+| 3.05 | Patara kumsalı, Letoon, Xanthos | 12,3 km | 3 sa 30 dk | 10 m | 0 m |
+| 4.01 | Xanthos, Çavdır, Üzümlü | 14,7 km | 6 sa | 420 m | 120 m |
+| 4.02 | Üzümlü, Delikkemer, Patara | 19,7 km | 8 sa | 370 m | 650 m |
+| 4.03 | Patara, Yalı Burun, Kalkan | 21,5 km | 9 sa 30 dk | 660 m | 620 m |
+| 5.01 | Kalkan, Bezirgan, Sarıbelen | 14,2 km | 8 sa 30 dk | 960 m | 250 m |
+| 5.02 | Sarıbelen, Tarlalı, Gökçeören | 12,1 km | 5 sa | 360 m | 300 m |
+| 5.03 | Gökçeören, Phellos, Çukurbağ | 20,5 km | 8 sa 30 dk | 510 m | 760 m |
+| 5.04 | Çukurbağ, Kaş | 8,2 km | 3 sa 30 dk | 20 m | 590 m |
+| 6.01 | Kaş, Limanağzı | 4,2 km | 1 sa 45 dk | 100 m | 100 m |
+| 6.02 | Limanağzı, Fakdere, Boğazcık | 15 km | 7 sa | 580 m | 300 m |
+| 6.03 | Boğazcık, Apollonia, Üçağız | 14,5 km | 5 sa | 120 m | 405 m |
+| 6.04 | Üçağız, Istlada, Kapaklı | 8,6 km | 3 sa | 140 m | 30 m |
+| 7.01 | Kapaklı, Çakıl kumsalı, Andriake | 5,3 km | 1 sa 45 dk | 20 m | 130 m |
+| 8.01 | Myra, Kutluca, Belören | 4,1 km | 3 sa 30 dk | 640 m | 20 m |
+| 8.02 | Belören, Zeytin, Belen | 23,7 km | 14 sa | 1.380 m | 1.210 m |
+| 8.03 | Belen, Finike | 8 km | 4 sa | 35 m | 840 m |
+| 9.01 | Finike, Mavikent, Karaöz | 30 km | 9 sa 30 dk | 170 m | 170 m |
+| 10.01 | Karaöz, Korsankoy, Adrasan | 20,4 km | 9 sa 30 dk | 780 m | 780 m |
+| 10.02 | Adrasan, Musa Dağı, Çıralı | 13,8 km | 8 sa | 690 m | 680 m |
+| 11.01 | Çıralı, Ulupınar, Beycik | 9,3 km | 5 sa | 480 m | 175 m |
+| 11.02 | Beycik ayrımı, Emzik Çeşmesi | 10,8 km | 7 sa | 970 m | 20 m |
+| 11.03 | Emzik Çeşmesi, Erenkolu geçidi, Yayla Kuzdere | 9,2 km | 6 sa | 550 m | 915 m |
+| 12.01 | Yayla Kuzdere, Gedelme, Göynük Yaylası | 16,1 km | 7 sa 30 dk | 520 m | 570 m |
+| 13.01 | Göynük Yaylası, Göynük | 12,6 km | 7 sa 30 dk | 440 m | 1.200 m |
+| 13.02 | Göynük, Sarıçınar, Elmayanı | 11 km | 8 sa 30 dk | 1.390 m | 0 m |
+| 13.03 | Elmayanı, Dastaratacağı Dağı, Üçsoğut Yaylası | 4,5 km | 2 sa 15 dk | 120 m | 270 m |
+| 13.04 | Üçsoğut Yaylası, Hisarçandır kalesi, Çitdibi | 12,4 km | 6 sa | 300 m | 840 m |
+| 14.01 | Çitdibi, Typalia, Geyikbayırı | 15,3 km | 9 sa 30 dk | 820 m | 1.200 m |
+| 14.02 | Geyikbayırı, Kızıl Kanyon, Doyran | 9,2 km | 4 sa | 170 m | 520 m |
+| 14.03 | Doyran, Neapolis, Aşağı Karaman | 10,5 km | 5 sa 30 dk | 430 m | 460 m |
+
+Tablodan üç şey okunur. En çok tırmanılan etap 13.02’dir, Göynük’ten 1.390 metre çıkar ve hiç inmez. En uzun gün 8.02’dir, 14 saatlik bu etabı kimse tek günde yürümeyi planlamamalı. İlk hafta için en yumuşak geçişler ise Patara ile Xanthos arasındadır.
+
+### Aralık 2026’da bozuk ya da değişen yerler
+
+Dernek güzergâh değişikliklerini tarihiyle yayımlıyor. Bu yazı güncellenirken listede şunlar vardı:
+
+- **10.02, Adrasan çıkışı:** 1,5 ile 3. kilometreler arası inşaat ve iş makineleri yüzünden bozulmuş.
+- **Çıralı-Tekirova kıyı yolu:** Çıralı tarafında ağaç kesimi 200 metrelik bir bölümü bozmuş, yeniden işaretlenmiş. Tekirova ucunda görevlinin beklediği bir orman kapısı var.
+- **12.01, Gedelme çıkışı:** İlk 1,5 km taşlı, temizlik bekliyor.
+- **13.04, Hisarçandır:** Ev ve yol inşaatı patikayı kesiyor, toprak yoldan dolaşmak öneriliyor.
+- **8.03, Belen-Finike:** Yamaçta yeni taş ocağı açılıyor, dernek şimdilik yolun kullanılmasını söylüyor.
 
 ## Sitede ölçülmüş Likya Yolu rotaları
 
