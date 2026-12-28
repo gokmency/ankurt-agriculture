@@ -21,6 +21,8 @@ const changed: Record<string, string> = {
   '/rotalar/lyrboton-duden/': '2026-12-29',
   '/rotalar/yazili-kanyon/': '2026-12-29',
   '/veri/': '2026-12-29',
+  '/isletmeler/': '2026-12-29',
+  '/rota-karti/': '2026-12-29',
 };
 
 /** Aynı gün topluca değişen bölümler */

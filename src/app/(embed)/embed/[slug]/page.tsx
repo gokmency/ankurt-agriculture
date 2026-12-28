@@ -21,6 +21,7 @@ export default async function Page({ params }: Props) {
       </a>
       <h1><a href={url} target="_blank" rel="noopener">{r.name}</a></h1>
       <p>{num(r.km)} km, {duration(r.minutes)}, {num(r.up)} m çıkış, {r.level.toLocaleLowerCase('tr')}. <a href={url} target="_blank" rel="noopener">Harita ve GPX: Ankurt</a></p>
+      <p><small>Harita verisi © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap katkıcıları</a></small></p>
     </main>
   );
 }

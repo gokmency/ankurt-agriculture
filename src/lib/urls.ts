@@ -13,7 +13,7 @@ const e = (path: string, image?: string): Entry => ({ path, updated: updatedOf(p
 
 /** Asıl site: her zaman dizine açık sayfalar. */
 export const coreUrls = (): Entry[] => [
-  ...['/', '/rotalar/', '/bolgeler/', '/aylar/', '/rehber/', '/araclar/', '/bulgular/', '/veri/', '/sozluk/', '/yontem/', '/hakkimizda/', '/isletmeler/', '/gizlilik/'].map((p) => e(p)),
+  ...['/', '/rotalar/', '/bolgeler/', '/aylar/', '/rehber/', '/araclar/', '/bulgular/', '/veri/', '/sozluk/', '/yontem/', '/hakkimizda/', '/isletmeler/', '/rota-karti/', '/gizlilik/'].map((p) => e(p)),
   ...routes.map((r) => e(`/rotalar/${r.slug}/`, `/og/${r.slug}.jpg`)),
   ...regions.map((r) => e(`/bolgeler/${r.slug}/`)),
   ...monthSlugs.map((m) => e(`/aylar/${m}/`)),

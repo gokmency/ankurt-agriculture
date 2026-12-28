@@ -13,7 +13,7 @@ export function JsonLd({ data }: { data: object }) {
 export function Crumbs({ items, home = 'Ana sayfa', homePath = '/' }: { items: { name: string; path: string }[]; home?: string; homePath?: string }) {
   const all = [{ name: home, path: homePath }, ...items];
   return (
-    <nav className="crumbs" aria-label={home === 'Home' ? 'Breadcrumb' : 'Sayfa yolu'}>
+    <nav className="crumbs" aria-label={homePath === '/en/' ? 'Breadcrumb' : 'Sayfa yolu'}>
       <JsonLd data={graph(crumbsLd(all))} />
       <ol>
         {all.map((c, i) => (

@@ -26,8 +26,8 @@ export default async function Page({ params }: Props) {
         { '@type': 'FAQPage', mainEntity: [{ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } }] },
       )} />
       <PageHead title={f.title} lead={<>Güncelleme <time dateTime={updated}>{dateTr(updated)}</time></>} crumbs={[{ name: 'Bulgular', path: '/bulgular/' }, { name: f.title, path }]} />
+      <div className="wrap"><section className="answer" style={{ marginBottom: '1.5rem' }}><h2>{f.question}</h2><p>{f.answer}</p></section></div>
       <div className="wrap prose stack">
-        <section className="answer"><h2>{f.question}</h2><p>{f.answer}</p></section>
         <h2>{f.caption}</h2>
         <div className="table-wrap" role="region" aria-label={f.caption} tabIndex={0}><table><thead><tr>{f.head.map((h) => <th scope="col" key={h}>{h}</th>)}</tr></thead><tbody>{f.rows.map((row, i) => <tr key={i}>{row.map((c, j) => <td key={j}>{typeof c === 'string' ? c : <Link href={c.href}>{c.text}</Link>}</td>)}</tr>)}</tbody></table></div>
         {f.notes.map((n) => <p key={n}>{n}</p>)}
