@@ -58,7 +58,7 @@
 .pano img { width: 100%; height: clamp(24rem, 36vw, 40rem); object-fit: cover; object-position: 50% 45%; }
 .pano a:hover .pano-ad { text-decoration: underline; text-underline-offset: 0.25em; }
 @media (hover: hover) and (min-width: 52rem) { .pano li:hover, .pano li:focus-within { flex-grow: 1.45; } }
-@media (max-width: 52rem) { .pano { overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; } .pano li { flex: 0 0 68vw; scroll-snap-align: start; } .pano img { height: 88vw; } .pano-ad { white-space: normal; min-height: 2.9em; line-height: 1.3; } }
+@media (max-width: 52rem) { .pano { overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; } .pano li { flex: 0 0 68vw; scroll-snap-align: start; } .pano img { height: 88vw; } .pano a { height: 100%; display: flex; flex-direction: column; } .pano picture { margin-top: auto; } .pano-ad { white-space: normal; line-height: 1.3; } }
 
 .bolum-bas { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1rem 4rem; align-items: end; margin-bottom: clamp(1.75rem, 3vw, 2.75rem); } .bolum-bas h2 { margin: 0; font-size: clamp(2.1rem, 4.4vw, 3.8rem); letter-spacing: -0.04em; } @media (max-width: 52rem) { .bolum-bas { grid-template-columns: 1fr; } }
 .saat { background: #bf4d22; color: #fff; padding-block: clamp(3.5rem, 8vw, 7rem); --btn: #fff; --btn-ink: #1d3b3a; --btn-hover: #fdf1dc; } .saat .wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.5rem 4rem; align-items: end; } .saat h2 { font-size: clamp(2.6rem, 7vw, 6.2rem); letter-spacing: -0.05em; line-height: 0.96; } .saat p { max-width: 27rem; margin-bottom: 1.5rem; font-size: 1.15rem; } @media (max-width: 52rem) { .saat .wrap { grid-template-columns: 1fr; } }

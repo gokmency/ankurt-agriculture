@@ -61,8 +61,8 @@ export default async function Page({ params }: Props) {
           <a className="btn" href={`/gpx/${r.slug}.gpx`} download>GPX dosyasını indir</a>
           <a className="btn plain" href={`https://www.google.com/maps/dir/?api=1&destination=${r.start[0]},${r.start[1]}`} rel="noopener">Başlangıca yol tarifi</a>
           </div>
+        </div>
         <div className="rota-bas-afis"><Afis slug={r.slug} name={r.name} sizes="(max-width: 60rem) 100vw, 46vw" priority /></div>
-      </div>
       </div>
       <div className="wrap"><RouteMap slug={r.slug} name={r.name} w={r.map.w} h={r.map.h} interval={r.map.interval} kmPx={r.map.kmPx} path={r.path} stops={r.stops} profile={r.profile} pois={r.pois.filter((p) => !['stay', 'food', 'shop'].includes(p.kind)).map(({ kind, name, km, at }) => ({ kind, name: name && /^(dry|works|bone|Dry|05\.)/.test(name) ? null : name, km, at }))} /></div>
 
