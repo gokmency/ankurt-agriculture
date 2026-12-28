@@ -1,8 +1,10 @@
 import Link from 'next/link';
 import { RegionMap } from '@/components/RegionMap';
+import { Arazi } from '@/components/Arazi';
 import { AskLinks, Crumbs, JsonLd, PhotoFigure, RouteRow, toRow } from '@/components/ui';
 import { photoForArticle } from '@/data/photos';
 import { site } from '@/data/site';
+import { cizgiler } from '@/lib/arazi';
 import { articles, categories, getArticle } from '@/lib/articles';
 import { getRoute, overview } from '@/lib/routes';
 import { abs, graph, pageMeta, publisher } from '@/lib/seo';
@@ -32,11 +34,12 @@ export default async function Page({ params }: Props) {
         { '@type': 'Article', '@id': `${url}#yazi`, headline: a.title, description: a.description, abstract: a.answer, url, mainEntityOfPage: url, image: abs(a.routes[0] ? `/og/${a.routes[0]}.jpg` : '/og/ankurt.jpg'), datePublished: a.published, dateModified: a.updated, author: publisher, publisher, inLanguage: 'tr', isAccessibleForFree: true, articleSection: categories[a.category], wordCount: a.words, citation: a.sources.map((s) => ({ '@type': 'CreativeWork', name: s.label, url: s.url })), about: a.routes.map((r) => ({ '@id': `${abs(`/rotalar/${r}/`)}#rota` })), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer'] }, encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: abs(`/md/${a.slug}.md`) } },
         { '@type': 'FAQPage', mainEntity: [{ q: a.question, a: a.answer }, ...a.faq].map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       )} />
-      <div className="wrap head">
+      <div className="wrap head yazi-bas">
         <Crumbs items={crumbs} />
         <h1 style={{ maxWidth: '20ch' }}>{a.title}</h1>
         <p className="muted" style={{ marginTop: '1rem' }}>{categories[a.category]}. Güncelleme: <time dateTime={a.updated}>{dateTr(a.updated)}</time>. Okuma {a.readMinutes} dakika.</p>
       </div>
+      {!photo && a.routes.length > 0 && <figure className="wrap yazi-kapak"><Arazi slug={a.routes[0]} name={getRoute(a.routes[0]).name} line={cizgiler[a.routes[0]]} sizes="100vw" priority /><figcaption>{getRoute(a.routes[0]).name}, üç boyutlu arazi. Yükseklik verisinden çizildi, fotoğraf değildir.</figcaption></figure>}
       <div className="wrap cols">
         <article style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: '2rem' }}>
           <section className="answer" id="kisa-cevap"><h2>{a.question}</h2><p>{a.answer}</p></section>

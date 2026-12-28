@@ -13,6 +13,9 @@
 /topo/*
   Cache-Control: public, max-age=604800
 
+/arazi/*
+  Cache-Control: public, max-age=604800
+
 /foto/*
   Cache-Control: public, max-age=604800
 
