@@ -1,0 +1,21 @@
+[
+ {"slug": "cirali-yanartas-ulupinar", "points": [["Çıralı", 36.411, 30.4735], ["Yanartaş", 36.4317, 30.456], ["Ulupınar", 36.4552, 30.4306]]},
+ {"slug": "cirali-tekirova-sahil", "points": [["Çıralı", 36.418, 30.485], ["Tekirova", 36.495, 30.529]]},
+ {"slug": "tekirova-phaselis", "points": [["Tekirova", 36.503, 30.531], ["Phaselis", 36.5236, 30.552]]},
+ {"slug": "karaoz-gelidonya-adrasan", "points": [["Karaöz", 36.27, 30.411], ["Gelidonya Feneri", 36.2192, 30.4097], ["Adrasan", 36.3038, 30.464]]},
+ {"slug": "adrasan-olympos", "points": [["Adrasan", 36.306, 30.469], ["Olympos", 36.3967, 30.4725]]},
+ {"slug": "ovacik-faralya", "points": [["Ovacık", 36.564, 29.147], ["Faralya", 36.4939, 29.1363]]},
+ {"slug": "faralya-kabak", "points": [["Faralya", 36.4939, 29.1363], ["Kabak", 36.462, 29.1259]]},
+ {"slug": "kayakoy-oludeniz", "points": [["Kayaköy", 36.5745, 29.0905], ["Ölüdeniz", 36.553, 29.113]]},
+ {"slug": "delikkemer-kalkan", "points": [["Delikkemer", 36.2657, 29.3666], ["Kalkan", 36.265, 29.408]]},
+ {"slug": "kas-limanagzi", "points": [["Kaş", 36.1985, 29.644], ["Limanağzı", 36.1728, 29.65]]},
+ {"slug": "aperlai-ucagiz", "points": [["Aperlai", 36.1596, 29.7822], ["Üçağız", 36.1975, 29.847]]},
+ {"slug": "ucagiz-andriake", "points": [["Üçağız", 36.1975, 29.8485], ["Kaleköy", 36.191, 29.862], ["Andriake", 36.2254, 29.9464]]},
+ {"slug": "gedelme-goynuk", "points": [["Gedelme", 36.6147, 30.4456], ["Göynük", 36.67, 30.54]]},
+ {"slug": "beycik-tahtali", "points": [["Beycik", 36.5041, 30.4246], ["Tahtalı", 36.537, 30.4418]]},
+ {"slug": "termessos", "loop": true, "points": [["Otopark", 36.988, 30.4668], ["Tiyatro", 36.9822, 30.465], ["Nekropol", 36.9802, 30.4609], ["Otopark", 36.988, 30.4668]]},
+ {"slug": "koprulu-kanyon-selge", "points": [["Oluk Köprü", 37.192, 31.1809], ["Selge", 37.229, 31.1265]]},
+ {"slug": "lyrboton-duden", "points": [["Lyrboton Kome", 36.9989, 30.7273], ["Düden Şelalesi", 36.9645, 30.727]]},
+ {"slug": "yazili-kanyon", "points": [["Giriş", 37.457, 30.914], ["Yazılı Kanyon", 37.4626, 30.9106]]},
+ {"slug": "beycik-ulupinar", "points": [["Ulupınar", 36.4552, 30.4306], ["Beycik", 36.5041, 30.4246]]}
+]

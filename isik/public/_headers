@@ -1,0 +1,41 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+
+/embed/*
+  ! X-Frame-Options
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/topo/*
+  Cache-Control: public, max-age=604800
+
+/arazi/*
+  Cache-Control: public, max-age=604800
+
+/foto/*
+  Cache-Control: public, max-age=604800
+
+/og/*
+  Cache-Control: public, max-age=604800
+
+/gpx/*
+  Content-Type: application/gpx+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+# Düz metin kopyalar okunabilir ama arama sonucunda asıl sayfa çıksın
+/md/*
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/llms-full.txt
+  X-Robots-Tag: noindex
+
+/veri/*.json
+  Access-Control-Allow-Origin: *
+
+/veri/*.csv
+  Access-Control-Allow-Origin: *

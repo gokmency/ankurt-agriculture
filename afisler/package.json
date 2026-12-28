@@ -1,0 +1,36 @@
+{
+  "name": "ankurt",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "node scripts/serve-test.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts && tsx scripts/check-articles.ts",
+    "check:export": "node scripts/check-export.mjs",
+    "routes": "node scripts/routes/build.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
+    "og": "node scripts/og.mjs",
+    "check:links": "node scripts/check-links.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^6.0.1",
+    "marked": "^18.4.4",
+    "next": "^16.3.8",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "sharp": "^0.35.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "d3-contour": "^4.0.3",
+    "eslint": "^9",
+    "eslint-config-next": "^16.3.8",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
