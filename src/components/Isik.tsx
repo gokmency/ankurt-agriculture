@@ -81,6 +81,7 @@ export function Isik({ sahne, etiket, children }: { sahne: { d: Sahne; m: Sahne 
               return (
                 <Link key={r.slug} href={`/rotalar/${r.slug}/`} aria-label={`${e.name}, ${e.meta}`} tabIndex={k === 'm' ? -1 : undefined}>
                   <path className="i-hit" d={r.d} />
+                  <path className="i-gap" d={r.gap} style={{ strokeWidth: 2 * (k === 'd' ? 1 : 2) }} />
                   <path className="i-line" d={r.d} style={{ strokeWidth: 3 * (k === 'd' ? 1 : 2) }} />
                   <path className="i-bag" d={`M${r.at[0]} ${r.at[1]}V${top + 8 * s}`} style={{ strokeWidth: s }} />
                   <text x={r.at[0]} y={top} textAnchor="middle" style={{ fontSize: 17 * s }}>{e.name}</text>

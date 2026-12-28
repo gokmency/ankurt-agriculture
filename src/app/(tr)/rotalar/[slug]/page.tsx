@@ -46,7 +46,7 @@ export default async function Page({ params }: Props) {
         { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       )} />
       <section className="rota-kapak">
-        <Arazi slug={r.slug} name={r.name} line={cizgiler[r.slug]} sizes="100vw" priority animate />
+        <Arazi slug={r.slug} name={r.name} line={cizgiler[r.slug]} sizes="100vw" priority ust animate />
         <div className="wrap">
           <Crumbs items={crumbs} />
           <h1>{walkTitle(r.name)}</h1>

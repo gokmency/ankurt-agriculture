@@ -17,8 +17,8 @@ b, strong { font-weight: 550; }
 .top .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 5rem; max-width: none; }
 .top.over { position: absolute; inset: 0 0 auto; background: none; color: #fff; }
 .brand { text-decoration: none; }
-.wordmark { display: inline-flex; align-items: center; font-weight: 600; font-size: 1.4rem; letter-spacing: -0.045em; line-height: 1; white-space: pre; }
-.wordmark i { width: 0.92em; height: 0.62em; margin-inline: 0.36em 0.1em; background: linear-gradient(#fff 50%, var(--accent) 50%); border-radius: 1.5px; box-shadow: 0 0 0 1px #11262e24; }
+.wordmark { display: inline-flex; align-items: center; font-weight: 600; font-size: 1.6rem; letter-spacing: -0.045em; line-height: 1; white-space: pre; }
+.wordmark svg { width: 0.86em; height: 0.75em; margin-inline: 0.06em 0.02em; }
 .nav { display: flex; gap: 0.35rem; margin-left: auto; }
 .nav a { text-decoration: none; padding: 0.6rem 0.85rem; border-radius: 3rem; } .nav a:hover { background: color-mix(in srgb, currentColor 12%, transparent); } .nav a[aria-current] { box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 35%, transparent); }
 .nav-toggle { display: none; }
@@ -36,7 +36,7 @@ b, strong { font-weight: 550; }
 .isik-gorsel img { object-fit: cover; object-position: 50% 100%; }
 .isik-gorsel::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, #13202f8c, #13202f2e 38%, transparent 55%), linear-gradient(0deg, #0b1c28a6, transparent 22%); }
 .isik-rotalar { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; } .isik-rotalar.m { display: none; }
-.i-line { fill: none; stroke: #fff; stroke-linejoin: round; stroke-linecap: round; opacity: 0.92; } .i-hit { fill: none; stroke: transparent; stroke-width: 36; } .i-bag { stroke: #ffffffb3; }
+.i-line { fill: none; stroke: #fff; stroke-linejoin: round; stroke-linecap: round; opacity: 0.92; } .i-gap { fill: none; stroke: #fff; stroke-dasharray: 1 7; stroke-linecap: round; opacity: 0.6; } .i-hit { fill: none; stroke: transparent; stroke-width: 36; } .i-bag { stroke: #ffffffb3; }
 .isik-rotalar text { fill: #fff; font-weight: 450; letter-spacing: -0.01em; } .isik-rotalar a:hover .i-line, .isik-rotalar a:focus-visible .i-line { stroke: #ff3b45; opacity: 1; } .isik-rotalar a:hover text { text-decoration: underline; } .isik-rotalar a { outline: none; }
 .isik-metin { position: relative; z-index: 2; padding-top: clamp(6.5rem, 15svh, 10rem); max-width: none; pointer-events: none; } .isik-metin > * { pointer-events: auto; }
 .isik-metin h1 { font-size: clamp(2.9rem, 6.6vw, 6.4rem); letter-spacing: -0.05em; font-weight: 450; line-height: 0.98; max-width: 9.5em; }
@@ -68,14 +68,14 @@ b, strong { font-weight: 550; }
 .sahne { display: grid; grid-template-columns: minmax(18rem, 5fr) 8fr; gap: 2rem clamp(2rem, 4vw, 4rem); align-items: start; min-height: 40rem; }
 .sahne-liste { list-style: none; padding: 0; } .sahne-liste li { border-top: 1px solid var(--line); } .sahne-liste li:last-child { border-bottom: 1px solid var(--line); }
 .sahne-liste a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem; min-height: 2.75rem; padding-block: 0.5rem; text-decoration: none; color: var(--ink-2); transition: color 0.15s; line-height: 1.3; }
-.sahne-kucuk { display: none; } .sahne-olcu { font-variant-numeric: tabular-nums; font-size: 0.95rem; } .sahne-olcu br { display: none; } .sahne-liste li.on a { color: var(--ink); } .sahne-liste li.on .sahne-ad { font-weight: 550; }
+.sahne-kucuk { display: none; } .sahne-olcu { font-variant-numeric: tabular-nums; font-size: 0.95rem; } .sahne-liste li.on a { color: var(--ink); } .sahne-liste li.on .sahne-ad { font-weight: 550; }
 .sahne-olcu { width: 10.5rem; white-space: nowrap; display: flex; justify-content: space-between; }
 .sahne-buyuk { position: sticky; top: 1.5rem; } .sahne-buyuk .arazi { border-radius: var(--radius); }
 .sahne-alt { display: grid; grid-template-columns: 1fr 9rem auto; gap: 0.2rem 1.5rem; padding-top: 1rem; align-items: end; } .sahne-alt p { grid-row: 1 / 3; align-self: start; line-height: 1.45; max-width: 34rem; min-height: 5.8em; } .sahne-alt svg { grid-row: 1 / 3; width: 9rem; height: 3.5rem; align-self: start; } .sahne-alt path { fill: #c9d6cf; } .sahne-alt span { white-space: nowrap; align-self: start; }
 @media (max-width: 60rem) {
   .sahne { display: block; min-height: 0; } .sahne-buyuk { display: none; }
   .sahne-liste a { grid-template-columns: 7rem 1fr auto; padding-block: 0.65rem; color: var(--ink); gap: 0.9rem; } .sahne-kucuk { display: block; } .sahne-kucuk .arazi { border-radius: 0.4rem; } .sahne-kucuk .a-line { stroke-width: 20; } .sahne-kucuk .a-halo { stroke-width: 34; } .sahne-kucuk .a-off { display: none; }
-  .sahne-ad { font-weight: 500; } .sahne-olcu { width: auto; display: block; text-align: right; color: var(--ink-2); font-size: 0.9rem; } .sahne-olcu br { display: inline; } .sahne-liste li.on .sahne-ad { font-weight: 500; }
+  .sahne-ad { font-weight: 500; } .sahne-olcu { width: auto; display: block; text-align: right; color: var(--ink-2); font-size: 0.9rem; } .sahne-olcu span { display: block; } .sahne-liste li.on .sahne-ad { font-weight: 500; }
 }
 
 /* Bölgeler: metin haritadaki denizin üstünde */
@@ -90,10 +90,13 @@ b, strong { font-weight: 550; }
 .aksam .wrap { position: relative; z-index: 2; padding-block: clamp(3.5rem, 8vw, 6.5rem); } .aksam h2 { font-size: clamp(2.2rem, 5vw, 4.4rem); font-weight: 450; letter-spacing: -0.045em; } .aksam p { max-width: 25em; margin-block: 1rem 1.6rem; font-size: 1.15rem; font-weight: 400; } .aksam .btn { background: #fff; color: #11262e; }
 
 /* Rota sayfası kapağı */
-.rota-kapak { position: relative; height: min(86svh, 56rem); min-height: 30rem; color: #fff; display: flex; align-items: flex-end; overflow: hidden; }
-.rota-kapak .arazi { position: absolute; inset: 0; aspect-ratio: auto; } .rota-kapak::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, #0b1f2bd9, #0b1f2b40 34%, transparent 52%), linear-gradient(180deg, #0b1f2b80, transparent 24%); }
-.rota-kapak .wrap { position: relative; z-index: 2; padding-bottom: clamp(1.75rem, 4vw, 3.25rem); } .rota-kapak h1 { font-size: clamp(2.3rem, 5.6vw, 5rem); letter-spacing: -0.045em; font-weight: 450; max-width: 14em; } .rota-kapak .crumbs { color: #ffffffd9; margin-bottom: 0.75rem; }
+.rota-kapak { position: relative; height: min(92svh, 60rem); min-height: 34rem; color: #fff; overflow: hidden; background: var(--gece); }
+.rota-kapak .arazi { position: absolute; inset: 0; aspect-ratio: auto; } .rota-kapak .arazi img { object-position: 50% 0; } .rota-kapak::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, #0b1f2be0, #0b1f2b8c 26%, #0b1f2b26 48%, transparent 60%); }
+.rota-kapak .wrap { position: relative; z-index: 2; padding-top: clamp(6rem, 14svh, 8.5rem); max-width: none; } .rota-kapak h1 { font-size: clamp(2.3rem, 5.2vw, 4.9rem); letter-spacing: -0.045em; font-weight: 450; max-width: 13em; } .rota-kapak .crumbs { color: #ffffffd9; margin-bottom: 0.75rem; }
 .rota-kapak + .head { padding-top: clamp(2rem, 4vw, 3.25rem); } .rota-kapak + .head .lead { max-width: 46rem; }
+
+@media (max-width: 47.99rem) { .rota-kapak { height: auto; min-height: 0; display: flex; flex-direction: column; } .rota-kapak::after { display: none; } .rota-kapak .wrap { order: -1; padding-block: 5.5rem 1.5rem; } .rota-kapak .arazi { position: relative; inset: auto; aspect-ratio: 5 / 4; } }
+.route-map.tall { background: none; }
 
 /* Yazı */
 .yazi-bas h1 { max-width: 17em !important; font-size: clamp(2.2rem, 4.8vw, 4.1rem); letter-spacing: -0.042em; }

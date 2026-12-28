@@ -34,7 +34,7 @@ export function RotaSahnesi({ routes, first }: { routes: SahneRota[]; first: str
               <Link href={`/rotalar/${r.slug}/`} onPointerEnter={() => setOn(r.slug)} onFocus={() => setOn(r.slug)}>
                 <span className="sahne-kucuk"><Arazi slug={r.slug} name={r.name} line={r.line} sizes="7rem" /></span>
                 <span className="sahne-ad">{r.name}</span>
-                <span className="sahne-olcu">{num(r.km)} km<br />{duration(r.minutes)}</span>
+                <span className="sahne-olcu"><span>{num(r.km)} km</span> <span>{duration(r.minutes)}</span></span>
               </Link>
             </li>
           ))}
