@@ -4,7 +4,7 @@ import { experiments, site } from '@/data/site';
 import { monthAnswer, monthReasons } from '@/lib/copy';
 import { dayPlan, rankFor, verdictClass } from '@/lib/months';
 import { getRoute, routes } from '@/lib/routes';
-import { abs, crumbsLd, graph, pageMeta, publisher } from '@/lib/seo';
+import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { duration, months, monthsIn, monthSlugs, num } from '@/lib/text';
 import { clock } from '@/lib/walk';
 
@@ -34,7 +34,7 @@ export default async function Page({ params }: Props) {
   const diff = (i: number) => { const d = c.mean - r.climate[i].mean; return d === 0 ? 'aynı sıcaklıkta' : `${Math.abs(d)} derece daha ${d > 0 ? 'serin' : 'sıcak'}`; };
   return (
     <>
-      <JsonLd data={graph({ '@type': 'WebPage', name: `${months[m]} ayında ${r.name}`, url: abs(crumbs[2].path), about: { '@id': `${abs(crumbs[1].path)}#rota` }, dateModified: site.updated, publisher }, crumbsLd(crumbs))} />
+      <JsonLd data={graph({ '@type': 'WebPage', name: `${months[m]} ayında ${r.name}`, url: abs(crumbs[2].path), about: { '@id': `${abs(crumbs[1].path)}#rota` }, dateModified: site.updated, publisher })} />
       <div className="wrap head">
         <Crumbs items={crumbs} />
         <h1>{months[m]} ayında {r.name} yürünür mü?</h1>

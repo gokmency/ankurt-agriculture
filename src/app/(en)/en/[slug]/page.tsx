@@ -1,10 +1,11 @@
 import { RouteMap } from '@/components/RouteMap';
 import { Crumbs, JsonLd, LevelMark } from '@/components/ui';
-import { experiments, site } from '@/data/site';
+import { experiments } from '@/data/site';
+import { updatedOf } from '@/lib/dates';
 import { answerEn, levelEn, monthsEn, verdictEn } from '@/lib/en';
 import { verdictClass } from '@/lib/months';
 import { getRoute, routes } from '@/lib/routes';
-import { abs, crumbsLd, graph, pageMeta, publisher } from '@/lib/seo';
+import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { durationEn, numEn } from '@/lib/text';
 import { waterLitres } from '@/lib/walk';
 
@@ -23,10 +24,10 @@ export default async function Page({ params }: Props) {
   const best = r.bestMonths[0];
   return (
     <>
-      <JsonLd data={graph({ '@type': 'TouristAttraction', name: r.en.name, description: r.en.summary, url: abs(crumbs[1].path), inLanguage: 'en', isAccessibleForFree: true, geo: { '@type': 'GeoCoordinates', latitude: r.start[0], longitude: r.start[1] } }, { '@type': 'WebPage', url: abs(crumbs[1].path), name: r.en.name, dateModified: site.updated, publisher, inLanguage: 'en' }, crumbsLd(crumbs))} />
+      <JsonLd data={graph({ '@type': 'TouristAttraction', name: r.en.name, description: r.en.summary, url: abs(crumbs[1].path), inLanguage: 'en', isAccessibleForFree: true, geo: { '@type': 'GeoCoordinates', latitude: r.start[0], longitude: r.start[1] } }, { '@type': 'WebPage', url: abs(crumbs[1].path), name: r.en.name, dateModified: updatedOf(crumbs[1].path), publisher, inLanguage: 'en' })} />
       <div className="wrap head">
         <Crumbs items={[crumbs[1]]} home="Routes" homePath="/en/" />
-        <h1>{r.en.name}</h1><p className="lead" style={{ marginTop: '1rem' }}>{answerEn(r)}</p>
+        <h1>{r.en.name} hike</h1><p className="lead" style={{ marginTop: '1rem' }}>{answerEn(r)}</p>
         <dl className="facts"><div><dt>Distance</dt><dd>{numEn(r.km)} km</dd></div><div><dt>Time, no breaks</dt><dd>{durationEn(r.minutes)}</dd></div><div><dt>Ascent</dt><dd>{numEn(r.up)} m</dd></div><div><dt>Descent</dt><dd>{numEn(r.down)} m</dd></div><div><dt>Highest point</dt><dd>{numEn(r.max)} m</dd></div><div><dt>Difficulty</dt><dd><LevelMark level={r.level} label={levelEn[r.level]} /></dd></div></dl>
         <div className="btns" style={{ marginTop: '1.25rem' }}><a className="btn" href={`/gpx/${r.slug}.gpx`} download>Download GPX</a><a className="btn plain" href={`https://www.google.com/maps/dir/?api=1&destination=${r.start[0]},${r.start[1]}`} rel="noopener">Directions to the start</a></div>
       </div>

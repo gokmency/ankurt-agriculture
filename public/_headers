@@ -23,8 +23,13 @@
   Content-Type: application/gpx+xml; charset=utf-8
   Access-Control-Allow-Origin: *
 
+# Düz metin kopyalar okunabilir ama arama sonucunda asıl sayfa çıksın
 /md/*
   Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/llms-full.txt
+  X-Robots-Tag: noindex
 
 /veri/*.json
   Access-Control-Allow-Origin: *

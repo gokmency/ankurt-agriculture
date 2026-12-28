@@ -5,13 +5,14 @@ import { AskLinks, Crumbs, JsonLd, LevelMark, PhotoFigure, RouteRow, toRow } fro
 import { photoFor } from '@/data/photos';
 import { experiments, site } from '@/data/site';
 import { articlesFor } from '@/lib/articles';
+import { updatedOf } from '@/lib/dates';
 import { roundTrip, verdictClass } from '@/lib/months';
 import { getRegion, getRoute, nearby, routes } from '@/lib/routes';
-import { abs, crumbsLd, graph, pageMeta, publisher } from '@/lib/seo';
+import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { pairSlug, pairs, toolRoute } from '@/lib/tables';
 import { dateTr, duration, isoDuration, months, monthSlugs, num } from '@/lib/text';
 import { waterLitres } from '@/lib/walk';
-import { routeAnswer, routeFaq } from '@/lib/copy';
+import { routeAnswer, routeFaq, walkTitle } from '@/lib/copy';
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -19,7 +20,7 @@ export const generateStaticParams = () => routes.map(({ slug }) => ({ slug }));
 
 export async function generateMetadata({ params }: Props) {
   const r = getRoute((await params).slug);
-  return pageMeta({ title: `${r.name} yürüyüşü: ${num(r.km)} km, ${duration(r.minutes)}`, description: `${r.name} yürüyüş rotası: ${num(r.km)} km, ${duration(r.minutes)}, ${num(r.up)} m çıkış, ${r.level.toLocaleLowerCase('tr')}. Harita, yükseklik profili, su noktaları, ulaşım ve GPX.`, path: `/rotalar/${r.slug}/`, image: `/og/${r.slug}.jpg`, markdown: `/md/rota-${r.slug}.md`, languages: experiments.english ? { tr: `/rotalar/${r.slug}/`, en: `/en/${r.slug}/` } : undefined });
+  return pageMeta({ title: `${walkTitle(r.name)}: ${num(r.km)} km, ${duration(r.minutes)}`, description: `${r.name} yürüyüş rotası: ${num(r.km)} km, ${duration(r.minutes)}, ${num(r.up)} m çıkış, ${r.level.toLocaleLowerCase('tr')}. Harita, yükseklik profili, su noktaları, ulaşım ve GPX.`, path: `/rotalar/${r.slug}/`, image: `/og/${r.slug}.jpg`, markdown: `/md/rota-${r.slug}.md`, languages: experiments.english ? { tr: `/rotalar/${r.slug}/`, en: `/en/${r.slug}/` } : undefined });
 }
 
 const groundRow = [['path', 'Patika', 'g-path'], ['track', 'Orman ya da toprak yol', 'g-track'], ['road', 'Araç yolu', 'g-road']] as const;
@@ -39,13 +40,12 @@ export default async function Page({ params }: Props) {
       <JsonLd data={graph(
         { '@type': 'TouristAttraction', '@id': `${url}#rota`, name: r.name, description: r.summary, url, image: abs(`/og/${r.slug}.jpg`), inLanguage: 'tr', isAccessibleForFree: true, geo: { '@type': 'GeoCoordinates', latitude: r.start[0], longitude: r.start[1] }, containedInPlace: { '@type': 'AdministrativeArea', name: region.name }, touristType: 'Doğa yürüyüşçüsü', additionalProperty: [['Mesafe', r.km, 'KMT'], ['Toplam çıkış', r.up, 'MTR'], ['Toplam iniş', r.down, 'MTR'], ['En yüksek nokta', r.max, 'MTR'], ['Yürüyüş süresi', isoDuration(r.minutes)], ['Zorluk', r.level]].map(([name, value, unitCode]) => ({ '@type': 'PropertyValue', name, value, unitCode })) },
         { '@type': 'DataDownload', name: `${r.name} GPX`, encodingFormat: 'application/gpx+xml', contentUrl: abs(`/gpx/${r.slug}.gpx`), license: 'https://opendatacommons.org/licenses/odbl/1-0/', about: { '@id': `${url}#rota` } },
-        { '@type': 'WebPage', '@id': url, url, name: `${r.name} yürüyüşü`, dateModified: site.updated, publisher, mainEntity: { '@id': `${url}#rota` } },
+        { '@type': 'WebPage', '@id': url, url, name: walkTitle(r.name), dateModified: updatedOf(`/rotalar/${r.slug}/`), publisher, mainEntity: { '@id': `${url}#rota` } },
         { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
-        crumbsLd(crumbs),
       )} />
       <div className="wrap head">
         <Crumbs items={crumbs} />
-        <h1>{r.name}</h1>
+        <h1>{walkTitle(r.name)}</h1>
         <p className="lead" style={{ marginTop: '1rem' }}>{routeAnswer(r)}</p>
         <dl className="facts">
           <div><dt>Mesafe</dt><dd>{num(r.km)} km</dd></div>
@@ -80,7 +80,7 @@ export default async function Page({ params }: Props) {
                 return experiments.routeMonths ? <Link key={i} className={verdictClass(r.verdicts[i])} href={`/rotalar/${r.slug}/${monthSlugs[i]}/`} aria-label={`${months[i]}: ortalama ${c.mean} derece, ${r.verdicts[i]}`}>{inner}</Link> : <div key={i} className={verdictClass(r.verdicts[i])}>{inner}</div>;
               })}
             </div>
-            <p className="muted"><small>Yeşil çizgi uygun, sarı dikkat, kırmızı önerilmez. “yasak” 2026’daki orman girişi yasağını gösterir.</small></p>
+            <p className="muted"><small>Yeşil çizgi uygun, sarı dikkat, kırmızı önerilmez. “yasak” 2026’daki orman girişi yasağını gösterir. {!experiments.routeMonths && <Link href={`/rotalar/${r.slug}/${monthSlugs[r.bestMonths[0]]}/`}>Ay ay ayrıntı</Link>}</small></p>
           </section>
           <section className="stack">
             <h2>Su nerede var?</h2>
@@ -98,7 +98,7 @@ export default async function Page({ params }: Props) {
           </section>
           <section className="stack"><h2>En geç kaçta çıkmalısınız?</h2><DepartTool routes={[toolRoute(r)]} initial={r.slug} /></section>
           <section className="stack"><h2>Sık sorulan sorular</h2>{faq.map((f) => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}</section>
-          <section className="stack"><h2>Kaynaklar</h2><p>Mesafe, yükseklik ve su noktaları harita verisinden ölçüldü. {r.verified ? `${r.verified.by} rotayı ${dateTr(r.verified.date)} günü yürüyüp doğruladı.` : 'Rota henüz sahada yürünüp doğrulanmadı.'} Son güncelleme: {dateTr(site.updated)}. <Link href="/yontem/">Nasıl ölçüyoruz</Link></p><ul>{r.sources.map(([l, u]) => <li key={u}><a href={u} rel="noopener">{l}</a></li>)}<li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a>, NASA POWER</li></ul></section>
+          <section className="stack"><h2>Kaynaklar</h2><p>Mesafe, yükseklik ve su noktaları harita verisinden ölçüldü. {r.verified ? `${r.verified.by} rotayı ${dateTr(r.verified.date)} günü yürüyüp doğruladı.` : 'Rota henüz sahada yürünüp doğrulanmadı.'} Son güncelleme: {dateTr(updatedOf(`/rotalar/${r.slug}/`))}. <Link href="/yontem/">Nasıl ölçüyoruz</Link></p><ul>{r.sources.map(([l, u]) => <li key={u}><a href={u} rel="noopener">{l}</a></li>)}<li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a>, NASA POWER</li></ul></section>
         </div>
         <aside className="side">
           {reads.length > 0 && <section><h2>Bu rotayla ilgili</h2><ul>{reads.map((a) => <li key={a.slug}><Link href={`/rehber/${a.slug}/`}>{a.title}</Link></li>)}</ul></section>}

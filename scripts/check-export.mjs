@@ -28,7 +28,8 @@ for (const f of pages) {
   if (/<meta name="robots" content="[^"]*noindex/.test(html)) noindex.add(url);
   if (!title) fail('başlık yok');
   if ((html.match(/<h1[ >]/g) ?? []).length !== 1) fail('tek h1 olmalı');
-  if (old.test(html)) fail('eski müşteriden iz');
+  // Alan adının eski sahibi yalnız hakkında sayfasında anılır.
+  if (old.test(url === '/hakkimizda/' ? html.replace(/tarım makineleri/gi, '') : html)) fail('eski müşteriden iz');
   if (!isEmbed) {
     if (!desc || desc.length < 50 || desc.length > 200) fail(`açıklama uzunluğu ${desc?.length}`);
     if (c !== SITE + url) fail(`canonical ${c}`);
@@ -36,9 +37,13 @@ for (const f of pages) {
     titles.set(title, url);
   }
   canon.set(url, c);
+  const nodes = [];
   for (const [, raw] of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
-    try { if (!JSON.parse(raw)['@graph']?.length) fail('boş JSON-LD'); } catch { fail('bozuk JSON-LD'); }
+    try { const g = JSON.parse(raw)['@graph']; if (!g?.length) fail('boş JSON-LD'); else nodes.push(...g); } catch { fail('bozuk JSON-LD'); }
   }
+  if (nodes.filter((n) => n['@type'] === 'BreadcrumbList').length > 1) fail('birden çok BreadcrumbList');
+  const org = `${SITE}/#kurum`;
+  if (JSON.stringify(nodes).includes(`{"@id":"${org}"}`) && !nodes.some((n) => n['@id'] === org)) fail('kurum kaydı eksik');
   const ids = new Set([...html.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]));
   for (const [, tag, u] of html.matchAll(/<(a|img|link|script)[^>]*?(?:href|src)="([^"]+)"/g)) {
     if (u.startsWith('#')) { if (!ids.has(decodeURIComponent(u.slice(1)))) fail(`çapa yok ${u}`); continue; }

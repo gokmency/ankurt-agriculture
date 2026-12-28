@@ -7,7 +7,7 @@ import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { facts } from '@/lib/stats';
 import { dateTr, duration, months, num } from '@/lib/text';
 
-export const metadata = pageMeta({ title: 'Antalya yürüyüş rotaları açık verisi: CSV, JSON, GPX', description: 'Antalya çevresindeki 19 yürüyüş rotasının mesafe, süre, eğim, zemin, su ve aylık hava verisi. CSV, JSON ve GPX olarak ücretsiz indirilebilir, kaynak göstererek kullanılabilir.', path: '/veri/' });
+export const metadata = pageMeta({ title: 'Antalya yürüyüş rotaları açık verisi: CSV, JSON, GPX', description: 'Antalya çevresindeki 19 yürüyüş rotasının mesafe, süre, zemin, su ve aylık hava verisi. CSV, JSON ve GPX olarak ücretsiz, kaynak göstererek kullanın.', path: '/veri/' });
 
 export default function Page() {
   const f = facts();

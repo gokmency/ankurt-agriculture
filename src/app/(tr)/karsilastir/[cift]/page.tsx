@@ -4,7 +4,7 @@ import { Crumbs, JsonLd } from '@/components/ui';
 import { experiments, site } from '@/data/site';
 import { compareAnswer, regionName } from '@/lib/copy';
 import { overview, type Route } from '@/lib/routes';
-import { abs, crumbsLd, graph, pageMeta, publisher } from '@/lib/seo';
+import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { mapRoutes, pairs, pairSlug } from '@/lib/tables';
 import { ask, duration, months, num } from '@/lib/text';
 import { effort } from '@/lib/walk';
@@ -41,7 +41,7 @@ export default async function Page({ params }: Props) {
   ].filter((x): x is string => Boolean(x));
   return (
     <>
-      <JsonLd data={graph({ '@type': 'WebPage', name: crumbs[1].name, url: abs(crumbs[1].path), dateModified: site.updated, publisher, about: p.map((r) => ({ '@id': `${abs(`/rotalar/${r.slug}/`)}#rota` })) }, crumbsLd(crumbs))} />
+      <JsonLd data={graph({ '@type': 'WebPage', name: crumbs[1].name, url: abs(crumbs[1].path), dateModified: site.updated, publisher, about: p.map((r) => ({ '@id': `${abs(`/rotalar/${r.slug}/`)}#rota` })) })} />
       <div className="wrap head"><Crumbs items={crumbs} /><h1>{ask(a.name)}, {ask(b.name)}?</h1><p className="lead" style={{ marginTop: '1rem' }}>{compareAnswer(a, b)}</p></div>
       <div className="wrap" style={{ display: 'grid', gap: '2.5rem' }}>
         <div className="table-wrap"><table><thead><tr><th scope="col">Ölçü</th>{p.map((r) => <th scope="col" key={r.slug}><Link href={`/rotalar/${r.slug}/`}>{r.name}</Link></th>)}</tr></thead><tbody>{rows.map(([l, f]) => <tr key={l}><td>{l}</td><td>{f(a)}</td><td>{f(b)}</td></tr>)}</tbody></table></div>

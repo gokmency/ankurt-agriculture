@@ -6,6 +6,9 @@ import { clock } from './walk';
 const low = (s: string) => s.toLocaleLowerCase('tr');
 export const listTr = (a: string[]) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} ve ${a[a.length - 1]}`);
 
+/** Sayfa başlığı: “Tekirova, Phaselis yürüyüşü”, “Termessos yürüyüş turu”. */
+export const walkTitle = (name: string) => (name.endsWith(' turu') ? `${name.slice(0, -5)} yürüyüş turu` : `${name} yürüyüşü`);
+
 /** Rotayı tek başına anlatan iki cümle. */
 export function routeAnswer(r: Route) {
   return `${r.name} yürüyüşü ${num(r.km)} kilometre, molasız ${duration(r.minutes)} sürüyor ve ${num(r.up)} metre çıkış istiyor. Zorluğu ${low(r.level)}, hava için en iyi aylar ${listTr(r.bestMonths.map((m) => low(months[m])))}.`;

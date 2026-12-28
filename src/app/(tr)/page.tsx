@@ -1,14 +1,14 @@
 import Link from 'next/link';
 import { RegionMap } from '@/components/RegionMap';
 import { JsonLd, RouteRow, toRow } from '@/components/ui';
-import { site } from '@/data/site';
+import { experiments, site } from '@/data/site';
 import { articles } from '@/lib/articles';
 import { getRoute, overview, regions, routes, routesIn } from '@/lib/routes';
 import { graph, orgLd, pageMeta, websiteLd } from '@/lib/seo';
 import { mapRoutes } from '@/lib/tables';
 import { num } from '@/lib/text';
 
-export const metadata = pageMeta({ title: 'Antalya yürüyüş rotaları: harita, süre, zorluk, GPX | Ankurt', description: site.description, path: '/' });
+export const metadata = pageMeta({ title: 'Antalya yürüyüş rotaları: harita, süre, zorluk, GPX | Ankurt', description: site.description, path: '/', languages: experiments.english ? { tr: '/', en: '/en/' } : undefined });
 
 const first = ['tekirova-phaselis', 'kayakoy-oludeniz', 'termessos', 'delikkemer-kalkan'];
 const picks = ['ilk-kez-doga-yuruyusu', 'antalya-doga-yuruyusu-rotalari', 'orman-giris-yasagi-antalya', 'likya-yolu-rehberi', 'antalya-arabasiz-doga-yuruyusu', 'likya-yolu-su-rehberi', 'yanartas-nerede-nasil-gidilir', 'antalya-cocukla-doga-yuruyusu', 'gunubirlik-yuruyus-cantasi'];

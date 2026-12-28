@@ -30,17 +30,19 @@ Antalya çevresindeki yürüyüş rotalarının rehberi: 19 rota, 51 yazı, aç�
 
 **Orman yasağı kararı değişti.** `src/lib/walk.ts` içindeki `forestBan` ve `content/rehber/orman-giris-yasagi-antalya.md`.
 
+**Bir sayfanın içeriği değişti.** `src/lib/dates.ts` içine o sayfanın tarihini yazın; yazılarda `updated` alanını değiştirin. Site haritası ve sayfadaki tarih buradan gelir. Yalnız kod ya da görünüm değiştiyse dokunmayın.
+
 **Deneyi kapatmak.** `src/data/site.ts` içindeki `experiments` anahtarını `false` yapın. O kümenin sayfaları noindex olur ve `sitemap-deney.xml` dosyasından çıkar. Asıl sayfalar etkilenmez.
 
 ## Deneyler
 
 | Küme | Sayfa | Risk |
 | --- | --- | --- |
-| Rota ve ay (`/rotalar/x/ocak/`) | 228 | En riskli küme: Google bunu “ölçeklenmiş içerik” sayabilir |
+| Rota ve ay (`/rotalar/x/ocak/`) | 228 | 29 Aralık 2026’da dizine kapatıldı. Google bunu “ölçeklenmiş içerik” sayabilir; sayfalar ziyaretçiye açık |
 | Karşılaştırma (`/karsilastir/`) | çiftler | Orta |
 | İngilizce (`/en/`) | 20 | Düşük |
 
-Search Console’da `sitemap-deney.xml` ayrı izlenir. 8-12 hafta sonra sayfaların çoğu “tarandı, dizine eklenmedi” durumundaysa rota-ay kümesini kapatın.
+Search Console’da `sitemap-deney.xml` ayrı izlenir. Mart 2027 sonunda karşılaştırma ve ay kümelerine verilerle yeniden bakın.
 
 ## Yayın
 

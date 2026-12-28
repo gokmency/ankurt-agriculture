@@ -6,7 +6,7 @@
     "directory": "./out",
     "not_found_handling": "404-page"
   },
-  "workers_dev": true,
+  "workers_dev": false,
   "routes": [
     {
       "pattern": "ankurt.com",

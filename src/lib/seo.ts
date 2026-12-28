@@ -24,7 +24,7 @@ export function pageMeta({ title, description, path, image = '/og/ankurt.jpg', i
     description,
     alternates: {
       canonical: url,
-      languages: languages && Object.fromEntries(Object.entries(languages).map(([k, v]) => [k, abs(v)])),
+      languages: languages && Object.fromEntries(Object.entries({ ...languages, ...(languages.en ? { 'x-default': languages.en } : {}) }).map(([k, v]) => [k, abs(v)])),
       types: { 'application/rss+xml': abs('/feed.xml'), ...(markdown ? { 'text/markdown': abs(markdown) } : {}) },
     },
     robots: { index, follow: true, googleBot: { index, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } },
@@ -47,18 +47,23 @@ export const orgLd = {
   '@type': 'Organization',
   '@id': orgId,
   name: site.name,
-  url: site.url,
+  alternateName: 'Ankurt yürüyüş rotaları rehberi',
+  url: `${site.url}/`,
   logo: abs('/icon-512.png'),
   description: site.description,
   parentOrganization: { '@type': 'Organization', name: site.owner.name, url: site.owner.url },
+  sameAs: ['https://www.grainzdigital.com/projeler/ankurt-yuruyus-rehberi'],
+  areaServed: { '@type': 'AdministrativeArea', name: 'Antalya' },
+  knowsAbout: ['Antalya yürüyüş rotaları', 'Likya Yolu', 'Aziz Paul Yolu', 'Doğa yürüyüşü'],
   publishingPrinciples: abs('/yontem/'),
+  correctionsPolicy: abs('/yontem/#hatalar'),
   contactPoint: { '@type': 'ContactPoint', email: site.email, contactType: 'editorial' },
 };
 
 export const websiteLd = {
   '@type': 'WebSite',
   '@id': `${site.url}/#site`,
-  url: site.url,
+  url: `${site.url}/`,
   name: site.name,
   alternateName: site.tagline,
   inLanguage: 'tr',
@@ -74,4 +79,8 @@ export function crumbsLd(items: { name: string; path: string }[]) {
   };
 }
 
-export const graph = (...nodes: object[]) => ({ '@context': 'https://schema.org', '@graph': nodes });
+/** Kuruma başvuran her sayfa kurumun tam kaydını da taşır; başvuru boşta kalmaz. */
+export function graph(...nodes: object[]) {
+  const needsOrg = JSON.stringify(nodes).includes(`{"@id":"${orgId}"}`) && !nodes.some((n) => (n as { '@id'?: string })['@id'] === orgId);
+  return { '@context': 'https://schema.org', '@graph': needsOrg ? [orgLd, ...nodes] : nodes };
+}

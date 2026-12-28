@@ -1,4 +1,5 @@
 import { site } from '@/data/site';
+import { updatedOf } from './dates';
 import { climateTable, routeTable, waterTable, type Article } from './articles';
 import { routeAnswer, routeFaq } from './copy';
 import { getRegion, routes, type Route } from './routes';
@@ -12,7 +13,7 @@ export const articleMd = (a: Article) => full(`# ${a.title}\n\nKaynak: ${abs(`/r
 export const routeMd = (r: Route) => full(`# ${r.name} yürüyüş rotası
 
 Kaynak: ${abs(`/rotalar/${r.slug}/`)}
-Güncelleme: ${site.updated}
+Güncelleme: ${updatedOf(`/rotalar/${r.slug}/`)}
 Durum: ${r.verified ? `${r.verified.date} tarihinde sahada doğrulandı` : 'Harita verisinden ölçüldü, sahada doğrulanmadı'}
 
 ${routeAnswer(r)}

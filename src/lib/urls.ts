@@ -1,12 +1,13 @@
-import { experiments, site } from '@/data/site';
+import { experiments } from '@/data/site';
 import { articles } from './articles';
+import { updatedOf } from './dates';
 import { regions, routes } from './routes';
 import { abs } from './seo';
 import { pairs, pairSlug } from './tables';
 import { monthSlugs } from './text';
 
 export type Entry = { path: string; updated: string; image?: string };
-const e = (path: string, image?: string): Entry => ({ path, updated: site.updated, image });
+const e = (path: string, image?: string): Entry => ({ path, updated: updatedOf(path), image });
 
 /** Asıl site: her zaman dizine açık sayfalar. */
 export const coreUrls = (): Entry[] => [

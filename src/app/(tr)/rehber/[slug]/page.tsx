@@ -4,7 +4,7 @@ import { photoForArticle } from '@/data/photos';
 import { site } from '@/data/site';
 import { articles, categories, getArticle } from '@/lib/articles';
 import { getRoute } from '@/lib/routes';
-import { abs, crumbsLd, graph, orgLd, pageMeta, publisher } from '@/lib/seo';
+import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { dateTr } from '@/lib/text';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -27,10 +27,8 @@ export default async function Page({ params }: Props) {
   return (
     <>
       <JsonLd data={graph(
-        orgLd,
         { '@type': 'Article', '@id': `${url}#yazi`, headline: a.title, description: a.description, abstract: a.answer, url, mainEntityOfPage: url, image: abs(a.routes[0] ? `/og/${a.routes[0]}.jpg` : '/og/ankurt.jpg'), datePublished: a.published, dateModified: a.updated, author: publisher, publisher, inLanguage: 'tr', isAccessibleForFree: true, articleSection: categories[a.category], wordCount: a.words, citation: a.sources.map((s) => ({ '@type': 'CreativeWork', name: s.label, url: s.url })), about: a.routes.map((r) => ({ '@id': `${abs(`/rotalar/${r}/`)}#rota` })), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer'] }, encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: abs(`/md/${a.slug}.md`) } },
         { '@type': 'FAQPage', mainEntity: [{ q: a.question, a: a.answer }, ...a.faq].map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
-        crumbsLd(crumbs),
       )} />
       <div className="wrap head">
         <Crumbs items={crumbs} />
