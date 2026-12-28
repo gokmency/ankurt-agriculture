@@ -20,7 +20,11 @@ const changed: Record<string, string> = {
   '/rotalar/koprulu-kanyon-selge/': '2026-12-29',
   '/rotalar/lyrboton-duden/': '2026-12-29',
   '/rotalar/yazili-kanyon/': '2026-12-29',
+  '/veri/': '2026-12-29',
 };
 
-export const updatedOf = (path: string) => changed[path] ?? site.updated;
+/** Aynı gün topluca değişen bölümler */
+const sections: [string, string][] = [['/en/', '2026-12-29'], ['/bulgular/', '2026-12-29']];
+
+export const updatedOf = (path: string) => changed[path] ?? sections.find(([p]) => path.startsWith(p))?.[1] ?? site.updated;
 export const latest = (dates: string[]) => dates.reduce((a, b) => (a > b ? a : b), site.updated);

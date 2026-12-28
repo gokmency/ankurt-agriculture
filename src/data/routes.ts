@@ -16,7 +16,7 @@ export type RouteEditorial = {
   sources: [string, string][];
   /** Rota yürünüp doğrulanınca doldurulur: { date: '2027-03-14', by: 'Ad Soyad' } */
   verified?: { date: string; by: string };
-  en: { name: string; summary: string; warning: string };
+  en: { name: string; summary: string; warning: string; transport: string; access: string };
 };
 
 const S = {
@@ -57,7 +57,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Antalya’dan Kumluca-Finike yönüne giden otobüsler sizi köye değil, D400 üzerindeki Çıralı kavşağına bırakır. Kavşaktan sahile yaz sezonunda dolmuş, kışın çoğunlukla taksi vardır. Ulupınar bitişi aynı ana yola yakın olduğu için araçsız dönüş kolaydır.',
     access: 'Yanartaş ayrı ücretli bir alandır, Müzekart geçmez. 2026 resmî tarifesinde yetişkin bileti 95 TL’ydi. Giriş saati pazartesi-cumartesi 09.00-21.00, pazar 09.00-20.00 olarak yazılıyor.',
     sources: [S.otobus, S.sessiz, S.tarife, ['Kemer Belediyesi, Yanartaş', 'https://www.kemer.bel.tr/tr/tarihi-yerler/cirali-yanartas.html'], ['Seyahat Dergisi, Yanartaş 2026 ücret ve saatleri', 'https://seyahatdergisi.com/mekan/yanartas']],
-    en: { name: 'Çıralı to Ulupınar via the Chimaera', summary: 'From the back of Çıralı beach to the eternal flames of Yanartaş (Chimaera), then through pine forest to the streamside restaurants of Ulupınar. Turn around at the flames for a shorter outing.', warning: 'The last kilometre to the flames is a steep stone stairway. Bring a head torch after sunset.' },
+    en: { name: 'Çıralı to Ulupınar via the Chimaera', summary: 'From the back of Çıralı beach to the eternal flames of Yanartaş (Chimaera), then through pine forest to the streamside restaurants of Ulupınar. Turn around at the flames for a shorter outing.', warning: 'The last kilometre to the flames is a steep stone stairway. Bring a head torch after sunset.', transport: 'Buses from Antalya towards Kumluca and Finike stop at the Çıralı turn-off on the D400 highway, not in the village. A minibus covers the last 7 km to the beach in summer; in winter count on a taxi. The Ulupınar end is close to the same highway, so getting back without a car is easy.', access: 'The Chimaera (Yanartaş) has its own ticket: 95 TL per person in the official 2026 tariff, and the museum pass is not accepted. Opening hours were listed as 09:00-21:00, Sundays until 20:00.' },
   },
   {
     slug: 'cirali-tekirova-sahil', name: 'Çıralı, Tekirova kıyı yolu', region: 'olympos-cirali-adrasan', trail: 'Likya Yolu',
@@ -68,7 +68,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Tekirova’dan Kemer ve Antalya yönüne düzenli minibüs kalkar. Çıralı’ya ulaşım için D400 kavşağından dolmuş ya da taksi gerekir.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.degisiklik, S.sessiz, S.splits],
-    en: { name: 'Çıralı to Tekirova coast path', summary: 'A long coastal day from Çıralı past Maden bay to Tekirova, mostly on old mining and forest tracks with stretches of path above the sea.', warning: 'No settlement along the way, and the two springs on the route are reported as unreliable. Carry all your water. In December 2026 the trail association reported tree felling near Çıralı and a staffed forest gate at the Tekirova end.' },
+    en: { name: 'Çıralı to Tekirova coast path', summary: 'A long coastal day from Çıralı past Maden bay to Tekirova, mostly on old mining and forest tracks with stretches of path above the sea.', warning: 'No settlement along the way, and the two springs on the route are reported as unreliable. Carry all your water. In December 2026 the trail association reported tree felling near Çıralı and a staffed forest gate at the Tekirova end.', transport: 'Regular minibuses run from Tekirova to Kemer and Antalya. To reach Çıralı, take a Kumluca bus to the turn-off on the D400 and a minibus or taxi from there.', access: 'The walk itself is free.' },
   },
   {
     slug: 'tekirova-phaselis', name: 'Tekirova, Phaselis', region: 'kemer-tahtali', trail: 'Likya Yolu', kids: true, noCar: true,
@@ -79,7 +79,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Antalya’dan Kemer-Tekirova minibüsleri Tekirova’ya kadar gelir. Phaselis’ten dönüşte ana yola çıkıp aynı minibüslere binilir.',
     access: 'Phaselis ören yeri ücretlidir, Müzekart geçer. Kış döneminde 08.00-17.00 arası açıktır.',
     sources: [S.near, ['T.C. Müzeler, Phaselis', 'https://muze.gov.tr/'], S.sessiz],
-    en: { name: 'Tekirova to Phaselis', summary: 'A short, almost flat walk through pine shade from Tekirova to the three-harboured ancient city of Phaselis. The easiest introduction on this list.', warning: 'Phaselis is a ticketed site. Check closing time if you plan to walk back.' },
+    en: { name: 'Tekirova to Phaselis', summary: 'A short, almost flat walk through pine shade from Tekirova to the three-harboured ancient city of Phaselis. The easiest introduction on this list.', warning: 'Phaselis is a ticketed site. Check closing time if you plan to walk back.', transport: 'Kemer and Tekirova minibuses from Antalya go all the way to Tekirova. After visiting Phaselis, walk out to the main road and catch the same line back.', access: 'Phaselis is a ticketed archaeological site: €10 for foreign visitors in 2026, €11 from 1 April 2027. Winter hours are 08:00-17:00, last tickets 16:30.' },
   },
   {
     slug: 'karaoz-gelidonya-adrasan', name: 'Karaöz, Gelidonya Feneri, Adrasan', region: 'olympos-cirali-adrasan', trail: 'Likya Yolu',
@@ -90,7 +90,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Karaöz’e Kumluca’dan günde birkaç sefer var. Adrasan’dan Kumluca’ya yıl boyu minibüs işler, kışın son sefer 17.00-18.00 civarıdır. Saatleri bir gün önce teyit edin.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.sessiz, S.splits, ['Wikivoyage, Lycian Way', 'https://en.wikivoyage.org/wiki/Lycian_Way']],
-    en: { name: 'Karaöz to Adrasan via Gelidonya lighthouse', summary: 'A full day past the famous Gelidonya lighthouse with views over the Five Islands, ending at Adrasan bay. You can also walk to the lighthouse and back.', warning: 'Remote, with no beds and no reliable water after the Korsan bay tap about 3 km in.' },
+    en: { name: 'Karaöz to Adrasan via Gelidonya lighthouse', summary: 'A full day past the famous Gelidonya lighthouse with views over the Five Islands, ending at Adrasan bay. You can also walk to the lighthouse and back.', warning: 'Remote, with no beds and no reliable water after the Korsan bay tap about 3 km in.', transport: 'A few minibuses a day link Kumluca with Karaöz. Adrasan has minibuses to Kumluca all year; in winter the last one leaves around 17:00-18:00. Confirm times the day before.', access: 'The walk is free.' },
   },
   {
     slug: 'adrasan-olympos', name: 'Adrasan, Musa Dağı, Olympos', region: 'olympos-cirali-adrasan', trail: 'Likya Yolu',
@@ -101,7 +101,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Adrasan’a Kumluca’dan minibüs var. Olympos’tan ana yola ekim-mayıs arasında iki saatte bir, yazın saat başı dolmuş kalkar.',
     access: 'Rota Olympos ören yerinin içinden geçer. Giriş ücretlidir, Müzekart geçer.',
     sources: [S.degisiklik, S.pafta23, S.splits, S.sessiz],
-    en: { name: 'Adrasan to Olympos over Mount Musa', summary: 'A forest route from Adrasan over the 700 m ridge of Mount Musa, dropping straight into the ruins of Olympos and on to the beach.', warning: 'There is no drinking water on the Mount Musa section. Start with at least 3 litres per person. In December 2026 the trail association reported building damage between about 1.5 and 3 km out of Adrasan.' },
+    en: { name: 'Adrasan to Olympos over Mount Musa', summary: 'A forest route from Adrasan over the 700 m ridge of Mount Musa, dropping straight into the ruins of Olympos and on to the beach.', warning: 'There is no drinking water on the Mount Musa section. Start with at least 3 litres per person. In December 2026 the trail association reported building damage between about 1.5 and 3 km out of Adrasan.', transport: 'Minibuses run from Kumluca to Adrasan. From Olympos a minibus climbs to the main road every two hours between October and May, hourly in summer.', access: 'The trail comes down inside the Olympos archaeological site, so you need a ticket: €10 for foreign visitors in 2026, €11 from 1 April 2027. Winter closing is 17:00.' },
   },
   {
     slug: 'ovacik-faralya', name: 'Ovacık, Kirme, Faralya', region: 'fethiye-oludeniz', trail: 'Likya Yolu',
@@ -112,7 +112,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Fethiye’den Ovacık-Ölüdeniz dolmuşları rotanın başlangıcından geçer. Faralya’dan Fethiye’ye 3-42 numaralı Kabak hattıyla dönülür; Aralık 2026’da son araç 18.30’daydı.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.pafta1, ['Kültür Rotaları Derneği, Plan your trek', 'https://lycian-way.com/plan'], S.muttas, S.sessiz],
-    en: { name: 'Ovacık to Faralya', summary: 'The classic first stage of the Lycian Way: up the flank of Babadağ with the Ölüdeniz lagoon below, through mountain hamlets to Faralya above Butterfly Valley.', warning: 'A long day. The first 5 km climb steadily with little shade.' },
+    en: { name: 'Ovacık to Faralya', summary: 'The classic first stage of the Lycian Way: up the flank of Babadağ with the Ölüdeniz lagoon below, through mountain hamlets to Faralya above Butterfly Valley.', warning: 'A long day. The first 5 km climb steadily with little shade.', transport: 'Fethiye to Ölüdeniz minibuses pass the trailhead at Ovacık. Return from Faralya on line 3-42 (Fethiye-Faralya-Kabak); in December 2026 the last one left at 18:30.', access: 'The walk is free.' },
   },
   {
     slug: 'faralya-kabak', name: 'Faralya, Kabak Koyu', region: 'fethiye-oludeniz', trail: 'Likya Yolu', noCar: true,
@@ -123,7 +123,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Fethiye-Ölüdeniz-Faralya-Kabak dolmuşu iki uçtan da geçer. Aralık 2026 tarifesinde Fethiye’den 07.00, 11.00 ve 17.00’de, Faralya’dan 08.30, 12.30 ve 18.30’da kalkıyordu; yazın sefer artar.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.muttas, S.sessiz, S.splits],
-    en: { name: 'Faralya to Kabak bay', summary: 'A half-day walk from the village above Butterfly Valley, over a wooded ridge and down to the beach at Kabak.', warning: 'Walking back the same way means more than 600 m of ascent, so check the minibus times from Kabak. The roped descent into Butterfly Valley is dangerous and not part of this route.' },
+    en: { name: 'Faralya to Kabak bay', summary: 'A half-day walk from the village above Butterfly Valley, over a wooded ridge and down to the beach at Kabak.', warning: 'Walking back the same way means more than 600 m of ascent, so check the minibus times from Kabak. The roped descent into Butterfly Valley is dangerous and not part of this route.', transport: 'Line 3-42 from Fethiye serves both ends. In December 2026 it left Fethiye at 07:00, 11:00 and 17:00 and Faralya at 08:30, 12:30 and 18:30. There are more buses in summer.', access: 'The walk is free.' },
   },
   {
     slug: 'kayakoy-oludeniz', name: 'Kayaköy, Ölüdeniz', region: 'fethiye-oludeniz', kids: true, noCar: true,
@@ -134,7 +134,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Fethiye’den Kayaköy’e dolmuş yaklaşık saat başı. Ölüdeniz’den Fethiye’ye yıl boyu sık dolmuş var.',
     access: 'Kayaköy ören yeri ücretlidir, Müzekart geçer.',
     sources: [S.pafta1, ['Kassandra Heritage, Kayaköy rehberi 2026', 'https://kassandraheritage.com/blog-kayakoy-gezi-rehberi'], ['Nafi Durmuş, Kayaköy-Ölüdeniz yürüyüşü', 'https://nafidurmus.com/likya-yolu-fethiye-kayakoy-oludeniz-etabi']],
-    en: { name: 'Kayaköy to Ölüdeniz', summary: 'From the abandoned stone village of Kayaköy over a low ridge and down through pines to Ölüdeniz. Short, popular, and with its own waymarks.', warning: 'The descent is stony and steep in places, so wear proper shoes.' },
+    en: { name: 'Kayaköy to Ölüdeniz', summary: 'From the abandoned stone village of Kayaköy over a low ridge and down through pines to Ölüdeniz. Short, popular, and with its own waymarks.', warning: 'The descent is stony and steep in places, so wear proper shoes.', transport: 'Minibuses run from Fethiye to Kayaköy roughly every hour. Ölüdeniz has frequent minibuses to Fethiye all year.', access: 'Kayaköy is a ticketed site and the museum pass is accepted.' },
   },
   {
     slug: 'delikkemer-kalkan', name: 'Delikkemer, Kalkan', region: 'kas-kekova', trail: 'Likya Yolu',
@@ -145,7 +145,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Kaş-Kalkan minibüsleri gün boyu yarım saatte bir çalışır. Delikkemer başlangıcına Kalkan’dan taksiyle gitmek en pratik yol.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.sessiz],
-    en: { name: 'Delikkemer to Kalkan', summary: 'A short coastal walk from the Roman stone pressure pipeline that fed Patara to the harbour town of Kalkan.', warning: 'Sharp limestone underfoot and very little shade.' },
+    en: { name: 'Delikkemer to Kalkan', summary: 'A short coastal walk from the Roman stone pressure pipeline that fed Patara to the harbour town of Kalkan.', warning: 'Sharp limestone underfoot and very little shade.', transport: 'Kaş to Kalkan minibuses run every half hour during the day. A taxi from Kalkan is the practical way to the start at Delikkemer.', access: 'The walk is free.' },
   },
   {
     slug: 'kas-limanagzi', name: 'Kaş, Limanağzı', region: 'kas-kekova', trail: 'Likya Yolu', technical: 'Limanağzı’na inerken ip yardımıyla geçilen kısa bir kaya yüzü var', noCar: true,
@@ -156,7 +156,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Rota kasaba merkezinden başlar. Dönüşte sezonda Kaş limanına deniz taksisi çalışır.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.pafta11, S.sessiz, S.kasGhost],
-    en: { name: 'Kaş to Limanağzı', summary: 'Walk out of Kaş town to a roadless bay, past Lycian rock tombs, and return by water taxi in season.', warning: 'There is a short hands-on rock step with a fixed rope before the bay. Take the boat if you are uneasy with heights, alone, or if it is wet.' },
+    en: { name: 'Kaş to Limanağzı', summary: 'Walk out of Kaş town to a roadless bay, past Lycian rock tombs, and return by water taxi in season.', warning: 'There is a short hands-on rock step with a fixed rope before the bay. Take the boat if you are uneasy with heights, alone, or if it is wet.', transport: 'The route starts in the centre of Kaş. In season a water taxi brings you back to Kaş harbour.', access: 'The walk is free.' },
   },
   {
     slug: 'aperlai-ucagiz', name: 'Aperlai, Üçağız', region: 'kas-kekova', trail: 'Likya Yolu',
@@ -167,7 +167,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Üçağız’a Demre üzerinden ulaşılır. 2026 tarifesine göre Antalya’dan 14.30’da kalkan tek otobüs köye kadar gelip geceyi orada geçiriyor. Başka saatte Demre’den taksi gerekebilir.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.kasGhost, S.demre, S.sessiz, S.splits],
-    en: { name: 'Aperlai to Üçağız', summary: 'Along the Kekova sound from half-sunken Aperlai to the harbour of Üçağız. Nearly flat, but rocky and thorny.', warning: 'No road reaches Aperlai: walk in from Boğazcık or take a boat from Üçağız. No reliable water on the way.' },
+    en: { name: 'Aperlai to Üçağız', summary: 'Along the Kekova sound from half-sunken Aperlai to the harbour of Üçağız. Nearly flat, but rocky and thorny.', warning: 'No road reaches Aperlai: walk in from Boğazcık or take a boat from Üçağız. No reliable water on the way.', transport: 'Üçağız is reached via Demre. In the 2026 timetable a single bus leaves Antalya at 14:30, ends in the village and stays there overnight. At other times plan on a taxi from Demre.', access: 'The walk is free.' },
   },
   {
     slug: 'ucagiz-andriake', name: 'Üçağız, Kaleköy, Andriake', region: 'kas-kekova', trail: 'Likya Yolu',
@@ -178,7 +178,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Demre’den Kaş ve Antalya yönüne sık otobüs geçer. Üçağız’a Demre’den gidilir.',
     access: 'Kaleköy’deki Simena kalesi ücretlidir. Yürüyüş ücretsizdir.',
     sources: [S.sessiz, S.kasGhost, S.splits],
-    en: { name: 'Üçağız to Andriake via Kaleköy', summary: 'From Üçağız to roadless Kaleköy (ancient Simena) and on along quiet coves to Andriake, the old harbour of Myra. Walk just to Kaleköy and back for a short version.', warning: 'Little shade and no villages for a long stretch after Kaleköy. Treat cistern water.' },
+    en: { name: 'Üçağız to Andriake via Kaleköy', summary: 'From Üçağız to roadless Kaleköy (ancient Simena) and on along quiet coves to Andriake, the old harbour of Myra. Walk just to Kaleköy and back for a short version.', warning: 'Little shade and no villages for a long stretch after Kaleköy. Treat cistern water.', transport: 'Buses to Kaş and Antalya pass through Demre often. Üçağız is reached from Demre, with very few buses.', access: 'The walk is free. Simena castle in Kaleköy is ticketed: €4 for foreign visitors in 2026, €5 from 1 April 2027.' },
   },
   {
     slug: 'gedelme-goynuk', name: 'Gedelme, Göynük Kanyonu', region: 'kemer-tahtali', trail: 'Likya Yolu',
@@ -189,7 +189,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Göynük’ten Antalya’ya sık minibüs var. Gedelme’ye Kemer’den ulaşım seyrek, taksi planlayın.',
     access: 'Göynük Kanyonu girişi 2026 resmî tarifesinde kişi başı 95 TL’ydi. İşletme saatini 08.30-18.00 olarak veriyor.',
     sources: [S.tarife, ['Göynük Kanyonu işletmesi, sık sorulanlar', 'https://goynukcanyon.com/tr/faq'], S.degisiklik, S.pafta30, S.sessiz],
-    en: { name: 'Gedelme to Göynük canyon', summary: 'The longest route here, crossing high wooded ridges from Gedelme and dropping into Göynük canyon. One very long day for strong walkers, two for most.', warning: 'Stream crossings in the canyon can become impossible between December and May.' },
+    en: { name: 'Gedelme to Göynük canyon', summary: 'The longest route here, crossing high wooded ridges from Gedelme and dropping into Göynük canyon. One very long day for strong walkers, two for most.', warning: 'Stream crossings in the canyon can become impossible between December and May.', transport: 'Göynük has frequent minibuses to Antalya. Transport from Kemer up to Gedelme is rare, so plan a taxi.', access: 'Göynük canyon charges 95 TL per person in the official 2026 tariff; boat, zipline and canyoning cost extra. The operator lists 08:30-18:00.' },
   },
   {
     slug: 'beycik-tahtali', name: 'Beycik, Tahtalı Dağı zirvesi', region: 'kemer-tahtali', technical: 'Yüksek irtifa, zirve bölümünde taşlı ve gölgesiz çıkış', trail: 'Likya Yolu',
@@ -200,7 +200,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Kaş-Antalya otobüsleri Beycik kavşağından geçer, köye çıkan yol taksi ya da özel araç ister.',
     access: 'Yürüyüş ücretsiz, teleferik ücretlidir. Rüzgârda sefer yapılmayabilir, sabah arayıp sorun.',
     sources: [S.tahtaliHaber, S.pafta27, S.updates, ['Olympos Teleferik', 'https://www.olymposteleferik.com/tr/nationalpark.html']],
-    en: { name: 'Beycik to the summit of Tahtalı', summary: 'A mountain day from Beycik through old cedars to the 2,365 m summit above Kemer. Walk down or take the cable car if it is running.', warning: 'Snow and ice are possible from November to April. No water high up. Turn back if afternoon storms are forecast.' },
+    en: { name: 'Beycik to the summit of Tahtalı', summary: 'A mountain day from Beycik through old cedars to the 2,365 m summit above Kemer. Walk down or take the cable car if it is running.', warning: 'Snow and ice are possible from November to April. No water high up. Turn back if afternoon storms are forecast.', transport: 'Kaş to Antalya buses pass the Beycik junction on the D400. The road up to the village needs a taxi or your own car.', access: 'The walk is free, the cable car is not. It may stop in strong wind, so call in the morning.' },
   },
   {
     slug: 'beycik-ulupinar', name: 'Ulupınar, Beycik', region: 'kemer-tahtali', trail: 'Likya Yolu', noCar: true,
@@ -211,7 +211,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Ulupınar D400’e yakındır, Antalya-Kumluca otobüsleri yakınından geçer. Beycik’ten dönüş için taksi ya da aynı yoldan iniş.',
     access: 'Yürüyüş ücretsizdir.',
     sources: [S.updates, S.near],
-    en: { name: 'Ulupınar to Beycik', summary: 'A steady forest climb from the streams of Ulupınar to the village of Beycik. A good test before Tahtalı.', warning: 'Misleading waymarks near Beycik can put you on a long asphalt climb. Keep to the path west of the village.' },
+    en: { name: 'Ulupınar to Beycik', summary: 'A steady forest climb from the streams of Ulupınar to the village of Beycik. A good test before Tahtalı.', warning: 'Misleading waymarks near Beycik can put you on a long asphalt climb. Keep to the path west of the village.', transport: 'Ulupınar is close to the D400 and Antalya-Kumluca buses pass nearby. From Beycik take a taxi or walk back down.', access: 'The walk is free.' },
   },
   {
     slug: 'termessos', name: 'Termessos turu', region: 'antalya-kuzeyi', kids: true,
@@ -222,7 +222,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Toplu taşıma ören yerine çıkmaz. Antalya’dan araçla yaklaşık 35 km, girişten sonra 9 km dağ yolu.',
     access: 'Ücretlidir, Müzekart geçer. Kış döneminde 08.00-17.00 arası açık, gişe 15.30’da kapanıyor. Yazın 08.00-19.00, gişe 17.00.',
     sources: [['T.C. Müzeler, Termessos', 'https://muze.gov.tr/'], ['OpenStreetMap katkıcıları', 'https://www.openstreetmap.org/copyright']],
-    en: { name: 'Termessos loop', summary: 'A short loop through the mountain city Alexander could not take: up to the cliff-edge theatre, on to the necropolis, and back.', warning: 'Fallen stone and roots underfoot, and open cistern mouths. Keep children close.' },
+    en: { name: 'Termessos loop', summary: 'A short loop through the mountain city Alexander could not take: up to the cliff-edge theatre, on to the necropolis, and back.', warning: 'Fallen stone and roots underfoot, and open cistern mouths. Keep children close.', transport: 'No public transport goes up to the site. It is about 35 km by car from Antalya, the last 9 km on a mountain road.', access: 'Ticketed: €3 for foreign visitors in 2026, €5 from 1 April 2027. In winter it is open 08:00-17:00, but the ticket office closes at 15:30.' },
   },
   {
     slug: 'koprulu-kanyon-selge', name: 'Oluk Köprü, Selge', region: 'antalya-kuzeyi', trail: 'Aziz Paul Yolu',
@@ -233,7 +233,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Köprülü Kanyon’a düzenli toplu taşıma zayıf, en gerçekçi seçenek özel araç ya da tur. Selge yolu asfalttır.',
     access: 'Köprülü Kanyon Milli Parkı 2026 resmî tarifesinde kişi başı 95 TL, otomobil 285 TL’ydi. Selge için ayrı bir müze bileti listede yok.',
     sources: [S.paul, S.tarife, ['Kültür Portalı, Köprülü Kanyon Milli Parkı', 'https://kulturportali.gov.tr/turkiye/antalya/gezilecekyer/koprulu-kanyon-milli-parki'], ['Raftingo, Aziz Paul Yolu ve Köprülü Kanyon', 'https://www.raftingo.com/blog/trekking-koprulu-kanyon-insanlardaki-dogal-etkileri']],
-    en: { name: 'Oluk bridge to Selge', summary: 'A St Paul Trail stage from the Roman bridge over the Köprüçay up through sandstone towers to the ancient city of Selge.', warning: 'Around 850 m of climbing with one mapped water point near the end.' },
+    en: { name: 'Oluk bridge to Selge', summary: 'A St Paul Trail stage from the Roman bridge over the Köprüçay up through sandstone towers to the ancient city of Selge.', warning: 'Around 850 m of climbing with one mapped water point near the end.', transport: 'Public transport to Köprülü canyon is thin; a car or a tour is realistic. The road up to Selge is paved.', access: 'The national park tariff for 2026 was 95 TL per person and 285 TL per car. The official list has no separate ticket for Selge.' },
   },
   {
     slug: 'lyrboton-duden', name: 'Lyrboton Kome, Düden Şelalesi', region: 'antalya-kuzeyi', noCar: true, kids: true,
@@ -244,7 +244,7 @@ export const editorial: RouteEditorial[] = [
     transport: 'Varsak’a şehir içi otobüsler gelir. Düden Şelalesi’nden merkeze de otobüs vardır.',
     access: 'Düden Şelalesi parkı ücretlidir. Ağustos 2026’dan beri turnikeden Antalyakart ile geçiliyor.',
     sources: [['Kültür Portalı, Lyrboton Kome', 'https://www.kulturportali.gov.tr/turkiye/antalya/gezilecekyer/lyrboton-kome'], ['Kepez Belediyesi, Lyrboton Kome', 'https://www.kepez-bld.gov.tr/building_57_lyrboton-kome-antik-kenti'], ['Antalyakart, Düden Şelalesi’nde Antalyakart dönemi (14 Ağustos 2026)', 'https://www.antalyakart.com.tr/Page/HaberDetay/13043'], ['Varsak Rehberi, Varsak kültürü', 'https://www.varsakrehberi.com/varsak-kulturu']],
-    en: { name: 'Lyrboton Kome to Düden waterfall', summary: 'An edge-of-town walk from an ancient olive-oil village above Varsak down to the Upper Düden waterfall. Three quarters of it is on streets, but city buses serve both ends.', warning: 'Mostly on roads open to traffic. Best in winter and spring.' },
+    en: { name: 'Lyrboton Kome to Düden waterfall', summary: 'An edge-of-town walk from an ancient olive-oil village above Varsak down to the Upper Düden waterfall. Three quarters of it is on streets, but city buses serve both ends.', warning: 'Mostly on roads open to traffic. Best in winter and spring.', transport: 'City buses reach Varsak, and there are buses from Düden waterfall back to the centre.', access: 'The waterfall park charges an entrance fee. Since August 2026 the turnstiles take the Antalyakart transport card.' },
   },
   {
     slug: 'yazili-kanyon', name: 'Yazılı Kanyon', region: 'antalya-kuzeyi', trail: 'Aziz Paul Yolu', kids: true,
@@ -255,6 +255,6 @@ export const editorial: RouteEditorial[] = [
     transport: 'Toplu taşıma yok denecek kadar az. Antalya’dan araçla Çandır üzerinden günübirlik gidilir.',
     access: 'Tabiat parkı girişi 2026 resmî tarifesinde kişi başı 55 TL, otomobil 165 TL’ydi.',
     sources: [S.tarife, ['Kültür Portalı, Yazılı Kanyon Tabiat Parkı', 'https://www.kulturportali.gov.tr/turkiye/isparta/gezilecekyer/yazili-kanyon-tabiat-parki'], ['Sagalassos Vakfı, Yazılı Kanyon', 'http://www.sagalassosvakfi.org/yazili-kanyon']],
-    en: { name: 'Yazılı canyon', summary: 'A short walk into a cool limestone canyon where an ancient poem about the free man is carved in the rock. Measured here only as far as the first section; the path continues.', warning: 'Wet bridges and rock are slippery. Set a turnaround time if you go further.' },
+    en: { name: 'Yazılı canyon', summary: 'A short walk into a cool limestone canyon where an ancient poem about the free man is carved in the rock. Measured here only as far as the first section; the path continues.', warning: 'Wet bridges and rock are slippery. Set a turnaround time if you go further.', transport: 'There is almost no public transport. By car it is a day trip from Antalya via Çandır.', access: 'The nature park tariff for 2026 was 55 TL per person and 165 TL per car.' },
   },
 ];

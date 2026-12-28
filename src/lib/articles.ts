@@ -89,7 +89,7 @@ function expand(src: string, where: string) {
   });
 }
 
-function parseFrontmatter(raw: string, where: string) {
+export function parseFrontmatter(raw: string, where: string) {
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
   if (!m) throw new Error(`${where}: frontmatter yok`);
   const data: Record<string, string | string[]> = {};
@@ -113,7 +113,7 @@ function parseFrontmatter(raw: string, where: string) {
   return { data, body: m[2].trim() };
 }
 
-function render(markdown: string) {
+export function render(markdown: string, tableLabel = 'Tablo') {
   const toc: { id: string; text: string }[] = [];
   const md = new Marked({ gfm: true });
   md.use({
@@ -135,7 +135,7 @@ function render(markdown: string) {
         const rows = token.rows
           .map((r) => `<tr>${r.map((c, i) => `<td data-label="${token.header[i].text}">${cell(c)}</td>`).join('')}</tr>`)
           .join('');
-        return `<div class="table-wrap" tabindex="0" role="region" aria-label="Tablo"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>\n`;
+        return `<div class="table-wrap" tabindex="0" role="region" aria-label="${tableLabel}"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>\n`;
       },
     },
   });

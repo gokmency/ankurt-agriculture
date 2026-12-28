@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { JsonLd, PageHead } from '@/components/ui';
 import { CopyBox } from '@/components/CopyBox';
 import { site } from '@/data/site';
+import { findings } from '@/lib/findings';
 import { routes } from '@/lib/routes';
 import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { facts } from '@/lib/stats';
@@ -29,6 +30,7 @@ export default function Page() {
           <li>Son 25 yılın en yüksek temmuz sıcaklığı {f.hot.name} rotasında {f.hot.climate[6].peak} derece, {f.cool.name} rotasında {f.cool.climate[6].peak} derece.</li>
           <li>Rotaların ortanca yürüyüş süresi {duration(f.medianHours)}.</li>
         </ul>
+        <p>Ayrıntılı tablolar: {findings.map((f, i) => <span key={f.slug}>{i > 0 && ', '}<Link href={`/bulgular/${f.slug}/`}>{f.title}</Link></span>)}</p>
         <h2>Hangi ayda kaç rota yürünür?</h2>
         <div className="table-wrap"><table><thead><tr><th scope="col">Ay</th><th scope="col">Havası uygun</th><th scope="col">Dikkat</th><th scope="col">Önerilmez</th></tr></thead><tbody>{months.map((n, m) => <tr key={n}><td>{n}</td>{(['uygun', 'dikkat', 'önerilmez'] as const).map((v) => <td key={v}>{routes.filter((r) => r.verdicts[m] === v).length}</td>)}</tr>)}</tbody></table></div>
         <h2>Bütün rotalar</h2>

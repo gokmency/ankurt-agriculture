@@ -5,7 +5,7 @@ question: Doğa yürüyüşünde kişi başı kaç litre su içmek gerekir?
 answer: Doğa yürüyüşünde serin havada saatte yaklaşık 0,5 litre, 28 derecenin üstünde 0,75 litre, 35 derecenin üstünde 1 litre su hesaplayın. Dört saatlik bir rota böylece 2 ile 4 litre arasında su ister. Susamayı beklemeden azar azar için, uzun ve sıcak günlerde yanına tuzlu yiyecek ekleyin.
 category: kamp-ve-guvenlik
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: termessos, kayakoy-oludeniz, koprulu-kanyon-selge, ucagiz-andriake
 related: likya-yolu-su-rehberi, sicak-carpmasi-yuruyus, gunubirlik-yuruyus-cantasi, yuruyus-suresi-nasil-hesaplanir
 sources:
@@ -98,6 +98,8 @@ Baş ağrısı, halsizlik, kas krampı ve alışılmadık yorgunluk sıcakta cid
 Sağlık Bakanlığı kramp için durup serin yerde oturmayı, meyve suyu ya da mineralli içecek almayı ve birkaç saat zorlayıcı hareket yapmamayı söylüyor. Kramp bir saatte geçmezse sağlık kuruluşuna gidin.
 
 Bilinç bulanıklığı, bayılma ya da kuru ve çok sıcak deri varsa konu susuzluk olmaktan çıkmıştır: önce 112. Adımları [sıcak çarpması yazısında](/rehber/sicak-carpmasi-yuruyus/) kaynaklarıyla anlattık. Oradaki ve buradaki bilgiler ilk yardım eğitimi yerine geçmez.
+
+Rotalarda iki su noktası arasının en çok kaç kilometre olduğunu da hesapladık: [en uzun susuz mesafeler](/bulgular/rotalarda-susuz-mesafe/).
 
 ## Sık sorulan sorular
 

@@ -19,6 +19,8 @@ Antalya çevresindeki yürüyüş rotalarının rehberi: 19 rota, 59 yazı, aç�
 - `src/data/routes.ts`: rotaların elle yazılan bilgisi (su, ulaşım, uyarı, kaynak)
 - `src/data/geo/`, `public/topo/`, `public/gpx/`: `npm run routes` çıktısı, elle değiştirmeyin
 - `content/rehber/*.md`: yazılar. `{{km:rota}}`, `{{sure:rota}}`, `{{rotalar:a,b}}` gibi kısa kodlar sayıları veriden alır
+- `content/en/*.md`: İngilizce rehberler. `tr:` alanı aynı konudaki Türkçe yazıyı gösterir, dil eşlemesi buradan kurulur
+- `src/lib/findings.ts`: `/bulgular/` sayfaları. Sayılar rota verisinden derlemede hesaplanır
 - `src/data/site.ts`: iletişim bilgileri ve deney anahtarları
 - `src/data/photos.ts`: fotoğraflar, sahipleri, lisansları
 
@@ -40,7 +42,7 @@ Antalya çevresindeki yürüyüş rotalarının rehberi: 19 rota, 59 yazı, aç�
 | --- | --- | --- |
 | Rota ve ay (`/rotalar/x/ocak/`) | 228 | 29 Aralık 2026’da dizine kapatıldı. Google bunu “ölçeklenmiş içerik” sayabilir; sayfalar ziyaretçiye açık |
 | Karşılaştırma (`/karsilastir/`) | çiftler | Orta |
-| İngilizce (`/en/`) | 20 | Düşük |
+| İngilizce (`/en/`) | 27 | Düşük |
 
 Search Console’da `sitemap-deney.xml` ayrı izlenir. Mart 2027 sonunda karşılaştırma ve ay kümelerine verilerle yeniden bakın.
 

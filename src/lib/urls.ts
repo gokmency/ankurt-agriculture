@@ -1,6 +1,8 @@
 import { experiments } from '@/data/site';
 import { articles } from './articles';
 import { updatedOf } from './dates';
+import { findings } from './findings';
+import { guides } from './guides';
 import { regions, routes } from './routes';
 import { abs } from './seo';
 import { pairs, pairSlug } from './tables';
@@ -11,10 +13,11 @@ const e = (path: string, image?: string): Entry => ({ path, updated: updatedOf(p
 
 /** Asıl site: her zaman dizine açık sayfalar. */
 export const coreUrls = (): Entry[] => [
-  ...['/', '/rotalar/', '/bolgeler/', '/aylar/', '/rehber/', '/araclar/', '/veri/', '/sozluk/', '/yontem/', '/hakkimizda/', '/isletmeler/', '/gizlilik/'].map((p) => e(p)),
+  ...['/', '/rotalar/', '/bolgeler/', '/aylar/', '/rehber/', '/araclar/', '/bulgular/', '/veri/', '/sozluk/', '/yontem/', '/hakkimizda/', '/isletmeler/', '/gizlilik/'].map((p) => e(p)),
   ...routes.map((r) => e(`/rotalar/${r.slug}/`, `/og/${r.slug}.jpg`)),
   ...regions.map((r) => e(`/bolgeler/${r.slug}/`)),
   ...monthSlugs.map((m) => e(`/aylar/${m}/`)),
+  ...findings.map((f) => e(`/bulgular/${f.slug}/`)),
 ];
 export const articleUrls = (): Entry[] => articles.map((a) => ({ path: `/rehber/${a.slug}/`, updated: a.updated }));
 
@@ -22,7 +25,7 @@ export const articleUrls = (): Entry[] => articles.map((a) => ({ path: `/rehber/
 export const experimentUrls = (): Entry[] => [
   ...(experiments.routeMonths ? routes.flatMap((r) => monthSlugs.map((m) => e(`/rotalar/${r.slug}/${m}/`))) : []),
   ...(experiments.comparisons ? [e('/karsilastir/'), ...pairs().map((p) => e(`/karsilastir/${pairSlug(p)}/`))] : []),
-  ...(experiments.english ? [e('/en/'), ...routes.map((r) => e(`/en/${r.slug}/`))] : []),
+  ...(experiments.english ? [e('/en/'), e('/en/guides/'), e('/en/about/'), e('/en/method/'), ...guides.map((g) => ({ path: `/en/guides/${g.slug}/`, updated: g.updated })), ...routes.map((r) => e(`/en/${r.slug}/`))] : []),
 ];
 
 export const xml = (body: string) => new Response(`<?xml version="1.0" encoding="UTF-8"?>\n${body}\n`, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });

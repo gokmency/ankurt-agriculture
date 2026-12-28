@@ -6,7 +6,7 @@ import { routes } from '@/lib/routes';
 import { abs, graph, pageMeta, publisher } from '@/lib/seo';
 import { dateTr } from '@/lib/text';
 
-export const metadata = pageMeta({ title: 'Rotaları nasıl ölçüyoruz: kaynaklar ve hesaplar', description: 'Mesafe, süre, zorluk, su ve ay değerlendirmesinin hangi veriden, hangi formülle çıktığı; neyi bilmediğimiz ve hataları nasıl düzelttiğimiz.', path: '/yontem/' });
+export const metadata = pageMeta({ title: 'Rotaları nasıl ölçüyoruz: kaynaklar ve hesaplar', description: 'Mesafe, süre, zorluk, su ve ay değerlendirmesinin hangi veriden, hangi formülle çıktığı; neyi bilmediğimiz ve hataları nasıl düzelttiğimiz.', path: '/yontem/', languages: { tr: '/yontem/', en: '/en/method/' } });
 
 export default function Page() {
   const done = routes.filter((r) => r.verified).length;

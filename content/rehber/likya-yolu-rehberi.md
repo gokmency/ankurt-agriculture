@@ -115,6 +115,8 @@ Likya Yolu’nun ana hattı 37 etaptan oluşur. Etapların mesafeleri toplandı�
 
 Tablodan üç şey okunur. En çok tırmanılan etap 13.02’dir, Göynük’ten 1.390 metre çıkar ve hiç inmez. En uzun gün 8.02’dir, 14 saatlik bu etabı kimse tek günde yürümeyi planlamamalı. İlk hafta için en yumuşak geçişler ise Patara ile Xanthos arasındadır.
 
+Yolun ne kadarının patika, ne kadarının yol olduğunu ve toplam tırmanışı ayrıca hesapladık: [patika oranı](/bulgular/likya-yolu-patika-orani/), [toplam tırmanış](/bulgular/likya-yolu-toplam-tirmanis/).
+
 ### Aralık 2026’da bozuk ya da değişen yerler
 
 Dernek güzergâh değişikliklerini tarihiyle yayımlıyor. Bu yazı güncellenirken listede şunlar vardı:

@@ -5,12 +5,14 @@ question: Antalya’da ormanlara giriş yasağı ne zaman başlıyor, yürüyü�
 answer: Antalya’da 2026 yılında ormanlara giriş 1 Mayıs-31 Ekim arasında yasaktı. Genelgenin 209 satırlık istisna listesinde Likya Yolu’nun Geyikbayırı-Çıralı parkuru da vardı. Aynı listede İl Kültür ve Turizm Müdürlüğü’nün belirlediği trekking rotaları da anılıyordu. 28 Aralık 2026 itibarıyla 2027 kararı yayımlanmadı, karar her yıl yeniden alınır.
 category: kamp-ve-guvenlik
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: beycik-tahtali, termessos, gedelme-goynuk, yazili-kanyon, ovacik-faralya
 related: kamp-atesi-yasak-mi, antalyada-kamp-nerede-yapilir, likya-yolu-ne-zaman-yurunur, antalya-yazin-serin-yerler
 sources:
   - Antalya Valiliği, 2026/3 sayılı genelge duyurusu ve ekli liste | https://www.antalya.gov.tr/il-yazi-isleri-mudurlugu---20263-sayili-antalya-ili-orman-yanginlarini-onleme-genelgesi
   - Antalya Valiliği, 2026/3 sayılı genelge metni | https://antalya.gov.tr/kurumlar/antalya.gov.tr/Duyuru/2026/mayis/2026_3-SAYILI-ORMAN-YANGINLARINI-ONLEME-GENELGESI.pdf
+  - Memurlar.net, genelgenin ekli listesi (7 Mayıs 2026) | https://www.memurlar.net/haber/1166696/ormanlara-giriste-ilk-yasak-haberi-geldi.html
+  - Kültür Rotaları Derneği, güzergâh değişiklikleri (5 Aralık 2026) | https://lycian-way.com/route-changes/
   - Antalya Kent Haber, Ormanlara giriş yasakları nasıl öğrenilir (12 Kasım 2026) | https://antalyakenthaber.com/antalyada-ormanlara-giris-yasaklari-nasil-ogrenilir-49090
   - NTV, Muğla’da 50 noktaya giriş yasağı (22 Mayıs 2026) | https://www.ntv.com.tr/yerel-haberler/mugla/havalar-isindi-valilik-karar-aldi-muglada-50-noktaya-giris-yasagi-1725495
   - OGM Isparta Orman Bölge Müdürlüğü duyurusu (1 Haziran 2026) | https://www.ogm.gov.tr/ispartaobm/duyurular/ormanlikalanlaragiris
@@ -39,9 +41,11 @@ Muğla’nın mantığı Antalya’nınkinin tersi. Antalya her yeri kapatıp is
 
 ## Yasak döneminde Likya Yolu’nda yürünür mü?
 
-Antalya’nın 2026 genelgesinde Likya Yolu’nun Geyikbayırı-Çıralı parkuru ekoturizm alanı olarak istisna listesindeydi. Listenin son satırında da İl Kültür ve Turizm Müdürlüğü’nce belirlenmiş trekking rotaları ve benzeri parkurlar anılıyor.
+Antalya’nın 2026 genelgesinde Likya Yolu’nun Geyikbayırı-Çıralı parkuru ekoturizm alanı olarak istisna listesindeydi. Ekli listenin 175. satırı aynen şöyle: "Likya Yolu (Geyikbayırı-Çıralı Parkuru) Ekoturizm Alanı", ilçe Konyaaltı-Kemer. Yani adıyla sayılan yalnızca bu parça; Çıralı’nın batısındaki Olympos, Adrasan, Kekova, Kaş ve Kalkan etapları listede adıyla geçmiyor. Listenin son satırında da İl Kültür ve Turizm Müdürlüğü’nce belirlenmiş trekking rotaları ve benzeri parkurlar anılıyor.
 
 Yani işaretli yolu yürümek 2026’da topyekûn yasak değildi. Fakat bu satır rota rota ayrım yapmıyor. Hangi etabın o tanıma girdiğini, patikadan ayrılınca ne olacağını söylemiyor.
+
+Sahada uygulama listeden sıkı olabiliyor. Kültür Rotaları Derneği, Çıralı-Tekirova yolunun Tekirova ucunda bir orman kapısı bulunduğunu, yasak döneminde görevlinin yalnızca Tekirova jandarmasından izin alanları geçirdiğini yazıyor. Oysa bu yol da Geyikbayırı ile Çıralı arasında kalıyor.
 
 Antalya Kent Haber’in 12 Kasım 2026 tarihli derlemesi daha temkinli: Bir güzergâhın tanıtım sayfasında yer alması giriş izni yerine geçmez, etabın açık olup olmadığı orman işletme müdürlüğünden öğrenilmeli. İki kaynağı birlikte okuyunca makul yol belli oluyor. Listeyi yanınızda taşıyın, yürüyeceğiniz etabı yine de telefonla teyit edin ve işaretli patikadan ayrılmayın.
 

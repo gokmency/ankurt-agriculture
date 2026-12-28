@@ -5,7 +5,7 @@ question: Likya Yolu ne zaman yürünür, en iyi ay hangisi?
 answer: Likya Yolu için en güvenli seçim şubat, mart, nisan ve kasım aylarıdır. Bu aylarda kıyıda ortalama sıcaklık 12-19 derecedir ve 2026’da orman giriş yasağı yoktu. Mayıs ve ekimde hava uygundur, ancak Antalya’da yasak 1 Mayıs-31 Ekim arasında sürdü. Haziran-eylül çok sıcak, aralık ortası-ocak sonu fırtınalıdır.
 category: likya-yolu
 published: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 routes: cirali-yanartas-ulupinar, faralya-kabak, beycik-tahtali, tekirova-phaselis, gedelme-goynuk
 related: orman-giris-yasagi-antalya, likya-yolu-su-rehberi, antalya-kis-yuruyusu, antalya-yazin-serin-yerler
 sources:
@@ -20,7 +20,7 @@ Takvim seçerken iki ayrı soruya cevap arıyorsunuz: hava yürümeye uygun mu v
 
 ## Likya Yolu için en iyi ay hangisi?
 
-Likya Yolu için en iyi aylar mart, nisan ve kasımdır; şubat da kıyı etapları için uygundur. Kültür Rotaları Derneği daha geniş bir aralık veriyor: şubat-mayıs ve eylül ortası-aralık ortası. Biz bu aralıktan orman yasağına denk gelen ayları çıkardık, elimizde dört ay kaldı.
+Likya Yolu için en iyi aylar mart, nisan ve kasımdır; şubat da kıyı etapları için uygundur. Kültür Rotaları Derneği daha geniş bir aralık veriyor: şubat-mayıs ve eylül ortası-aralık ortası. Biz bu aralıktan orman yasağına denk gelen ayları çıkardık, elimizde dört ay kaldı. Aynı hesabı bütün rotalar için de yaptık: [Antalya’da yürüyüş mevsimi kaç ay?](/bulgular/antalya-yuruyus-mevsimi-kac-ay/)
 
 | Ay | Kıyı ortalaması | En sıcak gün | Yağış | Karar |
 | --- | --- | --- | --- | --- |

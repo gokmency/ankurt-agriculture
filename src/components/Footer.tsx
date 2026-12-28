@@ -3,7 +3,7 @@ import { site } from '@/data/site';
 
 const groups: [string, [string, string][]][] = [
   ['Yürüyüş', [['/rotalar/', 'Bütün rotalar'], ['/bolgeler/', 'Bölgeler'], ['/aylar/', 'Ay ay yürüyüş'], ['/karsilastir/', 'Rota karşılaştırma'], ['/araclar/', 'Araçlar']]],
-  ['Bilgi', [['/rehber/', 'Rehber yazıları'], ['/sozluk/', 'Yürüyüş sözlüğü'], ['/veri/', 'Açık veri ve istatistik'], ['/yontem/', 'Nasıl ölçüyoruz'], ['/en/', 'English']]],
+  ['Bilgi', [['/rehber/', 'Rehber yazıları'], ['/sozluk/', 'Yürüyüş sözlüğü'], ['/bulgular/', 'Bulgular'], ['/veri/', 'Açık veri ve istatistik'], ['/yontem/', 'Nasıl ölçüyoruz'], ['/en/', 'English']]],
   ['Site', [['/hakkimizda/', 'Hakkında ve iletişim'], ['/isletmeler/', 'İşletmeler için'], ['/fotograflar/', 'Fotoğraf kaynakları'], ['/gizlilik/', 'Gizlilik']]],
 ];
 

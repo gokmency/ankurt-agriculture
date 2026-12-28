@@ -8,7 +8,7 @@ import { abs, graph, orgLd, pageMeta, publisher } from '@/lib/seo';
 import { dateTr } from '@/lib/text';
 
 const path = '/hakkimizda/';
-export const metadata = pageMeta({ title: 'Ankurt hakkında: kim hazırlıyor, nasıl çalışıyor?', description: 'Ankurt, Antalya çevresindeki yürüyüş rotalarını açık veriyle anlatan bağımsız bir rehberdir. Kim hazırlıyor, neye dayanıyor, nasıl ulaşılır?', path });
+export const metadata = pageMeta({ title: 'Ankurt hakkında: kim hazırlıyor, nasıl çalışıyor?', description: 'Ankurt, Antalya çevresindeki yürüyüş rotalarını açık veriyle anlatan bağımsız bir rehberdir. Kim hazırlıyor, neye dayanıyor, nasıl ulaşılır?', path, languages: { tr: path, en: '/en/about/' } });
 
 const editorId = `${abs(path)}#sorumlu`;
 const editor = {
