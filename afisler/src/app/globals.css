@@ -43,7 +43,7 @@
   .acilis h1 { top: 17%; white-space: normal; font-size: 16.5cqw; line-height: 0.95; text-align: left; padding-inline: var(--gap); }
   .acilis-gunes { width: 34%; left: 58%; top: 14%; }
 }
-.sor { background: #1d3b3a; color: #fdf1dc; padding-block: clamp(2.75rem, 5vw, 4.5rem); --focus: #f4c698; } .sor p { max-width: 34rem; font-size: 1.15rem; line-height: 1.5; }
+.sor { background: #1d3b3a; color: #fdf1dc; padding-block: clamp(2.75rem, 5vw, 4.5rem); --focus: #f4c698; } .sor .wrap { max-width: none; } .sor p { max-width: 34rem; font-size: 1.15rem; line-height: 1.5; }
 .sor ul { list-style: none; padding: 0; margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.35rem 2.75rem; font-size: clamp(1.55rem, 3vw, 2.6rem); letter-spacing: -0.035em; line-height: 1.25; } .sor li a { text-decoration-thickness: 1px; text-underline-offset: 0.16em; } .sor li a:hover { color: #f4c698; }
 
 /* Bölge bantları */
@@ -72,7 +72,7 @@
 .rota-bas-metin { padding: 7.5rem clamp(1.5rem, 4vw, 4rem) 3rem var(--gap); display: flex; flex-direction: column; justify-content: flex-end; } .rota-bas h1 { font-size: clamp(2.4rem, 4.7vw, 4.6rem); letter-spacing: -0.045em; line-height: 0.98; } .rota-bas .lead { margin-top: 1.25rem; } .rota-bas .crumbs { margin-bottom: auto; padding-bottom: 2rem; }
 .rota-bas-afis { position: relative; min-height: 100%; } .rota-bas-afis img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
 .rota-bas + .wrap { padding-top: clamp(2rem, 4vw, 3.5rem); } .route-map.tall { background: none; }
-@media (max-width: 60rem) { .rota-bas { grid-template-columns: 1fr; } .rota-bas-metin { padding: 5.5rem var(--gap) 2rem; } .rota-bas-afis img { position: static; height: 100vw; max-height: 70svh; } .rota-bas .crumbs { padding-bottom: 0.5rem; } }
+@media (max-width: 60rem) { .rota-bas { grid-template-columns: 1fr; } .rota-bas-metin { padding: 5.5rem var(--gap) 2rem; } .rota-bas-afis img { position: static; height: auto; aspect-ratio: 3 / 4; } .rota-bas .crumbs { padding-bottom: 0.5rem; } }
 .bolge-bas { padding-top: 5.5rem; } .bolge-bas h1 { font-size: clamp(2.5rem, 6vw, 5.4rem); letter-spacing: -0.045em; max-width: 12em; line-height: 0.98; } .bolge-bas .wrap { max-width: none; } .bolge-bas .pano { margin-top: 1rem; }
 
 /* Yazı */

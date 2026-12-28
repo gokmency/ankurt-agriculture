@@ -24,4 +24,5 @@ for (const t of Object.keys(tasarimlar)) {
     if (sonra !== once) fs.writeFileSync(f, sonra);
   }
 }
+fs.cpSync(path.join(kok, 'genel'), path.join(kok, 'out'), { recursive: true });
 fs.writeFileSync(path.join(kok, 'out/index.html'), `<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Ankurt, üç tasarım</title><style>body{font:500 clamp(2.5rem,9vw,6rem)/1.25 system-ui;margin:8vw}a{display:block;color:#111}</style>${Object.entries(tasarimlar).map(([t, ad]) => `<a href="/${t}/">${ad}</a>`).join('')}</html>`);
