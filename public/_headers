@@ -13,6 +13,9 @@
 /topo/*
   Cache-Control: public, max-age=604800
 
+/afis/*
+  Cache-Control: public, max-age=604800
+
 /foto/*
   Cache-Control: public, max-age=604800
 

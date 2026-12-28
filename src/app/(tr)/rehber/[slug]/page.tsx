@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Afis } from '@/components/Afis';
 import { RegionMap } from '@/components/RegionMap';
 import { AskLinks, Crumbs, JsonLd, PhotoFigure, RouteRow, toRow } from '@/components/ui';
 import { photoForArticle } from '@/data/photos';
@@ -32,10 +33,13 @@ export default async function Page({ params }: Props) {
         { '@type': 'Article', '@id': `${url}#yazi`, headline: a.title, description: a.description, abstract: a.answer, url, mainEntityOfPage: url, image: abs(a.routes[0] ? `/og/${a.routes[0]}.jpg` : '/og/ankurt.jpg'), datePublished: a.published, dateModified: a.updated, author: publisher, publisher, inLanguage: 'tr', isAccessibleForFree: true, articleSection: categories[a.category], wordCount: a.words, citation: a.sources.map((s) => ({ '@type': 'CreativeWork', name: s.label, url: s.url })), about: a.routes.map((r) => ({ '@id': `${abs(`/rotalar/${r}/`)}#rota` })), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer'] }, encoding: { '@type': 'MediaObject', encodingFormat: 'text/markdown', contentUrl: abs(`/md/${a.slug}.md`) } },
         { '@type': 'FAQPage', mainEntity: [{ q: a.question, a: a.answer }, ...a.faq].map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       )} />
+      <div className="yazi-bas" data-bolge={a.routes[0] ? getRoute(a.routes[0]).region : 'kas-kekova'}>
       <div className="wrap head">
         <Crumbs items={crumbs} />
-        <h1 style={{ maxWidth: '20ch' }}>{a.title}</h1>
+        <h1 >{a.title}</h1>
         <p className="muted" style={{ marginTop: '1rem' }}>{categories[a.category]}. Güncelleme: <time dateTime={a.updated}>{dateTr(a.updated)}</time>. Okuma {a.readMinutes} dakika.</p>
+      </div>
+      {a.routes.length > 0 && <div className="yazi-serit" aria-hidden="true">{a.routes.slice(0, 4).map((s) => <Afis key={s} slug={s} name="" alt="" sizes="(max-width: 52rem) 50vw, 34vw" />)}</div>}
       </div>
       <div className="wrap cols">
         <article style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: '2rem' }}>

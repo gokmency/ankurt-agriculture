@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Afis } from '@/components/Afis';
 import { RouteMap } from '@/components/RouteMap';
 import { DepartTool } from '@/components/Tools';
 import { AskLinks, Crumbs, JsonLd, LevelMark, PhotoFigure, RouteRow, toRow } from '@/components/ui';
@@ -43,10 +44,11 @@ export default async function Page({ params }: Props) {
         { '@type': 'WebPage', '@id': url, url, name: walkTitle(r.name), dateModified: updatedOf(`/rotalar/${r.slug}/`), publisher, mainEntity: { '@id': `${url}#rota` } },
         { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       )} />
-      <div className="wrap head">
+      <div className="rota-bas" data-bolge={r.region}>
+        <div className="rota-bas-metin">
         <Crumbs items={crumbs} />
         <h1>{walkTitle(r.name)}</h1>
-        <p className="lead" style={{ marginTop: '1rem' }}>{routeAnswer(r)}</p>
+        <p className="lead">{routeAnswer(r)}</p>
         <dl className="facts">
           <div><dt>Mesafe</dt><dd>{num(r.km)} km</dd></div>
           <div><dt>Süre, molasız</dt><dd>{duration(r.minutes)}</dd></div>
@@ -58,7 +60,9 @@ export default async function Page({ params }: Props) {
         <div className="btns" style={{ marginTop: '1.25rem' }}>
           <a className="btn" href={`/gpx/${r.slug}.gpx`} download>GPX dosyasını indir</a>
           <a className="btn plain" href={`https://www.google.com/maps/dir/?api=1&destination=${r.start[0]},${r.start[1]}`} rel="noopener">Başlangıca yol tarifi</a>
-        </div>
+          </div>
+        <div className="rota-bas-afis"><Afis slug={r.slug} name={r.name} sizes="(max-width: 60rem) 100vw, 46vw" priority /></div>
+      </div>
       </div>
       <div className="wrap"><RouteMap slug={r.slug} name={r.name} w={r.map.w} h={r.map.h} interval={r.map.interval} kmPx={r.map.kmPx} path={r.path} stops={r.stops} profile={r.profile} pois={r.pois.filter((p) => !['stay', 'food', 'shop'].includes(p.kind)).map(({ kind, name, km, at }) => ({ kind, name: name && /^(dry|works|bone|Dry|05\.)/.test(name) ? null : name, km, at }))} /></div>
 
@@ -98,7 +102,7 @@ export default async function Page({ params }: Props) {
           </section>
           <section className="stack"><h2>En geç kaçta çıkmalısınız?</h2><DepartTool routes={[toolRoute(r)]} initial={r.slug} /></section>
           <section className="stack"><h2>Sık sorulan sorular</h2>{faq.map((f) => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}</section>
-          <section className="stack"><h2>Kaynaklar</h2><p>Mesafe, yükseklik ve su noktaları harita verisinden ölçüldü. {r.verified ? `${r.verified.by} rotayı ${dateTr(r.verified.date)} günü yürüyüp doğruladı.` : 'Rota henüz sahada yürünüp doğrulanmadı.'} Son güncelleme: {dateTr(updatedOf(`/rotalar/${r.slug}/`))}. <Link href="/yontem/">Nasıl ölçüyoruz</Link></p><ul>{r.sources.map(([l, u]) => <li key={u}><a href={u} rel="noopener">{l}</a></li>)}<li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a>, NASA POWER</li></ul></section>
+          <section className="stack"><h2>Kaynaklar</h2><p>Mesafe, yükseklik ve su noktaları harita verisinden ölçüldü. Üstteki afiş fotoğraf değil, yükseklik verisinden çizim; renkleri temsilidir. {r.verified ? `${r.verified.by} rotayı ${dateTr(r.verified.date)} günü yürüyüp doğruladı.` : 'Rota henüz sahada yürünüp doğrulanmadı.'} Son güncelleme: {dateTr(updatedOf(`/rotalar/${r.slug}/`))}. <Link href="/yontem/">Nasıl ölçüyoruz</Link></p><ul>{r.sources.map(([l, u]) => <li key={u}><a href={u} rel="noopener">{l}</a></li>)}<li><a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a>, NASA POWER</li></ul></section>
         </div>
         <aside className="side">
           {reads.length > 0 && <section><h2>Bu rotayla ilgili</h2><ul>{reads.map((a) => <li key={a.slug}><Link href={`/rehber/${a.slug}/`}>{a.title}</Link></li>)}</ul></section>}

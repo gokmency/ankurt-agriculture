@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Pano } from '@/components/Afis';
 import { RegionMap } from '@/components/RegionMap';
 import { JsonLd, PageHead, PhotoFigure, RouteRow, toRow } from '@/components/ui';
 import { photoFor } from '@/data/photos';
@@ -27,9 +28,12 @@ export default async function Page({ params }: Props) {
   return (
     <>
       <JsonLd data={graph({ '@type': 'ItemList', name: `${region.name} yürüyüş rotaları`, itemListElement: list.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.name, url: abs(`/rotalar/${r.slug}/`) })) }, { '@type': 'Place', name: region.name, description: region.text })} />
+      <div className="bolge-bas" data-bolge={region.slug}>
       <PageHead title={`${region.name} yürüyüş rotaları`} lead={region.text} crumbs={[{ name: 'Bölgeler', path: '/bolgeler/' }, { name: region.name, path: `/bolgeler/${region.slug}/` }]} />
+      <Pano list={list} />
+      </div>
       <div className="wrap">
-        <p style={{ marginBottom: '1.5rem', maxWidth: '42rem' }}>Bölgede ölçtüğümüz {list.length} rotanın en kısası {list[0].name} ({duration(list[0].minutes)}), en uzunu {list[list.length - 1].name} ({duration(list[list.length - 1].minutes)}). Toplam {num(Math.round(list.reduce((s, r) => s + r.km, 0)))} kilometre.</p>
+        <p style={{ marginBlock: '2.5rem 1.5rem', maxWidth: '42rem' }}>Bölgede ölçtüğümüz {list.length} rotanın en kısası {list[0].name} ({duration(list[0].minutes)}), en uzunu {list[list.length - 1].name} ({duration(list[list.length - 1].minutes)}). Toplam {num(Math.round(list.reduce((s, r) => s + r.km, 0)))} kilometre.</p>
         <ol className="rows">{list.map((r) => <RouteRow key={r.slug} r={toRow(r)} />)}</ol>
         <div className="section split"><div style={{ position: 'relative' }}><RegionMap w={overview.w} h={overview.h} routes={mapRoutes()} places={overview.places} active={[...slugs]} label={`${region.name} rotalarının haritadaki yeri`} /></div>{photo && <PhotoFigure photo={photo} />}</div>
         {reads.length > 0 && <section><h2>Bu bölge için okuyun</h2><ul className="posts" style={{ marginTop: '1rem' }}>{reads.map((a) => <li key={a.slug}><Link href={`/rehber/${a.slug}/`}>{a.title}</Link><p>{a.description}</p></li>)}</ul></section>}
