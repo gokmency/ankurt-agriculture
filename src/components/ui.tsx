@@ -50,13 +50,13 @@ export type RowData = Pick<Route, 'slug' | 'name' | 'summary' | 'km' | 'minutes'
 export function RouteRow({ r, note }: { r: RowData; note?: string }) {
   return (
     <li className="row">
-      <span className="sign">{num(r.km)} km</span>
       <div>
         <h3><Link href={`/rotalar/${r.slug}/`}>{r.name}</Link></h3>
         <p>{note ?? r.summary}</p>
       </div>
       <div className="row-facts">
-        <b>{duration(r.minutes)}</b>
+        <b>{num(r.km)} km</b>
+        <span>{duration(r.minutes)}</span>
         <LevelMark level={r.level} />
       </div>
     </li>

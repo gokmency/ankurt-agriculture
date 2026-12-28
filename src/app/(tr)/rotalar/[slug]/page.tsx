@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Kesit, kesit } from '@/components/Kesit';
 import { RouteMap } from '@/components/RouteMap';
 import { DepartTool } from '@/components/Tools';
 import { AskLinks, Crumbs, JsonLd, LevelMark, PhotoFigure, RouteRow, toRow } from '@/components/ui';
@@ -43,7 +44,7 @@ export default async function Page({ params }: Props) {
         { '@type': 'WebPage', '@id': url, url, name: walkTitle(r.name), dateModified: updatedOf(`/rotalar/${r.slug}/`), publisher, mainEntity: { '@id': `${url}#rota` } },
         { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       )} />
-      <div className="wrap head">
+      <div className="wrap head rota-bas">
         <Crumbs items={crumbs} />
         <h1>{walkTitle(r.name)}</h1>
         <p className="lead" style={{ marginTop: '1rem' }}>{routeAnswer(r)}</p>
@@ -59,6 +60,7 @@ export default async function Page({ params }: Props) {
           <a className="btn" href={`/gpx/${r.slug}.gpx`} download>GPX dosyasını indir</a>
           <a className="btn plain" href={`https://www.google.com/maps/dir/?api=1&destination=${r.start[0]},${r.start[1]}`} rel="noopener">Başlangıca yol tarifi</a>
         </div>
+      <div className="rota-kesit"><Kesit k={kesit(r)} /></div>
       </div>
       <div className="wrap"><RouteMap slug={r.slug} name={r.name} w={r.map.w} h={r.map.h} interval={r.map.interval} kmPx={r.map.kmPx} path={r.path} stops={r.stops} profile={r.profile} pois={r.pois.filter((p) => !['stay', 'food', 'shop'].includes(p.kind)).map(({ kind, name, km, at }) => ({ kind, name: name && /^(dry|works|bone|Dry|05\.)/.test(name) ? null : name, km, at }))} /></div>
 

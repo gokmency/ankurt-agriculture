@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { site } from '@/data/site';
+import { Brand } from './Header';
 
 const groups: [string, [string, string][]][] = [
   ['Yürüyüş', [['/rotalar/', 'Bütün rotalar'], ['/bolgeler/', 'Bölgeler'], ['/aylar/', 'Ay ay yürüyüş'], ['/karsilastir/', 'Rota karşılaştırma'], ['/araclar/', 'Araçlar']]],
@@ -13,7 +14,8 @@ export function Footer() {
       <div className="wrap">
         <div className="foot-grid">
           <div className="stack">
-            <p>Ankurt, Antalya ve çevresindeki yürüyüş rotalarını ölçer, karşılaştırır ve GPX dosyalarını ücretsiz verir.</p>
+            <p className="foot-brand"><Brand /></p>
+            <p>Antalya ve çevresindeki yürüyüş rotalarını ölçer, karşılaştırır, GPX dosyalarını ücretsiz verir.</p>
             <p>Dağda acil durumda <a href="tel:112"><b>112</b></a>, orman yangınında yine 112.</p>
           </div>
           {groups.map(([title, links]) => (
@@ -24,7 +26,7 @@ export function Footer() {
           ))}
         </div>
         <div className="foot-note">
-          <span>Harita verisi © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a> (ODbL)</span>
+          <span>Harita verisi © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a> (ODbL).</span>
           <span>Bir <a href={site.owner.url} rel="noopener">{site.owner.name}</a> projesi</span>
         </div>
       </div>
